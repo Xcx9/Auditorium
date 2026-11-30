@@ -20,6 +20,16 @@ Web пока содержит стартовые страницы ASP.NET Core �
 
 ## Подготовка и запуск
 
+Для Windows 10/11 доступна [автоматическая подготовка среды](docs/SETUP.md):
+
+```powershell
+powershell -NoProfile -ExecutionPolicy Bypass -File .\scripts\setup.ps1
+powershell -NoProfile -ExecutionPolicy Bypass -File .\scripts\run.ps1
+```
+
+Установщик добавляет недостающий SDK, восстанавливает зависимости и собирает решение.
+Подготовка базы выполняется отдельно; данные и конфигурация не изменяются.
+
 Нужен .NET SDK 10. Из корня репозитория выполните
 
 ```bash
@@ -51,6 +61,7 @@ Infrastructure зависит от Core. Core не содержит зависи
 
 ## Документация
 
+- [Установка среды Windows и команды Linux](docs/SETUP.md).
 - [Архитектура и контракты backend](docs/architecture/backend-contracts.md).
 - [Карта всех 15 диаграмм UML и согласованные отличия](docs/architecture/uml-code-map.md).
 - [Переход со старой модели](docs/architecture/migration-from-legacy-model.md).
