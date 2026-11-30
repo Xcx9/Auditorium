@@ -1,8 +1,119 @@
-﻿@{
-    ViewData["Title"] = "Home Page";
+﻿@model Auditorium.Web.Models.MainViewModel
+@{
+    ViewData["Title"] = "Аудитории";
 }
 
-<div class="text-center">
-    <h1 class="display-4">Welcome</h1>
-    <p>Learn about <a href="https://learn.microsoft.com/aspnet/core">building Web apps with ASP.NET Core</a>.</p>
+@if (TempData["Success"] != null)
+{
+    <div class="alert alert-success alert-dismissible fade show" role="alert">
+        @TempData["Success"]
+        <button type="button" class="btn-close" data-bs-dismiss="alert" aria-label="Close"></button>
+    </div>
+}
+
+<div class="row">
+    <!-- Левая колонка (Фильтры) -->
+    <div class="col-md-3 mb-4">
+        <div class="card border-0 shadow-sm" style="background-color: var(--bs-tertiary-bg);">
+            <div class="card-body">
+                <form method="get" asp-action="Index">
+                    <h6 class="fw-bold mb-3">Номер или часть номера</h6>
+                    <input type="text" name="search" value="@Model.SearchQuery" class="form-control mb-3 bg-body text-body border-secondary" placeholder="Например, 12 или 4307" />
+                    <button type="submit" class="btn btn-primary w-100 rounded-pill fw-bold py-2">Показать аудитории</button>
+                </form>
+            </div>
+        </div>
+    </div>
+
+    <!-- Правая колонка (Список) -->
+    <div class="col-md-9">
+        @if (!Model.RoomsByBuilding.Any())
+        {
+            <div class="alert alert-info">По вашему запросу ничего не найдено.</div>
+        }
+
+        @foreach (var building in Model.RoomsByBuilding)
+        {
+            <h5 class="fw-bold mb-3 mt-3">@building.Key</h5>
+            <div class="row row-cols-2 row-cols-md-3 g-3 mb-4">
+                @foreach (var room in building.Value)
+                {
+                    // Определяем цвет: Зеленый (bg-success) или Красный (bg-danger)
+                    var btnClass = room.IsOccupied ? "btn-danger" : "btn-success";
+                    
+                    <div class="col">
+                        <button type="button" 
+                                class="btn @btnClass w-100 py-3 fw-bold shadow-sm room-btn" 
+                                style="border-radius: 12px; border: none;"
+                                data-room-number="@room.Number"
+                                data-is-occupied="@room.IsOccupied.ToString().ToLower()"
+                                data-message="@room.StatusMessage">
+                            @room.Number
+                        </button>
+                    </div>
+                }
+            </div>
+        }
+    </div>
 </div>
+
+<!-- Модальное окно -->
+<div class="modal fade" id="roomModal" tabindex="-1" aria-hidden="true">
+    <div class="modal-dialog modal-dialog-centered">
+        <div class="modal-content border-0 shadow-lg">
+            <div class="modal-header border-bottom-0">
+                <h5 class="modal-title fw-bold" id="modalRoomNumber">Аудитория</h5>
+                <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+            </div>
+            <div class="modal-body">
+                <p id="modalMessage" class="fs-5"></p>
+            </div>
+            <div class="modal-footer border-top-0" id="modalFooter">
+                <!-- Кнопки -->
+            </div>
+        </div>
+    </div>
+</div>
+
+@section Scripts {
+    <script>
+        document.addEventListener("DOMContentLoaded", function () {
+            const roomButtons = document.querySelectorAll('.room-btn');
+            const modalElement = document.getElementById('roomModal');
+            const modal = new bootstrap.Modal(modalElement);
+            
+            const modalRoomNumber = document.getElementById('modalRoomNumber');
+            const modalMessage = document.getElementById('modalMessage');
+            const modalFooter = document.getElementById('modalFooter');
+
+            roomButtons.forEach(btn => {
+                btn.addEventListener('click', function () {
+                    const roomNumber = this.getAttribute('data-room-number');
+                    const isOccupied = this.getAttribute('data-is-occupied') === 'true';
+                    const message = this.getAttribute('data-message');
+
+                    modalRoomNumber.textContent = `Аудитория ${roomNumber}`;
+                    modalMessage.textContent = message;
+                    
+                    modalFooter.innerHTML = '';
+
+                    if (!isOccupied) {
+                        // Если свободна — даем кнопку "Занять"
+                        modalFooter.innerHTML = `
+                            <button type="button" class="btn btn-secondary rounded-pill" data-bs-dismiss="modal">Отмена</button>
+                            <form method="post" asp-action="MarkOccupied" class="d-inline">
+                                <input type="hidden" name="roomId" value="${roomNumber}" />
+                                <button type="submit" class="btn btn-danger rounded-pill px-4">Занять</button>
+                            </form>
+                        `;
+                    } else {
+                        // Если занята — только кнопка "Закрыть"
+                        modalFooter.innerHTML = `<button type="button" class="btn btn-secondary rounded-pill px-4" data-bs-dismiss="modal">Закрыть</button>`;
+                    }
+
+                    modal.show();
+                });
+            });
+        });
+    </script>
+}

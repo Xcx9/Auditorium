@@ -1,0 +1,26 @@
+﻿@{
+    ViewData["Title"] = "Настройки";
+}
+
+<div class="row justify-content-center">
+    <div class="col-md-6">
+        <div class="card shadow-sm border-0" style="background-color: var(--bs-tertiary-bg);">
+            <div class="card-body p-4">
+                <h4 class="fw-bold mb-4">Настройки приложения</h4>
+                
+                <h6 class="text-muted mb-3">Тема оформления</h6>
+                <div class="d-grid gap-2">
+                    <button class="btn btn-outline-secondary text-start py-2 px-3" onclick="applyTheme('light')">
+                        ☀️ Светлая
+                    </button>
+                    <button class="btn btn-outline-secondary text-start py-2 px-3" onclick="applyTheme('dark')">
+                        🌙 Темная
+                    </button>
+                    <button class="btn btn-outline-secondary text-start py-2 px-3" onclick="applyTheme('system')">
+                        💻 Системная
+                    </button>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>

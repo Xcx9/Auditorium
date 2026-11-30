@@ -5,6 +5,7 @@ using Auditorium.Infrastructure.Time;
 using Auditorium.Core.Services;
 using Auditorium.Infrastructure.Data;
 using Microsoft.EntityFrameworkCore;
+using Microsoft.AspNetCore.Authentication.Cookies;
 
 var refreshSchedule = args.FirstOrDefault() == "refresh-schedule";
 var builder = WebApplication.CreateBuilder(refreshSchedule ? [] : args);
@@ -22,6 +23,12 @@ builder.Services.AddScoped<ScheduleUpdater>();
 builder.Services.AddDbContextFactory<AppDbContext>(options =>
     options.UseSqlite(
         builder.Configuration.GetConnectionString("DefaultConnection")));
+builder.Services.AddAuthentication(CookieAuthenticationDefaults.AuthenticationScheme)
+    .AddCookie(options =>
+    {
+        options.LoginPath = "/Account/Login";
+        options.AccessDeniedPath = "/Account/Login";
+    });
 
 await using var app = builder.Build();
 
@@ -54,6 +61,8 @@ if (!app.Environment.IsDevelopment())
     app.UseExceptionHandler("/Home/Error");
     app.UseHsts();
 }
+
+
 
 /*using (var scope = app.Services.CreateScope())
 {
@@ -151,6 +160,7 @@ if (!app.Environment.IsDevelopment())
 */
 app.UseHttpsRedirection();
 app.UseRouting();
+app.UseAuthentication(); 
 app.UseAuthorization();
 
 app.MapStaticAssets();
@@ -159,5 +169,6 @@ app.MapControllerRoute(
     name: "default",
     pattern: "{controller=Home}/{action=Index}/{id?}")
     .WithStaticAssets();
+
 
 app.Run();

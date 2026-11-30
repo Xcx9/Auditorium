@@ -1,0 +1,45 @@
+﻿@{
+    Layout = null;
+    ViewData["Title"] = "Вход";
+}
+<!DOCTYPE html>
+<html lang="ru" data-bs-theme="dark"> <!-- По умолчанию темная тема как на скрине -->
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Вход - SmartCampus</title>
+    <link rel="stylesheet" href="~/lib/bootstrap/dist/css/bootstrap.min.css" />
+    <style>
+        body { background-color: #1a1d21; }
+        .login-card { background-color: #212529; border: 1px solid #343a40; }
+    </style>
+</head>
+<body class="d-flex align-items-center py-4" style="height: 100vh;">
+    <div class="container">
+        <div class="row justify-content-center">
+            <div class="col-md-4">
+                <div class="card shadow-lg login-card rounded-4">
+                    <div class="card-body p-5">
+                        <h3 class="text-center mb-4 text-light fw-bold">SmartCampus</h3>
+                        @if (ViewBag.Error != null)
+                        {
+                            <div class="alert alert-danger py-2">@ViewBag.Error</div>
+                        }
+                        <form asp-action="Login" method="post">
+                            <div class="mb-3">
+                                <label class="form-label text-muted">Логин</label>
+                                <input type="text" name="login" class="form-control bg-dark text-light border-secondary" required />
+                            </div>
+                            <div class="mb-4">
+                                <label class="form-label text-muted">Пароль</label>
+                                <input type="password" name="password" class="form-control bg-dark text-light border-secondary" required />
+                            </div>
+                            <button type="submit" class="btn btn-primary w-100 py-2 fw-bold rounded-pill">Войти</button>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</body>
+</html>
