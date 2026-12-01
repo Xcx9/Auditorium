@@ -1,0 +1,2078 @@
+<?xml version="1.0" encoding="utf-8"?>
+<coverage line-rate="0.8928" branch-rate="0.7978000000000001" version="1.9" timestamp="1796067449" lines-covered="350" lines-valid="392" branches-covered="150" branches-valid="188">
+  <sources>
+    <source>/tmp/auditorium-lr6.oKQyRA/Auditorium.Core/</source>
+  </sources>
+  <packages>
+    <package name="Auditorium.Core" line-rate="0.8928" branch-rate="0.7978000000000001" complexity="272">
+      <classes>
+        <class name="System.Text.RegularExpressions.Generated.&lt;RegexGenerator_g&gt;F4DDF67184C74DC761083256D373AA88354AC94CE52A1E8138145E6914268348C__LoginPattern_0" filename="obj/Debug/net10.0/System.Text.RegularExpressions.Generator/System.Text.RegularExpressions.Generator.RegexGenerator/RegexGenerator.g.cs" line-rate="1" branch-rate="1" complexity="2">
+          <methods>
+            <method name=".ctor" signature="()" line-rate="1" branch-rate="1" complexity="1">
+              <lines>
+                <line number="46" hits="1" branch="False" />
+                <line number="47" hits="1" branch="False" />
+                <line number="48" hits="1" branch="False" />
+                <line number="49" hits="1" branch="False" />
+                <line number="50" hits="1" branch="False" />
+                <line number="51" hits="1" branch="False" />
+                <line number="52" hits="1" branch="False" />
+                <line number="53" hits="1" branch="False" />
+                <line number="54" hits="1" branch="False" />
+              </lines>
+            </method>
+            <method name=".cctor" signature="()" line-rate="1" branch-rate="1" complexity="1">
+              <lines>
+                <line number="43" hits="1" branch="False" />
+              </lines>
+            </method>
+          </methods>
+          <lines>
+            <line number="46" hits="1" branch="False" />
+            <line number="47" hits="1" branch="False" />
+            <line number="48" hits="1" branch="False" />
+            <line number="49" hits="1" branch="False" />
+            <line number="50" hits="1" branch="False" />
+            <line number="51" hits="1" branch="False" />
+            <line number="52" hits="1" branch="False" />
+            <line number="53" hits="1" branch="False" />
+            <line number="54" hits="1" branch="False" />
+            <line number="43" hits="1" branch="False" />
+          </lines>
+        </class>
+        <class name="System.Text.RegularExpressions.Generated.&lt;RegexGenerator_g&gt;F4DDF67184C74DC761083256D373AA88354AC94CE52A1E8138145E6914268348C__LoginPattern_0/RunnerFactory" filename="obj/Debug/net10.0/System.Text.RegularExpressions.Generator/System.Text.RegularExpressions.Generator.RegexGenerator/RegexGenerator.g.cs" line-rate="1" branch-rate="1" complexity="1">
+          <methods>
+            <method name="CreateInstance" signature="()" line-rate="1" branch-rate="1" complexity="1">
+              <lines>
+                <line number="60" hits="1" branch="False" />
+              </lines>
+            </method>
+          </methods>
+          <lines>
+            <line number="60" hits="1" branch="False" />
+          </lines>
+        </class>
+        <class name="System.Text.RegularExpressions.Generated.&lt;RegexGenerator_g&gt;F4DDF67184C74DC761083256D373AA88354AC94CE52A1E8138145E6914268348C__LoginPattern_0/RunnerFactory/Runner" filename="obj/Debug/net10.0/System.Text.RegularExpressions.Generator/System.Text.RegularExpressions.Generator.RegexGenerator/RegexGenerator.g.cs" line-rate="0.9301999999999999" branch-rate="0.909" complexity="22">
+          <methods>
+            <method name="Scan" signature="(System.ReadOnlySpan`1&lt;System.Char&gt;)" line-rate="1" branch-rate="1" complexity="4">
+              <lines>
+                <line number="68" hits="19" branch="False" />
+                <line number="70" hits="19" branch="True" condition-coverage="100% (4/4)">
+                  <conditions>
+                    <condition number="8" type="jump" coverage="100%" />
+                    <condition number="25" type="jump" coverage="100%" />
+                  </conditions>
+                </line>
+                <line number="71" hits="3" branch="False" />
+                <line number="72" hits="3" branch="False" />
+                <line number="73" hits="3" branch="False" />
+                <line number="74" hits="19" branch="False" />
+              </lines>
+            </method>
+            <method name="TryFindNextPossibleStartingPosition" signature="(System.ReadOnlySpan`1&lt;System.Char&gt;)" line-rate="0.909" branch-rate="0.75" complexity="4">
+              <lines>
+                <line number="80" hits="19" branch="False" />
+                <line number="81" hits="19" branch="False" />
+                <line number="84" hits="19" branch="True" condition-coverage="100% (2/2)">
+                  <conditions>
+                    <condition number="25" type="jump" coverage="100%" />
+                  </conditions>
+                </line>
+                <line number="85" hits="17" branch="False" />
+                <line number="87" hits="17" branch="True" condition-coverage="50% (1/2)">
+                  <conditions>
+                    <condition number="34" type="jump" coverage="50%" />
+                  </conditions>
+                </line>
+                <line number="88" hits="17" branch="False" />
+                <line number="89" hits="17" branch="False" />
+                <line number="91" hits="0" branch="False" />
+                <line number="94" hits="2" branch="False" />
+                <line number="95" hits="2" branch="False" />
+                <line number="96" hits="19" branch="False" />
+              </lines>
+            </method>
+            <method name="TryMatchAtCurrentPosition" signature="(System.ReadOnlySpan`1&lt;System.Char&gt;)" line-rate="0.9229999999999999" branch-rate="0.9285" complexity="14">
+              <lines>
+                <line number="102" hits="17" branch="False" />
+                <line number="103" hits="17" branch="False" />
+                <line number="104" hits="17" branch="False" />
+                <line number="106" hits="17" branch="False" />
+                <line number="109" hits="17" branch="True" condition-coverage="50% (1/2)">
+                  <conditions>
+                    <condition number="27" type="jump" coverage="50%" />
+                  </conditions>
+                </line>
+                <line number="110" hits="0" branch="False" />
+                <line number="111" hits="0" branch="False" />
+                <line number="115" hits="17" branch="False" />
+                <line number="116" hits="17" branch="False" />
+                <line number="117" hits="293" branch="True" condition-coverage="100% (8/8)">
+                  <conditions>
+                    <condition number="121" type="jump" coverage="100%" />
+                    <condition number="56" type="jump" coverage="100%" />
+                    <condition number="67" type="jump" coverage="100%" />
+                    <condition number="83" type="jump" coverage="100%" />
+                  </conditions>
+                </line>
+                <line number="118" hits="276" branch="False" />
+                <line number="119" hits="276" branch="False" />
+                <line number="120" hits="276" branch="False" />
+                <line number="122" hits="17" branch="True" condition-coverage="100% (2/2)">
+                  <conditions>
+                    <condition number="132" type="jump" coverage="100%" />
+                  </conditions>
+                </line>
+                <line number="123" hits="1" branch="False" />
+                <line number="124" hits="1" branch="False" />
+                <line number="127" hits="16" branch="False" />
+                <line number="128" hits="16" branch="False" />
+                <line number="129" hits="16" branch="False" />
+                <line number="132" hits="16" branch="True" condition-coverage="100% (2/2)">
+                  <conditions>
+                    <condition number="170" type="jump" coverage="100%" />
+                  </conditions>
+                </line>
+                <line number="133" hits="2" branch="False" />
+                <line number="134" hits="2" branch="False" />
+                <line number="138" hits="14" branch="False" />
+                <line number="139" hits="14" branch="False" />
+                <line number="140" hits="14" branch="False" />
+                <line number="141" hits="17" branch="False" />
+              </lines>
+            </method>
+          </methods>
+          <lines>
+            <line number="68" hits="19" branch="False" />
+            <line number="70" hits="19" branch="True" condition-coverage="100% (4/4)">
+              <conditions>
+                <condition number="8" type="jump" coverage="100%" />
+                <condition number="25" type="jump" coverage="100%" />
+              </conditions>
+            </line>
+            <line number="71" hits="3" branch="False" />
+            <line number="72" hits="3" branch="False" />
+            <line number="73" hits="3" branch="False" />
+            <line number="74" hits="19" branch="False" />
+            <line number="80" hits="19" branch="False" />
+            <line number="81" hits="19" branch="False" />
+            <line number="84" hits="19" branch="True" condition-coverage="100% (2/2)">
+              <conditions>
+                <condition number="25" type="jump" coverage="100%" />
+              </conditions>
+            </line>
+            <line number="85" hits="17" branch="False" />
+            <line number="87" hits="17" branch="True" condition-coverage="50% (1/2)">
+              <conditions>
+                <condition number="34" type="jump" coverage="50%" />
+              </conditions>
+            </line>
+            <line number="88" hits="17" branch="False" />
+            <line number="89" hits="17" branch="False" />
+            <line number="91" hits="0" branch="False" />
+            <line number="94" hits="2" branch="False" />
+            <line number="95" hits="2" branch="False" />
+            <line number="96" hits="19" branch="False" />
+            <line number="102" hits="17" branch="False" />
+            <line number="103" hits="17" branch="False" />
+            <line number="104" hits="17" branch="False" />
+            <line number="106" hits="17" branch="False" />
+            <line number="109" hits="17" branch="True" condition-coverage="50% (1/2)">
+              <conditions>
+                <condition number="27" type="jump" coverage="50%" />
+              </conditions>
+            </line>
+            <line number="110" hits="0" branch="False" />
+            <line number="111" hits="0" branch="False" />
+            <line number="115" hits="17" branch="False" />
+            <line number="116" hits="17" branch="False" />
+            <line number="117" hits="293" branch="True" condition-coverage="100% (8/8)">
+              <conditions>
+                <condition number="121" type="jump" coverage="100%" />
+                <condition number="56" type="jump" coverage="100%" />
+                <condition number="67" type="jump" coverage="100%" />
+                <condition number="83" type="jump" coverage="100%" />
+              </conditions>
+            </line>
+            <line number="118" hits="276" branch="False" />
+            <line number="119" hits="276" branch="False" />
+            <line number="120" hits="276" branch="False" />
+            <line number="122" hits="17" branch="True" condition-coverage="100% (2/2)">
+              <conditions>
+                <condition number="132" type="jump" coverage="100%" />
+              </conditions>
+            </line>
+            <line number="123" hits="1" branch="False" />
+            <line number="124" hits="1" branch="False" />
+            <line number="127" hits="16" branch="False" />
+            <line number="128" hits="16" branch="False" />
+            <line number="129" hits="16" branch="False" />
+            <line number="132" hits="16" branch="True" condition-coverage="100% (2/2)">
+              <conditions>
+                <condition number="170" type="jump" coverage="100%" />
+              </conditions>
+            </line>
+            <line number="133" hits="2" branch="False" />
+            <line number="134" hits="2" branch="False" />
+            <line number="138" hits="14" branch="False" />
+            <line number="139" hits="14" branch="False" />
+            <line number="140" hits="14" branch="False" />
+            <line number="141" hits="17" branch="False" />
+          </lines>
+        </class>
+        <class name="System.Text.RegularExpressions.Generated.&lt;RegexGenerator_g&gt;F4DDF67184C74DC761083256D373AA88354AC94CE52A1E8138145E6914268348C__Utilities" filename="obj/Debug/net10.0/System.Text.RegularExpressions.Generator/System.Text.RegularExpressions.Generator.RegexGenerator/RegexGenerator.g.cs" line-rate="1" branch-rate="0.5" complexity="2">
+          <methods>
+            <method name=".cctor" signature="()" line-rate="1" branch-rate="0.5" complexity="2">
+              <lines>
+                <line number="152" hits="1" branch="True" condition-coverage="50% (1/2)">
+                  <conditions>
+                    <condition number="17" type="jump" coverage="50%" />
+                  </conditions>
+                </line>
+                <line number="155" hits="1" branch="False" />
+              </lines>
+            </method>
+          </methods>
+          <lines>
+            <line number="152" hits="1" branch="True" condition-coverage="50% (1/2)">
+              <conditions>
+                <condition number="17" type="jump" coverage="50%" />
+              </conditions>
+            </line>
+            <line number="155" hits="1" branch="False" />
+          </lines>
+        </class>
+        <class name="Auditorium.Core.Authentication.AuthRules" filename="obj/Debug/net10.0/System.Text.RegularExpressions.Generator/System.Text.RegularExpressions.Generator.RegexGenerator/RegexGenerator.g.cs" line-rate="1" branch-rate="1" complexity="1">
+          <methods>
+            <method name="LoginPattern" signature="()" line-rate="1" branch-rate="1" complexity="1">
+              <lines>
+                <line number="22" hits="19" branch="False" />
+              </lines>
+            </method>
+          </methods>
+          <lines>
+            <line number="22" hits="19" branch="False" />
+          </lines>
+        </class>
+        <class name="Auditorium.Core.Services.AuthService" filename="Services/AuthService.cs" line-rate="1" branch-rate="1" complexity="1">
+          <methods>
+            <method name=".ctor" signature="(Auditorium.Core.Interfaces.IUserRepository,Auditorium.Core.Interfaces.IPasswordHasher)" line-rate="1" branch-rate="1" complexity="1">
+              <lines>
+                <line number="7" hits="12" branch="False" />
+              </lines>
+            </method>
+          </methods>
+          <lines>
+            <line number="7" hits="12" branch="False" />
+          </lines>
+        </class>
+        <class name="Auditorium.Core.Services.AuthService/&lt;LoginAsync&gt;d__4" filename="Services/AuthService.cs" line-rate="0.9166" branch-rate="0.7857" complexity="14">
+          <methods>
+            <method name="MoveNext" signature="()" line-rate="0.9166" branch-rate="0.7857" complexity="14">
+              <lines>
+                <line number="23" hits="4" branch="False" />
+                <line number="25" hits="4" branch="True" condition-coverage="50% (3/6)">
+                  <conditions>
+                    <condition number="40" type="jump" coverage="50%" />
+                    <condition number="53" type="jump" coverage="50%" />
+                    <condition number="78" type="jump" coverage="50%" />
+                  </conditions>
+                </line>
+                <line number="26" hits="4" branch="False" />
+                <line number="27" hits="0" branch="False" />
+                <line number="28" hits="4" branch="False" />
+                <line number="29" hits="4" branch="True" condition-coverage="100% (2/2)">
+                  <conditions>
+                    <condition number="259" type="jump" coverage="100%" />
+                  </conditions>
+                </line>
+                <line number="31" hits="4" branch="True" condition-coverage="100% (4/4)">
+                  <conditions>
+                    <condition number="292" type="jump" coverage="100%" />
+                    <condition number="310" type="jump" coverage="100%" />
+                  </conditions>
+                </line>
+                <line number="32" hits="2" branch="False" />
+                <line number="33" hits="2" branch="True" condition-coverage="100% (2/2)">
+                  <conditions>
+                    <condition number="337" type="jump" coverage="100%" />
+                  </conditions>
+                </line>
+                <line number="34" hits="1" branch="False" />
+                <line number="35" hits="2" branch="False" />
+                <line number="36" hits="4" branch="False" />
+              </lines>
+            </method>
+          </methods>
+          <lines>
+            <line number="23" hits="4" branch="False" />
+            <line number="25" hits="4" branch="True" condition-coverage="50% (3/6)">
+              <conditions>
+                <condition number="40" type="jump" coverage="50%" />
+                <condition number="53" type="jump" coverage="50%" />
+                <condition number="78" type="jump" coverage="50%" />
+              </conditions>
+            </line>
+            <line number="26" hits="4" branch="False" />
+            <line number="27" hits="0" branch="False" />
+            <line number="28" hits="4" branch="False" />
+            <line number="29" hits="4" branch="True" condition-coverage="100% (2/2)">
+              <conditions>
+                <condition number="259" type="jump" coverage="100%" />
+              </conditions>
+            </line>
+            <line number="31" hits="4" branch="True" condition-coverage="100% (4/4)">
+              <conditions>
+                <condition number="292" type="jump" coverage="100%" />
+                <condition number="310" type="jump" coverage="100%" />
+              </conditions>
+            </line>
+            <line number="32" hits="2" branch="False" />
+            <line number="33" hits="2" branch="True" condition-coverage="100% (2/2)">
+              <conditions>
+                <condition number="337" type="jump" coverage="100%" />
+              </conditions>
+            </line>
+            <line number="34" hits="1" branch="False" />
+            <line number="35" hits="2" branch="False" />
+            <line number="36" hits="4" branch="False" />
+          </lines>
+        </class>
+        <class name="Auditorium.Core.Services.AuthService/&lt;RegisterAsync&gt;d__3" filename="Services/AuthService.cs" line-rate="1" branch-rate="1" complexity="6">
+          <methods>
+            <method name="MoveNext" signature="()" line-rate="1" branch-rate="1" complexity="6">
+              <lines>
+                <line number="11" hits="13" branch="False" />
+                <line number="12" hits="17" branch="True" condition-coverage="100% (2/2)">
+                  <conditions>
+                    <condition number="34" type="jump" coverage="100%" />
+                  </conditions>
+                </line>
+                <line number="13" hits="12" branch="True" condition-coverage="100% (2/2)">
+                  <conditions>
+                    <condition number="64" type="jump" coverage="100%" />
+                  </conditions>
+                </line>
+                <line number="14" hits="6" branch="False" />
+                <line number="16" hits="6" branch="True" condition-coverage="100% (2/2)">
+                  <conditions>
+                    <condition number="262" type="jump" coverage="100%" />
+                  </conditions>
+                </line>
+                <line number="17" hits="2" branch="False" />
+                <line number="18" hits="4" branch="False" />
+                <line number="19" hits="13" branch="False" />
+              </lines>
+            </method>
+          </methods>
+          <lines>
+            <line number="11" hits="13" branch="False" />
+            <line number="12" hits="17" branch="True" condition-coverage="100% (2/2)">
+              <conditions>
+                <condition number="34" type="jump" coverage="100%" />
+              </conditions>
+            </line>
+            <line number="13" hits="12" branch="True" condition-coverage="100% (2/2)">
+              <conditions>
+                <condition number="64" type="jump" coverage="100%" />
+              </conditions>
+            </line>
+            <line number="14" hits="6" branch="False" />
+            <line number="16" hits="6" branch="True" condition-coverage="100% (2/2)">
+              <conditions>
+                <condition number="262" type="jump" coverage="100%" />
+              </conditions>
+            </line>
+            <line number="17" hits="2" branch="False" />
+            <line number="18" hits="4" branch="False" />
+            <line number="19" hits="13" branch="False" />
+          </lines>
+        </class>
+        <class name="Auditorium.Core.Services.FreeRoomSearchResult" filename="Services/CampusService.cs" line-rate="1" branch-rate="1" complexity="6">
+          <methods>
+            <method name="get_Rooms" signature="()" line-rate="1" branch-rate="1" complexity="1">
+              <lines>
+                <line number="14" hits="1" branch="False" />
+              </lines>
+            </method>
+            <method name="get_MatchingRoomCount" signature="()" line-rate="1" branch-rate="1" complexity="1">
+              <lines>
+                <line number="15" hits="2" branch="False" />
+              </lines>
+            </method>
+            <method name="get_RoomsWithoutScheduleCount" signature="()" line-rate="1" branch-rate="1" complexity="1">
+              <lines>
+                <line number="16" hits="2" branch="False" />
+              </lines>
+            </method>
+            <method name="get_HasScheduleCoverage" signature="()" line-rate="1" branch-rate="1" complexity="1">
+              <lines>
+                <line number="17" hits="3" branch="False" />
+              </lines>
+            </method>
+            <method name="get_ScheduleState" signature="()" line-rate="1" branch-rate="1" complexity="1">
+              <lines>
+                <line number="18" hits="5" branch="False" />
+              </lines>
+            </method>
+            <method name=".ctor" signature="(System.Collections.Generic.IReadOnlyList`1&lt;Auditorium.Core.Services.RoomStatusInfo&gt;,System.Int32,System.Int32,System.Boolean,Auditorium.Core.DTOs.ScheduleSnapshotState)" line-rate="1" branch-rate="1" complexity="1">
+              <lines>
+                <line number="13" hits="3" branch="False" />
+              </lines>
+            </method>
+          </methods>
+          <lines>
+            <line number="14" hits="1" branch="False" />
+            <line number="15" hits="2" branch="False" />
+            <line number="16" hits="2" branch="False" />
+            <line number="17" hits="3" branch="False" />
+            <line number="18" hits="5" branch="False" />
+            <line number="13" hits="3" branch="False" />
+          </lines>
+        </class>
+        <class name="Auditorium.Core.Services.RoomDetailsResult" filename="Services/CampusService.cs" line-rate="1" branch-rate="1" complexity="3">
+          <methods>
+            <method name="get_RoomInfo" signature="()" line-rate="1" branch-rate="1" complexity="1">
+              <lines>
+                <line number="21" hits="3" branch="False" />
+              </lines>
+            </method>
+            <method name="get_ScheduleState" signature="()" line-rate="1" branch-rate="1" complexity="1">
+              <lines>
+                <line number="22" hits="4" branch="False" />
+              </lines>
+            </method>
+            <method name=".ctor" signature="(Auditorium.Core.Services.RoomStatusInfo,Auditorium.Core.DTOs.ScheduleSnapshotState)" line-rate="1" branch-rate="1" complexity="1">
+              <lines>
+                <line number="20" hits="3" branch="False" />
+              </lines>
+            </method>
+          </methods>
+          <lines>
+            <line number="21" hits="3" branch="False" />
+            <line number="22" hits="4" branch="False" />
+            <line number="20" hits="3" branch="False" />
+          </lines>
+        </class>
+        <class name="Auditorium.Core.Services.RoomStatusInfo" filename="Services/CampusService.cs" line-rate="1" branch-rate="1" complexity="3">
+          <methods>
+            <method name="get_Room" signature="()" line-rate="1" branch-rate="1" complexity="1">
+              <lines>
+                <line number="26" hits="16" branch="False" />
+              </lines>
+            </method>
+            <method name="get_State" signature="()" line-rate="1" branch-rate="1" complexity="1">
+              <lines>
+                <line number="27" hits="13" branch="False" />
+              </lines>
+            </method>
+            <method name=".ctor" signature="(Auditorium.Core.Entities.Room,System.Nullable`1&lt;Auditorium.Core.Services.RoomState&gt;)" line-rate="1" branch-rate="1" complexity="1">
+              <lines>
+                <line number="29" hits="15" branch="False" />
+                <line number="30" hits="15" branch="False" />
+                <line number="31" hits="15" branch="False" />
+                <line number="32" hits="15" branch="False" />
+                <line number="33" hits="15" branch="False" />
+              </lines>
+            </method>
+          </methods>
+          <lines>
+            <line number="26" hits="16" branch="False" />
+            <line number="27" hits="13" branch="False" />
+            <line number="29" hits="15" branch="False" />
+            <line number="30" hits="15" branch="False" />
+            <line number="31" hits="15" branch="False" />
+            <line number="32" hits="15" branch="False" />
+            <line number="33" hits="15" branch="False" />
+          </lines>
+        </class>
+        <class name="Auditorium.Core.Services.CampusService" filename="Services/CampusService.cs" line-rate="0.6666" branch-rate="1" complexity="5">
+          <methods>
+            <method name="HasScheduleFor" signature="(Auditorium.Core.Entities.Room,System.DateTimeOffset)" line-rate="1" branch-rate="1" complexity="1">
+              <lines>
+                <line number="65" hits="9" branch="False" />
+              </lines>
+            </method>
+            <method name="FindNearOfficialLesson" signature="(System.Int32)" line-rate="0" branch-rate="1" complexity="1">
+              <lines>
+                <line number="68" hits="0" branch="False" />
+              </lines>
+            </method>
+            <method name="ReleaseDueMarks" signature="()" line-rate="0" branch-rate="1" complexity="1">
+              <lines>
+                <line number="188" hits="0" branch="False" />
+              </lines>
+            </method>
+            <method name="ReleaseDueMarks" signature="(System.DateTimeOffset)" line-rate="0" branch-rate="1" complexity="1">
+              <lines>
+                <line number="191" hits="0" branch="False" />
+              </lines>
+            </method>
+            <method name=".ctor" signature="(Auditorium.Core.Interfaces.ICampusStore,Auditorium.Core.Interfaces.IClock)" line-rate="1" branch-rate="1" complexity="1">
+              <lines>
+                <line number="41" hits="9" branch="False" />
+                <line number="42" hits="9" branch="False" />
+                <line number="43" hits="9" branch="False" />
+                <line number="44" hits="9" branch="False" />
+                <line number="45" hits="9" branch="False" />
+              </lines>
+            </method>
+          </methods>
+          <lines>
+            <line number="65" hits="9" branch="False" />
+            <line number="68" hits="0" branch="False" />
+            <line number="188" hits="0" branch="False" />
+            <line number="191" hits="0" branch="False" />
+            <line number="41" hits="9" branch="False" />
+            <line number="42" hits="9" branch="False" />
+            <line number="43" hits="9" branch="False" />
+            <line number="44" hits="9" branch="False" />
+            <line number="45" hits="9" branch="False" />
+          </lines>
+        </class>
+        <class name="Auditorium.Core.Services.CampusService/&lt;&gt;c" filename="Services/CampusService.cs" line-rate="1" branch-rate="1" complexity="3">
+          <methods>
+            <method name="&lt;FindFree&gt;b__8_1" signature="(Auditorium.Core.Services.RoomStatusInfo)" line-rate="1" branch-rate="1" complexity="1">
+              <lines>
+                <line number="95" hits="4" branch="False" />
+              </lines>
+            </method>
+            <method name="&lt;FindFree&gt;b__8_2" signature="(Auditorium.Core.Services.RoomStatusInfo)" line-rate="1" branch-rate="1" complexity="1">
+              <lines>
+                <line number="99" hits="7" branch="False" />
+              </lines>
+            </method>
+            <method name="&lt;FindFree&gt;b__8_3" signature="(Auditorium.Core.Services.RoomStatusInfo)" line-rate="1" branch-rate="1" complexity="1">
+              <lines>
+                <line number="105" hits="2" branch="False" />
+              </lines>
+            </method>
+          </methods>
+          <lines>
+            <line number="95" hits="4" branch="False" />
+            <line number="99" hits="7" branch="False" />
+            <line number="105" hits="2" branch="False" />
+          </lines>
+        </class>
+        <class name="Auditorium.Core.Services.CampusService/&lt;&gt;c__DisplayClass7_0" filename="Services/CampusService.cs" line-rate="1" branch-rate="1" complexity="1">
+          <methods>
+            <method name="&lt;GetRooms&gt;b__0" signature="(Auditorium.Core.Entities.Room)" line-rate="1" branch-rate="1" complexity="1">
+              <lines>
+                <line number="77" hits="16" branch="False" />
+              </lines>
+            </method>
+          </methods>
+          <lines>
+            <line number="77" hits="16" branch="False" />
+          </lines>
+        </class>
+        <class name="Auditorium.Core.Services.CampusService/&lt;&gt;c__DisplayClass8_0" filename="Services/CampusService.cs" line-rate="1" branch-rate="0.75" complexity="4">
+          <methods>
+            <method name="&lt;FindFree&gt;b__0" signature="(Auditorium.Core.Services.RoomStatusInfo)" line-rate="1" branch-rate="0.75" complexity="4">
+              <lines>
+                <line number="88" hits="9" branch="True" condition-coverage="75% (3/4)">
+                  <conditions>
+                    <condition number="17" type="jump" coverage="100%" />
+                    <condition number="30" type="jump" coverage="50%" />
+                  </conditions>
+                </line>
+                <line number="89" hits="9" branch="False" />
+                <line number="90" hits="9" branch="False" />
+                <line number="91" hits="9" branch="False" />
+              </lines>
+            </method>
+          </methods>
+          <lines>
+            <line number="88" hits="9" branch="True" condition-coverage="75% (3/4)">
+              <conditions>
+                <condition number="17" type="jump" coverage="100%" />
+                <condition number="30" type="jump" coverage="50%" />
+              </conditions>
+            </line>
+            <line number="89" hits="9" branch="False" />
+            <line number="90" hits="9" branch="False" />
+            <line number="91" hits="9" branch="False" />
+          </lines>
+        </class>
+        <class name="Auditorium.Core.Services.CampusService/&lt;CancelMark&gt;d__12" filename="Services/CampusService.cs" line-rate="0.8946999999999999" branch-rate="0.8332999999999999" complexity="12">
+          <methods>
+            <method name="MoveNext" signature="()" line-rate="0.8946999999999999" branch-rate="0.8332999999999999" complexity="12">
+              <lines>
+                <line number="166" hits="6" branch="False" />
+                <line number="167" hits="6" branch="False" />
+                <line number="168" hits="6" branch="False" />
+                <line number="169" hits="6" branch="True" condition-coverage="50% (1/2)">
+                  <conditions>
+                    <condition number="311" type="jump" coverage="50%" />
+                  </conditions>
+                </line>
+                <line number="170" hits="0" branch="False" />
+                <line number="171" hits="6" branch="False" />
+                <line number="173" hits="6" branch="True" condition-coverage="100% (2/2)">
+                  <conditions>
+                    <condition number="489" type="jump" coverage="100%" />
+                  </conditions>
+                </line>
+                <line number="174" hits="1" branch="False" />
+                <line number="175" hits="5" branch="True" condition-coverage="100% (2/2)">
+                  <conditions>
+                    <condition number="534" type="jump" coverage="100%" />
+                  </conditions>
+                </line>
+                <line number="176" hits="1" branch="False" />
+                <line number="177" hits="4" branch="True" condition-coverage="50% (1/2)">
+                  <conditions>
+                    <condition number="577" type="jump" coverage="50%" />
+                  </conditions>
+                </line>
+                <line number="178" hits="0" branch="False" />
+                <line number="179" hits="4" branch="True" condition-coverage="100% (2/2)">
+                  <conditions>
+                    <condition number="622" type="jump" coverage="100%" />
+                  </conditions>
+                </line>
+                <line number="180" hits="1" branch="False" />
+                <line number="181" hits="1" branch="False" />
+                <line number="182" hits="3" branch="True" condition-coverage="100% (2/2)">
+                  <conditions>
+                    <condition number="780" type="jump" coverage="100%" />
+                  </conditions>
+                </line>
+                <line number="183" hits="1" branch="False" />
+                <line number="185" hits="2" branch="False" />
+                <line number="186" hits="5" branch="False" />
+              </lines>
+            </method>
+          </methods>
+          <lines>
+            <line number="166" hits="6" branch="False" />
+            <line number="167" hits="6" branch="False" />
+            <line number="168" hits="6" branch="False" />
+            <line number="169" hits="6" branch="True" condition-coverage="50% (1/2)">
+              <conditions>
+                <condition number="311" type="jump" coverage="50%" />
+              </conditions>
+            </line>
+            <line number="170" hits="0" branch="False" />
+            <line number="171" hits="6" branch="False" />
+            <line number="173" hits="6" branch="True" condition-coverage="100% (2/2)">
+              <conditions>
+                <condition number="489" type="jump" coverage="100%" />
+              </conditions>
+            </line>
+            <line number="174" hits="1" branch="False" />
+            <line number="175" hits="5" branch="True" condition-coverage="100% (2/2)">
+              <conditions>
+                <condition number="534" type="jump" coverage="100%" />
+              </conditions>
+            </line>
+            <line number="176" hits="1" branch="False" />
+            <line number="177" hits="4" branch="True" condition-coverage="50% (1/2)">
+              <conditions>
+                <condition number="577" type="jump" coverage="50%" />
+              </conditions>
+            </line>
+            <line number="178" hits="0" branch="False" />
+            <line number="179" hits="4" branch="True" condition-coverage="100% (2/2)">
+              <conditions>
+                <condition number="622" type="jump" coverage="100%" />
+              </conditions>
+            </line>
+            <line number="180" hits="1" branch="False" />
+            <line number="181" hits="1" branch="False" />
+            <line number="182" hits="3" branch="True" condition-coverage="100% (2/2)">
+              <conditions>
+                <condition number="780" type="jump" coverage="100%" />
+              </conditions>
+            </line>
+            <line number="183" hits="1" branch="False" />
+            <line number="185" hits="2" branch="False" />
+            <line number="186" hits="5" branch="False" />
+          </lines>
+        </class>
+        <class name="Auditorium.Core.Services.CampusService/&lt;CreateMark&gt;d__11" filename="Services/CampusService.cs" line-rate="0.95" branch-rate="0.9166" complexity="12">
+          <methods>
+            <method name="MoveNext" signature="()" line-rate="0.95" branch-rate="0.9166" complexity="12">
+              <lines>
+                <line number="143" hits="11" branch="False" />
+                <line number="144" hits="11" branch="False" />
+                <line number="145" hits="11" branch="False" />
+                <line number="146" hits="11" branch="True" condition-coverage="100% (2/2)">
+                  <conditions>
+                    <condition number="338" type="jump" coverage="100%" />
+                  </conditions>
+                </line>
+                <line number="147" hits="1" branch="False" />
+                <line number="148" hits="10" branch="False" />
+                <line number="149" hits="11" branch="True" condition-coverage="100% (2/2)">
+                  <conditions>
+                    <condition number="516" type="jump" coverage="100%" />
+                  </conditions>
+                </line>
+                <line number="150" hits="9" branch="True" condition-coverage="100% (2/2)">
+                  <conditions>
+                    <condition number="565" type="jump" coverage="100%" />
+                  </conditions>
+                </line>
+                <line number="151" hits="1" branch="False" />
+                <line number="152" hits="8" branch="True" condition-coverage="100% (2/2)">
+                  <conditions>
+                    <condition number="717" type="jump" coverage="100%" />
+                  </conditions>
+                </line>
+                <line number="153" hits="1" branch="False" />
+                <line number="154" hits="7" branch="True" condition-coverage="100% (2/2)">
+                  <conditions>
+                    <condition number="882" type="jump" coverage="100%" />
+                  </conditions>
+                </line>
+                <line number="155" hits="2" branch="False" />
+                <line number="157" hits="5" branch="False" />
+                <line number="158" hits="5" branch="False" />
+                <line number="159" hits="5" branch="False" />
+                <line number="160" hits="5" branch="True" condition-coverage="50% (1/2)">
+                  <conditions>
+                    <condition number="1238" type="jump" coverage="50%" />
+                  </conditions>
+                </line>
+                <line number="161" hits="0" branch="False" />
+                <line number="162" hits="5" branch="False" />
+                <line number="163" hits="11" branch="False" />
+              </lines>
+            </method>
+          </methods>
+          <lines>
+            <line number="143" hits="11" branch="False" />
+            <line number="144" hits="11" branch="False" />
+            <line number="145" hits="11" branch="False" />
+            <line number="146" hits="11" branch="True" condition-coverage="100% (2/2)">
+              <conditions>
+                <condition number="338" type="jump" coverage="100%" />
+              </conditions>
+            </line>
+            <line number="147" hits="1" branch="False" />
+            <line number="148" hits="10" branch="False" />
+            <line number="149" hits="11" branch="True" condition-coverage="100% (2/2)">
+              <conditions>
+                <condition number="516" type="jump" coverage="100%" />
+              </conditions>
+            </line>
+            <line number="150" hits="9" branch="True" condition-coverage="100% (2/2)">
+              <conditions>
+                <condition number="565" type="jump" coverage="100%" />
+              </conditions>
+            </line>
+            <line number="151" hits="1" branch="False" />
+            <line number="152" hits="8" branch="True" condition-coverage="100% (2/2)">
+              <conditions>
+                <condition number="717" type="jump" coverage="100%" />
+              </conditions>
+            </line>
+            <line number="153" hits="1" branch="False" />
+            <line number="154" hits="7" branch="True" condition-coverage="100% (2/2)">
+              <conditions>
+                <condition number="882" type="jump" coverage="100%" />
+              </conditions>
+            </line>
+            <line number="155" hits="2" branch="False" />
+            <line number="157" hits="5" branch="False" />
+            <line number="158" hits="5" branch="False" />
+            <line number="159" hits="5" branch="False" />
+            <line number="160" hits="5" branch="True" condition-coverage="50% (1/2)">
+              <conditions>
+                <condition number="1238" type="jump" coverage="50%" />
+              </conditions>
+            </line>
+            <line number="161" hits="0" branch="False" />
+            <line number="162" hits="5" branch="False" />
+            <line number="163" hits="11" branch="False" />
+          </lines>
+        </class>
+        <class name="Auditorium.Core.Services.CampusService/&lt;FindFree&gt;d__8" filename="Services/CampusService.cs" line-rate="1" branch-rate="1" complexity="2">
+          <methods>
+            <method name="MoveNext" signature="()" line-rate="1" branch-rate="1" complexity="2">
+              <lines>
+                <line number="83" hits="3" branch="False" />
+                <line number="84" hits="3" branch="True" condition-coverage="100% (2/2)">
+                  <conditions>
+                    <condition number="70" type="jump" coverage="100%" />
+                  </conditions>
+                </line>
+                <line number="85" hits="3" branch="False" />
+                <line number="87" hits="3" branch="False" />
+                <line number="92" hits="3" branch="False" />
+                <line number="94" hits="3" branch="False" />
+                <line number="96" hits="3" branch="False" />
+                <line number="98" hits="3" branch="False" />
+                <line number="101" hits="3" branch="False" />
+                <line number="102" hits="3" branch="False" />
+                <line number="103" hits="3" branch="False" />
+                <line number="104" hits="3" branch="False" />
+                <line number="106" hits="3" branch="False" />
+                <line number="107" hits="3" branch="False" />
+              </lines>
+            </method>
+          </methods>
+          <lines>
+            <line number="83" hits="3" branch="False" />
+            <line number="84" hits="3" branch="True" condition-coverage="100% (2/2)">
+              <conditions>
+                <condition number="70" type="jump" coverage="100%" />
+              </conditions>
+            </line>
+            <line number="85" hits="3" branch="False" />
+            <line number="87" hits="3" branch="False" />
+            <line number="92" hits="3" branch="False" />
+            <line number="94" hits="3" branch="False" />
+            <line number="96" hits="3" branch="False" />
+            <line number="98" hits="3" branch="False" />
+            <line number="101" hits="3" branch="False" />
+            <line number="102" hits="3" branch="False" />
+            <line number="103" hits="3" branch="False" />
+            <line number="104" hits="3" branch="False" />
+            <line number="106" hits="3" branch="False" />
+            <line number="107" hits="3" branch="False" />
+          </lines>
+        </class>
+        <class name="Auditorium.Core.Services.CampusService/&lt;GetOwnMark&gt;d__10" filename="Services/CampusService.cs" line-rate="1" branch-rate="1" complexity="2">
+          <methods>
+            <method name="MoveNext" signature="()" line-rate="1" branch-rate="1" complexity="2">
+              <lines>
+                <line number="127" hits="5" branch="False" />
+                <line number="128" hits="5" branch="False" />
+                <line number="130" hits="5" branch="False" />
+                <line number="131" hits="5" branch="True" condition-coverage="100% (2/2)">
+                  <conditions>
+                    <condition number="295" type="jump" coverage="100%" />
+                  </conditions>
+                </line>
+                <line number="132" hits="2" branch="False" />
+                <line number="134" hits="3" branch="False" />
+                <line number="135" hits="3" branch="False" />
+                <line number="136" hits="3" branch="False" />
+                <line number="137" hits="3" branch="False" />
+                <line number="138" hits="3" branch="False" />
+                <line number="139" hits="3" branch="False" />
+                <line number="140" hits="5" branch="False" />
+              </lines>
+            </method>
+          </methods>
+          <lines>
+            <line number="127" hits="5" branch="False" />
+            <line number="128" hits="5" branch="False" />
+            <line number="130" hits="5" branch="False" />
+            <line number="131" hits="5" branch="True" condition-coverage="100% (2/2)">
+              <conditions>
+                <condition number="295" type="jump" coverage="100%" />
+              </conditions>
+            </line>
+            <line number="132" hits="2" branch="False" />
+            <line number="134" hits="3" branch="False" />
+            <line number="135" hits="3" branch="False" />
+            <line number="136" hits="3" branch="False" />
+            <line number="137" hits="3" branch="False" />
+            <line number="138" hits="3" branch="False" />
+            <line number="139" hits="3" branch="False" />
+            <line number="140" hits="5" branch="False" />
+          </lines>
+        </class>
+        <class name="Auditorium.Core.Services.CampusService/&lt;GetRoom&gt;d__9" filename="Services/CampusService.cs" line-rate="1" branch-rate="1" complexity="2">
+          <methods>
+            <method name="MoveNext" signature="()" line-rate="1" branch-rate="1" complexity="2">
+              <lines>
+                <line number="110" hits="4" branch="False" />
+                <line number="111" hits="4" branch="False" />
+                <line number="112" hits="4" branch="False" />
+                <line number="114" hits="4" branch="False" />
+                <line number="115" hits="4" branch="True" condition-coverage="100% (2/2)">
+                  <conditions>
+                    <condition number="330" type="jump" coverage="100%" />
+                  </conditions>
+                </line>
+                <line number="116" hits="1" branch="False" />
+                <line number="118" hits="3" branch="False" />
+                <line number="119" hits="3" branch="False" />
+                <line number="121" hits="3" branch="False" />
+                <line number="122" hits="3" branch="False" />
+                <line number="123" hits="3" branch="False" />
+                <line number="124" hits="4" branch="False" />
+              </lines>
+            </method>
+          </methods>
+          <lines>
+            <line number="110" hits="4" branch="False" />
+            <line number="111" hits="4" branch="False" />
+            <line number="112" hits="4" branch="False" />
+            <line number="114" hits="4" branch="False" />
+            <line number="115" hits="4" branch="True" condition-coverage="100% (2/2)">
+              <conditions>
+                <condition number="330" type="jump" coverage="100%" />
+              </conditions>
+            </line>
+            <line number="116" hits="1" branch="False" />
+            <line number="118" hits="3" branch="False" />
+            <line number="119" hits="3" branch="False" />
+            <line number="121" hits="3" branch="False" />
+            <line number="122" hits="3" branch="False" />
+            <line number="123" hits="3" branch="False" />
+            <line number="124" hits="4" branch="False" />
+          </lines>
+        </class>
+        <class name="Auditorium.Core.Services.CampusService/&lt;GetRooms&gt;d__7" filename="Services/CampusService.cs" line-rate="1" branch-rate="1" complexity="1">
+          <methods>
+            <method name="MoveNext" signature="()" line-rate="1" branch-rate="1" complexity="1">
+              <lines>
+                <line number="71" hits="4" branch="False" />
+                <line number="72" hits="4" branch="False" />
+                <line number="73" hits="4" branch="False" />
+                <line number="74" hits="4" branch="False" />
+                <line number="75" hits="4" branch="False" />
+                <line number="76" hits="4" branch="False" />
+                <line number="78" hits="4" branch="False" />
+                <line number="79" hits="4" branch="False" />
+              </lines>
+            </method>
+          </methods>
+          <lines>
+            <line number="71" hits="4" branch="False" />
+            <line number="72" hits="4" branch="False" />
+            <line number="73" hits="4" branch="False" />
+            <line number="74" hits="4" branch="False" />
+            <line number="75" hits="4" branch="False" />
+            <line number="76" hits="4" branch="False" />
+            <line number="78" hits="4" branch="False" />
+            <line number="79" hits="4" branch="False" />
+          </lines>
+        </class>
+        <class name="Auditorium.Core.Services.CampusService/&lt;GetStatusAt&gt;d__4" filename="Services/CampusService.cs" line-rate="1" branch-rate="1" complexity="4">
+          <methods>
+            <method name="MoveNext" signature="()" line-rate="1" branch-rate="1" complexity="4">
+              <lines>
+                <line number="56" hits="10" branch="False" />
+                <line number="57" hits="10" branch="False" />
+                <line number="58" hits="10" branch="True" condition-coverage="100% (4/4)">
+                  <conditions>
+                    <condition number="103" type="jump" coverage="100%" />
+                    <condition number="254" type="jump" coverage="100%" />
+                  </conditions>
+                </line>
+                <line number="59" hits="10" branch="False" />
+                <line number="60" hits="10" branch="False" />
+                <line number="61" hits="10" branch="False" />
+                <line number="62" hits="10" branch="False" />
+              </lines>
+            </method>
+          </methods>
+          <lines>
+            <line number="56" hits="10" branch="False" />
+            <line number="57" hits="10" branch="False" />
+            <line number="58" hits="10" branch="True" condition-coverage="100% (4/4)">
+              <conditions>
+                <condition number="103" type="jump" coverage="100%" />
+                <condition number="254" type="jump" coverage="100%" />
+              </conditions>
+            </line>
+            <line number="59" hits="10" branch="False" />
+            <line number="60" hits="10" branch="False" />
+            <line number="61" hits="10" branch="False" />
+            <line number="62" hits="10" branch="False" />
+          </lines>
+        </class>
+        <class name="Auditorium.Core.Services.CampusService/&lt;GetStatusNow&gt;d__3" filename="Services/CampusService.cs" line-rate="0" branch-rate="0" complexity="2">
+          <methods>
+            <method name="MoveNext" signature="()" line-rate="0" branch-rate="0" complexity="2">
+              <lines>
+                <line number="48" hits="0" branch="False" />
+                <line number="49" hits="0" branch="False" />
+                <line number="50" hits="0" branch="False" />
+                <line number="51" hits="0" branch="True" condition-coverage="0% (0/2)">
+                  <conditions>
+                    <condition number="299" type="jump" coverage="0%" />
+                  </conditions>
+                </line>
+                <line number="52" hits="0" branch="False" />
+                <line number="53" hits="0" branch="False" />
+              </lines>
+            </method>
+          </methods>
+          <lines>
+            <line number="48" hits="0" branch="False" />
+            <line number="49" hits="0" branch="False" />
+            <line number="50" hits="0" branch="False" />
+            <line number="51" hits="0" branch="True" condition-coverage="0% (0/2)">
+              <conditions>
+                <condition number="299" type="jump" coverage="0%" />
+              </conditions>
+            </line>
+            <line number="52" hits="0" branch="False" />
+            <line number="53" hits="0" branch="False" />
+          </lines>
+        </class>
+        <class name="Auditorium.Core.Services.CampusService/&lt;ReleaseDueMarksAt&gt;d__15" filename="Services/CampusService.cs" line-rate="1" branch-rate="1" complexity="1">
+          <methods>
+            <method name="MoveNext" signature="()" line-rate="1" branch-rate="1" complexity="1">
+              <lines>
+                <line number="194" hits="30" branch="False" />
+                <line number="195" hits="30" branch="False" />
+                <line number="196" hits="30" branch="False" />
+                <line number="197" hits="30" branch="False" />
+              </lines>
+            </method>
+          </methods>
+          <lines>
+            <line number="194" hits="30" branch="False" />
+            <line number="195" hits="30" branch="False" />
+            <line number="196" hits="30" branch="False" />
+            <line number="197" hits="30" branch="False" />
+          </lines>
+        </class>
+        <class name="Auditorium.Core.Services.ScheduleUpdater" filename="Services/ScheduleUpdater.cs" line-rate="0.5" branch-rate="1" complexity="2">
+          <methods>
+            <method name="GetSnapshotAsync" signature="(System.Threading.CancellationToken)" line-rate="0" branch-rate="1" complexity="1">
+              <lines>
+                <line number="10" hits="0" branch="False" />
+              </lines>
+            </method>
+            <method name=".ctor" signature="(Auditorium.Core.Interfaces.IScheduleParser,Auditorium.Core.Interfaces.IScheduleSnapshotStore)" line-rate="1" branch-rate="1" complexity="1">
+              <lines>
+                <line number="7" hits="7" branch="False" />
+              </lines>
+            </method>
+          </methods>
+          <lines>
+            <line number="10" hits="0" branch="False" />
+            <line number="7" hits="7" branch="False" />
+          </lines>
+        </class>
+        <class name="Auditorium.Core.Services.ScheduleUpdater/&lt;FailAsync&gt;d__5" filename="Services/ScheduleUpdater.cs" line-rate="0.625" branch-rate="1" complexity="1">
+          <methods>
+            <method name="MoveNext" signature="()" line-rate="0.625" branch-rate="1" complexity="1">
+              <lines>
+                <line number="31" hits="3" branch="False" />
+                <line number="33" hits="3" branch="False" />
+                <line number="34" hits="3" branch="False" />
+                <line number="35" hits="3" branch="False" />
+                <line number="37" hits="0" branch="False" />
+                <line number="38" hits="0" branch="False" />
+                <line number="39" hits="0" branch="False" />
+                <line number="41" hits="3" branch="False" />
+              </lines>
+            </method>
+          </methods>
+          <lines>
+            <line number="31" hits="3" branch="False" />
+            <line number="33" hits="3" branch="False" />
+            <line number="34" hits="3" branch="False" />
+            <line number="35" hits="3" branch="False" />
+            <line number="37" hits="0" branch="False" />
+            <line number="38" hits="0" branch="False" />
+            <line number="39" hits="0" branch="False" />
+            <line number="41" hits="3" branch="False" />
+          </lines>
+        </class>
+        <class name="Auditorium.Core.Services.ScheduleUpdater/&lt;Refresh&gt;d__4" filename="Services/ScheduleUpdater.cs" line-rate="1" branch-rate="1" complexity="2">
+          <methods>
+            <method name="MoveNext" signature="()" line-rate="1" branch-rate="1" complexity="2">
+              <lines>
+                <line number="14" hits="9" branch="False" />
+                <line number="15" hits="9" branch="False" />
+                <line number="16" hits="9" branch="True" condition-coverage="100% (2/2)">
+                  <conditions>
+                    <condition number="221" type="jump" coverage="100%" />
+                  </conditions>
+                </line>
+                <line number="17" hits="2" branch="False" />
+                <line number="20" hits="7" branch="False" />
+                <line number="21" hits="7" branch="False" />
+                <line number="22" hits="6" branch="False" />
+                <line number="24" hits="1" branch="False" />
+                <line number="25" hits="1" branch="False" />
+                <line number="26" hits="1" branch="False" />
+                <line number="28" hits="9" branch="False" />
+              </lines>
+            </method>
+          </methods>
+          <lines>
+            <line number="14" hits="9" branch="False" />
+            <line number="15" hits="9" branch="False" />
+            <line number="16" hits="9" branch="True" condition-coverage="100% (2/2)">
+              <conditions>
+                <condition number="221" type="jump" coverage="100%" />
+              </conditions>
+            </line>
+            <line number="17" hits="2" branch="False" />
+            <line number="20" hits="7" branch="False" />
+            <line number="21" hits="7" branch="False" />
+            <line number="22" hits="6" branch="False" />
+            <line number="24" hits="1" branch="False" />
+            <line number="25" hits="1" branch="False" />
+            <line number="26" hits="1" branch="False" />
+            <line number="28" hits="9" branch="False" />
+          </lines>
+        </class>
+        <class name="Auditorium.Core.Interfaces.ScheduleStorageException" filename="Interfaces/IScheduleSnapshotStore.cs" line-rate="1" branch-rate="1" complexity="1">
+          <methods>
+            <method name=".ctor" signature="(System.String,System.Exception)" line-rate="1" branch-rate="1" complexity="1">
+              <lines>
+                <line number="14" hits="1" branch="False" />
+              </lines>
+            </method>
+          </methods>
+          <lines>
+            <line number="14" hits="1" branch="False" />
+          </lines>
+        </class>
+        <class name="Auditorium.Core.Entities.Lesson" filename="Entities/Lesson.cs" line-rate="0.8" branch-rate="0.1666" complexity="13">
+          <methods>
+            <method name="get_Id" signature="()" line-rate="0" branch-rate="1" complexity="1">
+              <lines>
+                <line number="28" hits="0" branch="False" />
+              </lines>
+            </method>
+            <method name="get_RoomId" signature="()" line-rate="1" branch-rate="1" complexity="1">
+              <lines>
+                <line number="29" hits="2" branch="False" />
+              </lines>
+            </method>
+            <method name="get_StartsAt" signature="()" line-rate="1" branch-rate="1" complexity="1">
+              <lines>
+                <line number="30" hits="15" branch="False" />
+              </lines>
+            </method>
+            <method name="get_EndsAt" signature="()" line-rate="1" branch-rate="1" complexity="1">
+              <lines>
+                <line number="31" hits="8" branch="False" />
+              </lines>
+            </method>
+            <method name="get_Room" signature="()" line-rate="1" branch-rate="1" complexity="1">
+              <lines>
+                <line number="32" hits="63" branch="False" />
+              </lines>
+            </method>
+            <method name="IsActiveAt" signature="(System.DateTimeOffset)" line-rate="0" branch-rate="0" complexity="2">
+              <lines>
+                <line number="34" hits="0" branch="True" condition-coverage="0% (0/2)">
+                  <conditions>
+                    <condition number="12" type="jump" coverage="0%" />
+                  </conditions>
+                </line>
+              </lines>
+            </method>
+            <method name="NextStartAfter" signature="(System.DateTimeOffset)" line-rate="0" branch-rate="0" complexity="2">
+              <lines>
+                <line number="35" hits="0" branch="True" condition-coverage="0% (0/2)">
+                  <conditions>
+                    <condition number="12" type="jump" coverage="0%" />
+                  </conditions>
+                </line>
+              </lines>
+            </method>
+            <method name=".ctor" signature="()" line-rate="1" branch-rate="1" complexity="1">
+              <lines>
+                <line number="10" hits="12" branch="False" />
+              </lines>
+            </method>
+            <method name=".ctor" signature="(System.Int32,System.DateTimeOffset,System.DateTimeOffset)" line-rate="0.875" branch-rate="0.5" complexity="2">
+              <lines>
+                <line number="12" hits="30" branch="False" />
+                <line number="13" hits="30" branch="False" />
+                <line number="14" hits="30" branch="True" condition-coverage="50% (1/2)">
+                  <conditions>
+                    <condition number="24" type="jump" coverage="50%" />
+                  </conditions>
+                </line>
+                <line number="15" hits="0" branch="False" />
+                <line number="17" hits="30" branch="False" />
+                <line number="18" hits="30" branch="False" />
+                <line number="19" hits="30" branch="False" />
+                <line number="20" hits="30" branch="False" />
+              </lines>
+            </method>
+            <method name=".ctor" signature="(Auditorium.Core.Entities.Room,System.DateTimeOffset,System.DateTimeOffset)" line-rate="1" branch-rate="1" complexity="1">
+              <lines>
+                <line number="23" hits="27" branch="False" />
+                <line number="24" hits="27" branch="False" />
+                <line number="25" hits="27" branch="False" />
+                <line number="26" hits="27" branch="False" />
+              </lines>
+            </method>
+          </methods>
+          <lines>
+            <line number="28" hits="0" branch="False" />
+            <line number="29" hits="2" branch="False" />
+            <line number="30" hits="15" branch="False" />
+            <line number="31" hits="8" branch="False" />
+            <line number="32" hits="63" branch="False" />
+            <line number="34" hits="0" branch="True" condition-coverage="0% (0/2)">
+              <conditions>
+                <condition number="12" type="jump" coverage="0%" />
+              </conditions>
+            </line>
+            <line number="35" hits="0" branch="True" condition-coverage="0% (0/2)">
+              <conditions>
+                <condition number="12" type="jump" coverage="0%" />
+              </conditions>
+            </line>
+            <line number="10" hits="12" branch="False" />
+            <line number="12" hits="30" branch="False" />
+            <line number="13" hits="30" branch="False" />
+            <line number="14" hits="30" branch="True" condition-coverage="50% (1/2)">
+              <conditions>
+                <condition number="24" type="jump" coverage="50%" />
+              </conditions>
+            </line>
+            <line number="15" hits="0" branch="False" />
+            <line number="17" hits="30" branch="False" />
+            <line number="18" hits="30" branch="False" />
+            <line number="19" hits="30" branch="False" />
+            <line number="20" hits="30" branch="False" />
+            <line number="23" hits="27" branch="False" />
+            <line number="24" hits="27" branch="False" />
+            <line number="25" hits="27" branch="False" />
+            <line number="26" hits="27" branch="False" />
+          </lines>
+        </class>
+        <class name="Auditorium.Core.Entities.OccupancyMark" filename="Entities/OccupancyMark.cs" line-rate="0.9047" branch-rate="0.7692" complexity="36">
+          <methods>
+            <method name="get_Id" signature="()" line-rate="1" branch-rate="1" complexity="1">
+              <lines>
+                <line number="21" hits="11" branch="False" />
+              </lines>
+            </method>
+            <method name="get_RoomId" signature="()" line-rate="1" branch-rate="1" complexity="1">
+              <lines>
+                <line number="22" hits="11" branch="False" />
+              </lines>
+            </method>
+            <method name="get_UserId" signature="()" line-rate="1" branch-rate="1" complexity="1">
+              <lines>
+                <line number="23" hits="8" branch="False" />
+              </lines>
+            </method>
+            <method name="get_CreatedAt" signature="()" line-rate="1" branch-rate="1" complexity="1">
+              <lines>
+                <line number="24" hits="17" branch="False" />
+              </lines>
+            </method>
+            <method name="get_ClosedAt" signature="()" line-rate="1" branch-rate="1" complexity="1">
+              <lines>
+                <line number="25" hits="17" branch="False" />
+              </lines>
+            </method>
+            <method name="get_AutoReleaseAt" signature="()" line-rate="1" branch-rate="1" complexity="1">
+              <lines>
+                <line number="26" hits="11" branch="False" />
+              </lines>
+            </method>
+            <method name="get_Room" signature="()" line-rate="1" branch-rate="1" complexity="1">
+              <lines>
+                <line number="27" hits="30" branch="False" />
+              </lines>
+            </method>
+            <method name="get_User" signature="()" line-rate="1" branch-rate="1" complexity="1">
+              <lines>
+                <line number="28" hits="27" branch="False" />
+              </lines>
+            </method>
+            <method name="SetAutoReleaseAt" signature="(System.Nullable`1&lt;System.DateTimeOffset&gt;)" line-rate="0.8" branch-rate="0.75" complexity="4">
+              <lines>
+                <line number="32" hits="13" branch="False" />
+                <line number="33" hits="13" branch="True" condition-coverage="75% (3/4)">
+                  <conditions>
+                    <condition number="8" type="jump" coverage="100%" />
+                    <condition number="33" type="jump" coverage="50%" />
+                  </conditions>
+                </line>
+                <line number="34" hits="0" branch="False" />
+                <line number="35" hits="13" branch="False" />
+                <line number="36" hits="13" branch="False" />
+              </lines>
+            </method>
+            <method name="ApplySchedule" signature="(System.Nullable`1&lt;System.DateTimeOffset&gt;,System.Boolean,System.DateTimeOffset)" line-rate="0.875" branch-rate="0.7777" complexity="18">
+              <lines>
+                <line number="40" hits="4" branch="False" />
+                <line number="41" hits="4" branch="True" condition-coverage="100% (2/2)">
+                  <conditions>
+                    <condition number="17" type="jump" coverage="100%" />
+                  </conditions>
+                </line>
+                <line number="42" hits="0" branch="False" />
+                <line number="44" hits="4" branch="True" condition-coverage="75% (3/4)">
+                  <conditions>
+                    <condition number="38" type="jump" coverage="50%" />
+                    <condition number="56" type="jump" coverage="100%" />
+                  </conditions>
+                </line>
+                <line number="45" hits="4" branch="False" />
+                <line number="46" hits="4" branch="True" condition-coverage="100% (2/2)">
+                  <conditions>
+                    <condition number="70" type="jump" coverage="100%" />
+                  </conditions>
+                </line>
+                <line number="47" hits="1" branch="False" />
+                <line number="48" hits="1" branch="False" />
+                <line number="49" hits="1" branch="False" />
+                <line number="52" hits="3" branch="True" condition-coverage="83.33% (5/6)">
+                  <conditions>
+                    <condition number="84" type="jump" coverage="100%" />
+                    <condition number="93" type="jump" coverage="50%" />
+                    <condition number="118" type="jump" coverage="100%" />
+                  </conditions>
+                </line>
+                <line number="53" hits="2" branch="False" />
+                <line number="54" hits="3" branch="False" />
+                <line number="56" hits="3" branch="False" />
+                <line number="57" hits="3" branch="True" condition-coverage="50% (2/4)">
+                  <conditions>
+                    <condition number="144" type="jump" coverage="50%" />
+                    <condition number="168" type="jump" coverage="50%" />
+                  </conditions>
+                </line>
+                <line number="58" hits="0" branch="False" />
+                <line number="59" hits="4" branch="False" />
+              </lines>
+            </method>
+            <method name="Close" signature="(System.DateTimeOffset)" line-rate="0.8332999999999999" branch-rate="0.75" complexity="4">
+              <lines>
+                <line number="63" hits="1" branch="False" />
+                <line number="64" hits="1" branch="True" condition-coverage="100% (2/2)">
+                  <conditions>
+                    <condition number="17" type="jump" coverage="100%" />
+                  </conditions>
+                </line>
+                <line number="65" hits="1" branch="True" condition-coverage="50% (1/2)">
+                  <conditions>
+                    <condition number="35" type="jump" coverage="50%" />
+                  </conditions>
+                </line>
+                <line number="66" hits="0" branch="False" />
+                <line number="67" hits="1" branch="False" />
+                <line number="68" hits="1" branch="False" />
+              </lines>
+            </method>
+            <method name=".ctor" signature="()" line-rate="1" branch-rate="1" complexity="1">
+              <lines>
+                <line number="12" hits="48" branch="False" />
+              </lines>
+            </method>
+            <method name=".ctor" signature="(System.Int32,System.Int32,System.DateTimeOffset)" line-rate="1" branch-rate="1" complexity="1">
+              <lines>
+                <line number="14" hits="11" branch="False" />
+                <line number="15" hits="11" branch="False" />
+                <line number="16" hits="11" branch="False" />
+                <line number="17" hits="11" branch="False" />
+                <line number="18" hits="11" branch="False" />
+                <line number="19" hits="11" branch="False" />
+              </lines>
+            </method>
+          </methods>
+          <lines>
+            <line number="21" hits="11" branch="False" />
+            <line number="22" hits="11" branch="False" />
+            <line number="23" hits="8" branch="False" />
+            <line number="24" hits="17" branch="False" />
+            <line number="25" hits="17" branch="False" />
+            <line number="26" hits="11" branch="False" />
+            <line number="27" hits="30" branch="False" />
+            <line number="28" hits="27" branch="False" />
+            <line number="32" hits="13" branch="False" />
+            <line number="33" hits="13" branch="True" condition-coverage="75% (3/4)">
+              <conditions>
+                <condition number="8" type="jump" coverage="100%" />
+                <condition number="33" type="jump" coverage="50%" />
+              </conditions>
+            </line>
+            <line number="34" hits="0" branch="False" />
+            <line number="35" hits="13" branch="False" />
+            <line number="36" hits="13" branch="False" />
+            <line number="40" hits="4" branch="False" />
+            <line number="41" hits="4" branch="True" condition-coverage="100% (2/2)">
+              <conditions>
+                <condition number="17" type="jump" coverage="100%" />
+              </conditions>
+            </line>
+            <line number="42" hits="0" branch="False" />
+            <line number="44" hits="4" branch="True" condition-coverage="75% (3/4)">
+              <conditions>
+                <condition number="38" type="jump" coverage="50%" />
+                <condition number="56" type="jump" coverage="100%" />
+              </conditions>
+            </line>
+            <line number="45" hits="4" branch="False" />
+            <line number="46" hits="4" branch="True" condition-coverage="100% (2/2)">
+              <conditions>
+                <condition number="70" type="jump" coverage="100%" />
+              </conditions>
+            </line>
+            <line number="47" hits="1" branch="False" />
+            <line number="48" hits="1" branch="False" />
+            <line number="49" hits="1" branch="False" />
+            <line number="52" hits="3" branch="True" condition-coverage="83.33% (5/6)">
+              <conditions>
+                <condition number="84" type="jump" coverage="100%" />
+                <condition number="93" type="jump" coverage="50%" />
+                <condition number="118" type="jump" coverage="100%" />
+              </conditions>
+            </line>
+            <line number="53" hits="2" branch="False" />
+            <line number="54" hits="3" branch="False" />
+            <line number="56" hits="3" branch="False" />
+            <line number="57" hits="3" branch="True" condition-coverage="50% (2/4)">
+              <conditions>
+                <condition number="144" type="jump" coverage="50%" />
+                <condition number="168" type="jump" coverage="50%" />
+              </conditions>
+            </line>
+            <line number="58" hits="0" branch="False" />
+            <line number="59" hits="4" branch="False" />
+            <line number="63" hits="1" branch="False" />
+            <line number="64" hits="1" branch="True" condition-coverage="100% (2/2)">
+              <conditions>
+                <condition number="17" type="jump" coverage="100%" />
+              </conditions>
+            </line>
+            <line number="65" hits="1" branch="True" condition-coverage="50% (1/2)">
+              <conditions>
+                <condition number="35" type="jump" coverage="50%" />
+              </conditions>
+            </line>
+            <line number="66" hits="0" branch="False" />
+            <line number="67" hits="1" branch="False" />
+            <line number="68" hits="1" branch="False" />
+            <line number="12" hits="48" branch="False" />
+            <line number="14" hits="11" branch="False" />
+            <line number="15" hits="11" branch="False" />
+            <line number="16" hits="11" branch="False" />
+            <line number="17" hits="11" branch="False" />
+            <line number="18" hits="11" branch="False" />
+            <line number="19" hits="11" branch="False" />
+          </lines>
+        </class>
+        <class name="Auditorium.Core.Entities.Room" filename="Entities/Room.cs" line-rate="0.8431000000000001" branch-rate="0.7777" complexity="61">
+          <methods>
+            <method name="get_Building" signature="()" line-rate="1" branch-rate="0.5" complexity="2">
+              <lines>
+                <line number="10" hits="6" branch="True" condition-coverage="50% (1/2)">
+                  <conditions>
+                    <condition number="9" type="jump" coverage="50%" />
+                  </conditions>
+                </line>
+                <line number="11" hits="6" branch="False" />
+                <line number="12" hits="6" branch="False" />
+              </lines>
+            </method>
+            <method name="get_Id" signature="()" line-rate="1" branch-rate="1" complexity="1">
+              <lines>
+                <line number="24" hits="104" branch="False" />
+              </lines>
+            </method>
+            <method name="get_Number" signature="()" line-rate="1" branch-rate="1" complexity="1">
+              <lines>
+                <line number="25" hits="81" branch="False" />
+              </lines>
+            </method>
+            <method name="get_SourceScheduleCode" signature="()" line-rate="1" branch-rate="1" complexity="1">
+              <lines>
+                <line number="26" hits="63" branch="False" />
+              </lines>
+            </method>
+            <method name="get_ScheduleDates" signature="()" line-rate="1" branch-rate="1" complexity="1">
+              <lines>
+                <line number="29" hits="209" branch="False" />
+              </lines>
+            </method>
+            <method name="Status" signature="(System.DateOnly,System.Boolean)" line-rate="1" branch-rate="1" complexity="4">
+              <lines>
+                <line number="32" hits="22" branch="False" />
+                <line number="33" hits="22" branch="True" condition-coverage="100% (2/2)">
+                  <conditions>
+                    <condition number="18" type="jump" coverage="100%" />
+                  </conditions>
+                </line>
+                <line number="34" hits="5" branch="False" />
+                <line number="36" hits="17" branch="True" condition-coverage="100% (2/2)">
+                  <conditions>
+                    <condition number="33" type="jump" coverage="100%" />
+                  </conditions>
+                </line>
+                <line number="37" hits="22" branch="False" />
+              </lines>
+            </method>
+            <method name="ApplySchedule" signature="(System.Int32,System.String,System.Collections.Generic.IEnumerable`1&lt;System.DateOnly&gt;)" line-rate="0.8887999999999999" branch-rate="0.75" complexity="8">
+              <lines>
+                <line number="40" hits="14" branch="False" />
+                <line number="41" hits="14" branch="True" condition-coverage="66.66% (4/6)">
+                  <conditions>
+                    <condition number="3" type="jump" coverage="50%" />
+                    <condition number="19" type="jump" coverage="100%" />
+                    <condition number="44" type="jump" coverage="50%" />
+                  </conditions>
+                </line>
+                <line number="42" hits="0" branch="False" />
+                <line number="43" hits="14" branch="True" condition-coverage="100% (2/2)">
+                  <conditions>
+                    <condition number="73" type="jump" coverage="100%" />
+                  </conditions>
+                </line>
+                <line number="44" hits="1" branch="False" />
+                <line number="45" hits="13" branch="False" />
+                <line number="46" hits="13" branch="False" />
+                <line number="47" hits="13" branch="False" />
+                <line number="48" hits="13" branch="False" />
+              </lines>
+            </method>
+            <method name="IsValidNumber" signature="(System.String)" line-rate="1" branch-rate="1" complexity="26">
+              <lines>
+                <line number="51" hits="97" branch="False" />
+                <line number="52" hits="97" branch="True" condition-coverage="100% (4/4)">
+                  <conditions>
+                    <condition number="7" type="jump" coverage="100%" />
+                    <condition number="47" type="jump" coverage="100%" />
+                  </conditions>
+                </line>
+                <line number="53" hits="8" branch="False" />
+                <line number="55" hits="89" branch="False" />
+                <line number="56" hits="89" branch="True" condition-coverage="100% (10/10)">
+                  <conditions>
+                    <condition number="72" type="jump" coverage="100%" />
+                    <condition number="77" type="jump" coverage="100%" />
+                    <condition number="92" type="jump" coverage="100%" />
+                    <condition number="98" type="jump" coverage="100%" />
+                    <condition number="139" type="jump" coverage="100%" />
+                  </conditions>
+                </line>
+                <line number="57" hits="89" branch="False" />
+                <line number="58" hits="89" branch="False" />
+                <line number="59" hits="247" branch="True" condition-coverage="100% (12/12)">
+                  <conditions>
+                    <condition number="10" type="jump" coverage="100%" />
+                    <condition number="15" type="jump" coverage="100%" />
+                    <condition number="20" type="jump" coverage="100%" />
+                    <condition number="34" type="jump" coverage="100%" />
+                    <condition number="27" type="jump" coverage="100%" />
+                    <condition number="41" type="jump" coverage="100%" />
+                  </conditions>
+                </line>
+                <line number="60" hits="247" branch="False" />
+                <line number="61" hits="97" branch="False" />
+              </lines>
+            </method>
+            <method name="FullName" signature="()" line-rate="0" branch-rate="1" complexity="1">
+              <lines>
+                <line number="63" hits="0" branch="False" />
+              </lines>
+            </method>
+            <method name="GetScheduleDates" signature="()" line-rate="0" branch-rate="1" complexity="1">
+              <lines>
+                <line number="65" hits="0" branch="False" />
+              </lines>
+            </method>
+            <method name="BuildingNumber" signature="()" line-rate="1" branch-rate="0.5" complexity="6">
+              <lines>
+                <line number="68" hits="15" branch="False" />
+                <line number="69" hits="15" branch="True" condition-coverage="50% (3/6)">
+                  <conditions>
+                    <condition number="13" type="jump" coverage="50%" />
+                    <condition number="31" type="jump" coverage="50%" />
+                    <condition number="36" type="jump" coverage="50%" />
+                  </conditions>
+                </line>
+                <line number="70" hits="15" branch="False" />
+                <line number="71" hits="15" branch="False" />
+                <line number="72" hits="15" branch="False" />
+              </lines>
+            </method>
+            <method name="FloorNumber" signature="()" line-rate="0" branch-rate="0" complexity="6">
+              <lines>
+                <line number="75" hits="0" branch="False" />
+                <line number="76" hits="0" branch="True" condition-coverage="0% (0/6)">
+                  <conditions>
+                    <condition number="7" type="jump" coverage="0%" />
+                    <condition number="21" type="jump" coverage="0%" />
+                    <condition number="40" type="jump" coverage="0%" />
+                  </conditions>
+                </line>
+                <line number="77" hits="0" branch="False" />
+                <line number="78" hits="0" branch="False" />
+                <line number="79" hits="0" branch="False" />
+              </lines>
+            </method>
+            <method name=".ctor" signature="()" line-rate="1" branch-rate="1" complexity="1">
+              <lines>
+                <line number="8" hits="100" branch="False" />
+                <line number="14" hits="120" branch="False" />
+              </lines>
+            </method>
+            <method name=".ctor" signature="(System.String)" line-rate="1" branch-rate="1" complexity="2">
+              <lines>
+                <line number="16" hits="60" branch="False" />
+                <line number="17" hits="60" branch="False" />
+                <line number="18" hits="60" branch="True" condition-coverage="100% (2/2)">
+                  <conditions>
+                    <condition number="41" type="jump" coverage="100%" />
+                  </conditions>
+                </line>
+                <line number="19" hits="9" branch="False" />
+                <line number="21" hits="51" branch="False" />
+                <line number="22" hits="51" branch="False" />
+              </lines>
+            </method>
+          </methods>
+          <lines>
+            <line number="10" hits="6" branch="True" condition-coverage="50% (1/2)">
+              <conditions>
+                <condition number="9" type="jump" coverage="50%" />
+              </conditions>
+            </line>
+            <line number="11" hits="6" branch="False" />
+            <line number="12" hits="6" branch="False" />
+            <line number="24" hits="104" branch="False" />
+            <line number="25" hits="81" branch="False" />
+            <line number="26" hits="63" branch="False" />
+            <line number="29" hits="209" branch="False" />
+            <line number="32" hits="22" branch="False" />
+            <line number="33" hits="22" branch="True" condition-coverage="100% (2/2)">
+              <conditions>
+                <condition number="18" type="jump" coverage="100%" />
+              </conditions>
+            </line>
+            <line number="34" hits="5" branch="False" />
+            <line number="36" hits="17" branch="True" condition-coverage="100% (2/2)">
+              <conditions>
+                <condition number="33" type="jump" coverage="100%" />
+              </conditions>
+            </line>
+            <line number="37" hits="22" branch="False" />
+            <line number="40" hits="14" branch="False" />
+            <line number="41" hits="14" branch="True" condition-coverage="66.66% (4/6)">
+              <conditions>
+                <condition number="3" type="jump" coverage="50%" />
+                <condition number="19" type="jump" coverage="100%" />
+                <condition number="44" type="jump" coverage="50%" />
+              </conditions>
+            </line>
+            <line number="42" hits="0" branch="False" />
+            <line number="43" hits="14" branch="True" condition-coverage="100% (2/2)">
+              <conditions>
+                <condition number="73" type="jump" coverage="100%" />
+              </conditions>
+            </line>
+            <line number="44" hits="1" branch="False" />
+            <line number="45" hits="13" branch="False" />
+            <line number="46" hits="13" branch="False" />
+            <line number="47" hits="13" branch="False" />
+            <line number="48" hits="13" branch="False" />
+            <line number="51" hits="97" branch="False" />
+            <line number="52" hits="97" branch="True" condition-coverage="100% (4/4)">
+              <conditions>
+                <condition number="7" type="jump" coverage="100%" />
+                <condition number="47" type="jump" coverage="100%" />
+              </conditions>
+            </line>
+            <line number="53" hits="8" branch="False" />
+            <line number="55" hits="89" branch="False" />
+            <line number="56" hits="89" branch="True" condition-coverage="100% (10/10)">
+              <conditions>
+                <condition number="72" type="jump" coverage="100%" />
+                <condition number="77" type="jump" coverage="100%" />
+                <condition number="92" type="jump" coverage="100%" />
+                <condition number="98" type="jump" coverage="100%" />
+                <condition number="139" type="jump" coverage="100%" />
+              </conditions>
+            </line>
+            <line number="57" hits="89" branch="False" />
+            <line number="58" hits="89" branch="False" />
+            <line number="59" hits="247" branch="True" condition-coverage="100% (12/12)">
+              <conditions>
+                <condition number="10" type="jump" coverage="100%" />
+                <condition number="15" type="jump" coverage="100%" />
+                <condition number="20" type="jump" coverage="100%" />
+                <condition number="34" type="jump" coverage="100%" />
+                <condition number="27" type="jump" coverage="100%" />
+                <condition number="41" type="jump" coverage="100%" />
+              </conditions>
+            </line>
+            <line number="60" hits="247" branch="False" />
+            <line number="61" hits="97" branch="False" />
+            <line number="63" hits="0" branch="False" />
+            <line number="65" hits="0" branch="False" />
+            <line number="68" hits="15" branch="False" />
+            <line number="69" hits="15" branch="True" condition-coverage="50% (3/6)">
+              <conditions>
+                <condition number="13" type="jump" coverage="50%" />
+                <condition number="31" type="jump" coverage="50%" />
+                <condition number="36" type="jump" coverage="50%" />
+              </conditions>
+            </line>
+            <line number="70" hits="15" branch="False" />
+            <line number="71" hits="15" branch="False" />
+            <line number="72" hits="15" branch="False" />
+            <line number="75" hits="0" branch="False" />
+            <line number="76" hits="0" branch="True" condition-coverage="0% (0/6)">
+              <conditions>
+                <condition number="7" type="jump" coverage="0%" />
+                <condition number="21" type="jump" coverage="0%" />
+                <condition number="40" type="jump" coverage="0%" />
+              </conditions>
+            </line>
+            <line number="77" hits="0" branch="False" />
+            <line number="78" hits="0" branch="False" />
+            <line number="79" hits="0" branch="False" />
+            <line number="8" hits="100" branch="False" />
+            <line number="14" hits="120" branch="False" />
+            <line number="16" hits="60" branch="False" />
+            <line number="17" hits="60" branch="False" />
+            <line number="18" hits="60" branch="True" condition-coverage="100% (2/2)">
+              <conditions>
+                <condition number="41" type="jump" coverage="100%" />
+              </conditions>
+            </line>
+            <line number="19" hits="9" branch="False" />
+            <line number="21" hits="51" branch="False" />
+            <line number="22" hits="51" branch="False" />
+          </lines>
+        </class>
+        <class name="Auditorium.Core.Entities.ScheduleSnapshot" filename="Entities/ScheduleSnapshot.cs" line-rate="1" branch-rate="1" complexity="4">
+          <methods>
+            <method name="get_LastSuccessfulUpdate" signature="()" line-rate="1" branch-rate="1" complexity="1">
+              <lines>
+                <line number="5" hits="6" branch="False" />
+              </lines>
+            </method>
+            <method name="get_UpdateFailed" signature="()" line-rate="1" branch-rate="1" complexity="1">
+              <lines>
+                <line number="6" hits="5" branch="False" />
+              </lines>
+            </method>
+            <method name="get_Lessons" signature="()" line-rate="1" branch-rate="1" complexity="1">
+              <lines>
+                <line number="8" hits="10" branch="False" />
+              </lines>
+            </method>
+            <method name="get_Rooms" signature="()" line-rate="1" branch-rate="1" complexity="1">
+              <lines>
+                <line number="9" hits="11" branch="False" />
+              </lines>
+            </method>
+          </methods>
+          <lines>
+            <line number="5" hits="6" branch="False" />
+            <line number="6" hits="5" branch="False" />
+            <line number="8" hits="10" branch="False" />
+            <line number="9" hits="11" branch="False" />
+          </lines>
+        </class>
+        <class name="Auditorium.Core.Entities.User" filename="Entities/User.cs" line-rate="0.7646999999999999" branch-rate="0.5" complexity="9">
+          <methods>
+            <method name="get_Id" signature="()" line-rate="1" branch-rate="1" complexity="1">
+              <lines>
+                <line number="24" hits="26" branch="False" />
+              </lines>
+            </method>
+            <method name="get_Login" signature="()" line-rate="1" branch-rate="1" complexity="1">
+              <lines>
+                <line number="25" hits="8" branch="False" />
+              </lines>
+            </method>
+            <method name="get_PasswordHash" signature="()" line-rate="1" branch-rate="1" complexity="1">
+              <lines>
+                <line number="26" hits="8" branch="False" />
+              </lines>
+            </method>
+            <method name="GetDisplayName" signature="()" line-rate="0" branch-rate="1" complexity="1">
+              <lines>
+                <line number="27" hits="0" branch="False" />
+              </lines>
+            </method>
+            <method name=".ctor" signature="()" line-rate="1" branch-rate="1" complexity="1">
+              <lines>
+                <line number="6" hits="44" branch="False" />
+                <line number="7" hits="44" branch="False" />
+                <line number="9" hits="45" branch="False" />
+              </lines>
+            </method>
+            <method name=".ctor" signature="(System.String,System.String)" line-rate="0.7" branch-rate="0.5" complexity="4">
+              <lines>
+                <line number="11" hits="29" branch="False" />
+                <line number="12" hits="29" branch="False" />
+                <line number="13" hits="29" branch="True" condition-coverage="50% (1/2)">
+                  <conditions>
+                    <condition number="38" type="jump" coverage="50%" />
+                  </conditions>
+                </line>
+                <line number="14" hits="0" branch="False" />
+                <line number="16" hits="29" branch="True" condition-coverage="50% (1/2)">
+                  <conditions>
+                    <condition number="64" type="jump" coverage="50%" />
+                  </conditions>
+                </line>
+                <line number="17" hits="0" branch="False" />
+                <line number="18" hits="0" branch="False" />
+                <line number="20" hits="29" branch="False" />
+                <line number="21" hits="29" branch="False" />
+                <line number="22" hits="29" branch="False" />
+              </lines>
+            </method>
+          </methods>
+          <lines>
+            <line number="24" hits="26" branch="False" />
+            <line number="25" hits="8" branch="False" />
+            <line number="26" hits="8" branch="False" />
+            <line number="27" hits="0" branch="False" />
+            <line number="6" hits="44" branch="False" />
+            <line number="7" hits="44" branch="False" />
+            <line number="9" hits="45" branch="False" />
+            <line number="11" hits="29" branch="False" />
+            <line number="12" hits="29" branch="False" />
+            <line number="13" hits="29" branch="True" condition-coverage="50% (1/2)">
+              <conditions>
+                <condition number="38" type="jump" coverage="50%" />
+              </conditions>
+            </line>
+            <line number="14" hits="0" branch="False" />
+            <line number="16" hits="29" branch="True" condition-coverage="50% (1/2)">
+              <conditions>
+                <condition number="64" type="jump" coverage="50%" />
+              </conditions>
+            </line>
+            <line number="17" hits="0" branch="False" />
+            <line number="18" hits="0" branch="False" />
+            <line number="20" hits="29" branch="False" />
+            <line number="21" hits="29" branch="False" />
+            <line number="22" hits="29" branch="False" />
+          </lines>
+        </class>
+        <class name="Auditorium.Core.DTOs.CampusOperationResult" filename="DTOs/CampusOperationalResult.cs" line-rate="1" branch-rate="1" complexity="2">
+          <methods>
+            <method name="get_Code" signature="()" line-rate="1" branch-rate="1" complexity="1">
+              <lines>
+                <line number="17" hits="68" branch="False" />
+              </lines>
+            </method>
+            <method name="get_IsSuccess" signature="()" line-rate="1" branch-rate="1" complexity="1">
+              <lines>
+                <line number="19" hits="13" branch="False" />
+              </lines>
+            </method>
+          </methods>
+          <lines>
+            <line number="17" hits="68" branch="False" />
+            <line number="19" hits="13" branch="False" />
+          </lines>
+        </class>
+        <class name="Auditorium.Core.DTOs.OwnMarkDto" filename="DTOs/OwnMarkDTO.cs" line-rate="0.6666" branch-rate="1" complexity="6">
+          <methods>
+            <method name="get_MarkId" signature="()" line-rate="1" branch-rate="1" complexity="1">
+              <lines>
+                <line number="4" hits="5" branch="False" />
+              </lines>
+            </method>
+            <method name="get_RoomId" signature="()" line-rate="1" branch-rate="1" complexity="1">
+              <lines>
+                <line number="5" hits="2" branch="False" />
+              </lines>
+            </method>
+            <method name="get_RoomNumber" signature="()" line-rate="0" branch-rate="1" complexity="1">
+              <lines>
+                <line number="6" hits="0" branch="False" />
+              </lines>
+            </method>
+            <method name="get_CreatedAt" signature="()" line-rate="0" branch-rate="1" complexity="1">
+              <lines>
+                <line number="7" hits="0" branch="False" />
+              </lines>
+            </method>
+            <method name="get_AutoReleaseAt" signature="()" line-rate="1" branch-rate="1" complexity="1">
+              <lines>
+                <line number="8" hits="4" branch="False" />
+              </lines>
+            </method>
+            <method name=".ctor" signature="(System.Int32,System.Int32,System.String,System.DateTimeOffset,System.Nullable`1&lt;System.DateTimeOffset&gt;)" line-rate="1" branch-rate="1" complexity="1">
+              <lines>
+                <line number="3" hits="3" branch="False" />
+              </lines>
+            </method>
+          </methods>
+          <lines>
+            <line number="4" hits="5" branch="False" />
+            <line number="5" hits="2" branch="False" />
+            <line number="6" hits="0" branch="False" />
+            <line number="7" hits="0" branch="False" />
+            <line number="8" hits="4" branch="False" />
+            <line number="3" hits="3" branch="False" />
+          </lines>
+        </class>
+        <class name="Auditorium.Core.DTOs.ScheduleLoadRequest" filename="DTOs/ScheduleLoadResult.cs" line-rate="1" branch-rate="1" complexity="1">
+          <methods>
+            <method name="get_Semester" signature="()" line-rate="1" branch-rate="1" complexity="1">
+              <lines>
+                <line number="6" hits="74" branch="False" />
+              </lines>
+            </method>
+          </methods>
+          <lines>
+            <line number="6" hits="74" branch="False" />
+          </lines>
+        </class>
+        <class name="Auditorium.Core.DTOs.RoomSchedule" filename="DTOs/ScheduleLoadResult.cs" line-rate="1" branch-rate="1" complexity="1">
+          <methods>
+            <method name="get_SourceRoomCode" signature="()" line-rate="1" branch-rate="1" complexity="1">
+              <lines>
+                <line number="8" hits="104" branch="False" />
+              </lines>
+            </method>
+          </methods>
+          <lines>
+            <line number="8" hits="104" branch="False" />
+          </lines>
+        </class>
+        <class name="Auditorium.Core.DTOs.ScheduleLoadResult/Loaded" filename="DTOs/ScheduleLoadResult.cs" line-rate="1" branch-rate="1" complexity="1">
+          <methods>
+            <method name="get_Rooms" signature="()" line-rate="1" branch-rate="1" complexity="1">
+              <lines>
+                <line number="19" hits="22" branch="False" />
+              </lines>
+            </method>
+          </methods>
+          <lines>
+            <line number="19" hits="22" branch="False" />
+          </lines>
+        </class>
+        <class name="Auditorium.Core.DTOs.ScheduleLoadResult/Failed" filename="DTOs/ScheduleLoadResult.cs" line-rate="1" branch-rate="1" complexity="1">
+          <methods>
+            <method name="get_Error" signature="()" line-rate="1" branch-rate="1" complexity="1">
+              <lines>
+                <line number="20" hits="16" branch="False" />
+              </lines>
+            </method>
+          </methods>
+          <lines>
+            <line number="20" hits="16" branch="False" />
+          </lines>
+        </class>
+        <class name="Auditorium.Core.DTOs.ScheduleSnapshotState" filename="DTOs/ScheduleRefreshResult.cs" line-rate="1" branch-rate="1" complexity="1">
+          <methods>
+            <method name="get_LastSuccessfulUpdate" signature="()" line-rate="1" branch-rate="1" complexity="1">
+              <lines>
+                <line number="3" hits="21" branch="False" />
+              </lines>
+            </method>
+          </methods>
+          <lines>
+            <line number="3" hits="21" branch="False" />
+          </lines>
+        </class>
+        <class name="Auditorium.Core.DTOs.ScheduleRefreshResult" filename="DTOs/ScheduleRefreshResult.cs" line-rate="1" branch-rate="1" complexity="2">
+          <methods>
+            <method name="get_State" signature="()" line-rate="1" branch-rate="1" complexity="1">
+              <lines>
+                <line number="5" hits="18" branch="False" />
+              </lines>
+            </method>
+            <method name="get_Succeeded" signature="()" line-rate="1" branch-rate="1" complexity="1">
+              <lines>
+                <line number="7" hits="6" branch="False" />
+              </lines>
+            </method>
+          </methods>
+          <lines>
+            <line number="5" hits="18" branch="False" />
+            <line number="7" hits="6" branch="False" />
+          </lines>
+        </class>
+        <class name="Auditorium.Core.Authentication.AuthUser" filename="Authentication/AuthResult.cs" line-rate="1" branch-rate="1" complexity="1">
+          <methods>
+            <method name="get_Id" signature="()" line-rate="1" branch-rate="1" complexity="1">
+              <lines>
+                <line number="4" hits="7" branch="False" />
+              </lines>
+            </method>
+          </methods>
+          <lines>
+            <line number="4" hits="7" branch="False" />
+          </lines>
+        </class>
+        <class name="Auditorium.Core.Authentication.AuthResult" filename="Authentication/AuthResult.cs" line-rate="1" branch-rate="1" complexity="4">
+          <methods>
+            <method name="get_User" signature="()" line-rate="1" branch-rate="1" complexity="1">
+              <lines>
+                <line number="5" hits="43" branch="False" />
+              </lines>
+            </method>
+            <method name="get_Succeeded" signature="()" line-rate="1" branch-rate="1" complexity="2">
+              <lines>
+                <line number="7" hits="6" branch="True" condition-coverage="100% (2/2)">
+                  <conditions>
+                    <condition number="6" type="jump" coverage="100%" />
+                  </conditions>
+                </line>
+              </lines>
+            </method>
+            <method name="Failure" signature="(Auditorium.Core.Authentication.AuthError)" line-rate="1" branch-rate="1" complexity="1">
+              <lines>
+                <line number="8" hits="11" branch="False" />
+              </lines>
+            </method>
+          </methods>
+          <lines>
+            <line number="5" hits="43" branch="False" />
+            <line number="7" hits="6" branch="True" condition-coverage="100% (2/2)">
+              <conditions>
+                <condition number="6" type="jump" coverage="100%" />
+              </conditions>
+            </line>
+            <line number="8" hits="11" branch="False" />
+          </lines>
+        </class>
+        <class name="Auditorium.Core.Authentication.AuthRules" filename="Authentication/AuthRules.cs" line-rate="1" branch-rate="0.9" complexity="11">
+          <methods>
+            <method name="NormalizeLogin" signature="(System.String)" line-rate="1" branch-rate="0.5" complexity="2">
+              <lines>
+                <line number="12" hits="29" branch="True" condition-coverage="50% (1/2)">
+                  <conditions>
+                    <condition number="2" type="jump" coverage="50%" />
+                  </conditions>
+                </line>
+              </lines>
+            </method>
+            <method name="IsValidLogin" signature="(System.String)" line-rate="1" branch-rate="1" complexity="1">
+              <lines>
+                <line number="13" hits="19" branch="False" />
+              </lines>
+            </method>
+            <method name="IsValidPassword" signature="(System.String)" line-rate="1" branch-rate="1" complexity="8">
+              <lines>
+                <line number="15" hits="12" branch="True" condition-coverage="100% (8/8)">
+                  <conditions>
+                    <condition number="1" type="jump" coverage="100%" />
+                    <condition number="12" type="jump" coverage="100%" />
+                    <condition number="20" type="jump" coverage="100%" />
+                    <condition number="28" type="jump" coverage="100%" />
+                  </conditions>
+                </line>
+                <line number="16" hits="12" branch="False" />
+              </lines>
+            </method>
+          </methods>
+          <lines>
+            <line number="12" hits="29" branch="True" condition-coverage="50% (1/2)">
+              <conditions>
+                <condition number="2" type="jump" coverage="50%" />
+              </conditions>
+            </line>
+            <line number="13" hits="19" branch="False" />
+            <line number="15" hits="12" branch="True" condition-coverage="100% (8/8)">
+              <conditions>
+                <condition number="1" type="jump" coverage="100%" />
+                <condition number="12" type="jump" coverage="100%" />
+                <condition number="20" type="jump" coverage="100%" />
+                <condition number="28" type="jump" coverage="100%" />
+              </conditions>
+            </line>
+            <line number="16" hits="12" branch="False" />
+          </lines>
+        </class>
+      </classes>
+    </package>
+  </packages>
+</coverage>

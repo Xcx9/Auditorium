@@ -1,0 +1,1247 @@
+{
+  "baseline": {
+    "classes": {
+      "Lesson": {
+        "lines": 20,
+        "covered": 16,
+        "branches": 6,
+        "branches_covered": 1
+      },
+      "OccupancyMark": {
+        "lines": 42,
+        "covered": 38,
+        "branches": 26,
+        "branches_covered": 20
+      },
+      "Room": {
+        "lines": 51,
+        "covered": 43,
+        "branches": 54,
+        "branches_covered": 42
+      }
+    },
+    "selected": {
+      "lines": 113,
+      "covered": 97,
+      "branches": 86,
+      "branches_covered": 63
+    },
+    "core": {
+      "lines-covered": 350,
+      "lines-valid": 392,
+      "branches-covered": 150,
+      "branches-valid": 188
+    },
+    "tests": {
+      "total": "59",
+      "executed": "59",
+      "passed": "59",
+      "failed": "0",
+      "error": "0",
+      "timeout": "0",
+      "aborted": "0",
+      "inconclusive": "0",
+      "passedButRunAborted": "0",
+      "notRunnable": "0",
+      "notExecuted": "0",
+      "disconnected": "0",
+      "warning": "0",
+      "completed": "0",
+      "inProgress": "0",
+      "pending": "0"
+    },
+    "results": [
+      {
+        "name": "Invalid_registration_does_not_write(\"alice\",\"        \",InvalidPassword)",
+        "outcome": "Passed",
+        "cls": "Auditorium.Tests.Authentication.AuthServiceTests"
+      },
+      {
+        "name": "RejectsInvalidOrNamedRooms(\"٣١٢٠\")",
+        "outcome": "Passed",
+        "cls": "Auditorium.Tests.RoomTests"
+      },
+      {
+        "name": "AcceptsNumericRoomsAndNormalizesWhitespace(\"3120 а (к)\",\"3\")",
+        "outcome": "Passed",
+        "cls": "Auditorium.Tests.RoomTests"
+      },
+      {
+        "name": "RollsBackReplacementIfSqliteRejectsAnInsert",
+        "outcome": "Passed",
+        "cls": "Auditorium.Tests.ScheduleUpdaterTests"
+      },
+      {
+        "name": "CancellationTargetsShownMarkAndPreservesHistory",
+        "outcome": "Passed",
+        "cls": "Auditorium.Tests.CampusServiceTests"
+      },
+      {
+        "name": "RecordsFirstFailureAndRetainsPriorSnapshotOnLaterFailure",
+        "outcome": "Passed",
+        "cls": "Auditorium.Tests.ScheduleUpdaterTests"
+      },
+      {
+        "name": "RejectsPartialLoadWhenSecondRoomFails(\"[]\",InvalidResponse)",
+        "outcome": "Passed",
+        "cls": "Auditorium.Tests.ScheduleParserTests"
+      },
+      {
+        "name": "Invalid_registration_does_not_write(\"alice\",\"long\\npassword\",InvalidPassword)",
+        "outcome": "Passed",
+        "cls": "Auditorium.Tests.Authentication.AuthServiceTests"
+      },
+      {
+        "name": "Invalid_registration_does_not_write(\"ab\",\"password1\",InvalidLogin)",
+        "outcome": "Passed",
+        "cls": "Auditorium.Tests.Authentication.AuthServiceTests"
+      },
+      {
+        "name": "RejectsPartialLoadWhenSecondRoomFails(\"partial\",InvalidResponse)",
+        "outcome": "Passed",
+        "cls": "Auditorium.Tests.ScheduleParserTests"
+      },
+      {
+        "name": "LoadsFourWeekCycleAndRetainsCoverageForEmptyRooms",
+        "outcome": "Passed",
+        "cls": "Auditorium.Tests.ScheduleParserTests"
+      },
+      {
+        "name": "MatchesLegacyRoomByCodeAndKeepsMissingRoomAndHistory",
+        "outcome": "Passed",
+        "cls": "Auditorium.Tests.ScheduleUpdaterTests"
+      },
+      {
+        "name": "AcceptsNumericRoomsAndNormalizesWhitespace(\"3102а\",\"3\")",
+        "outcome": "Passed",
+        "cls": "Auditorium.Tests.RoomTests"
+      },
+      {
+        "name": "RejectsInvalidOrNamedRooms(\"0123\")",
+        "outcome": "Passed",
+        "cls": "Auditorium.Tests.RoomTests"
+      },
+      {
+        "name": "Invalid_registration_does_not_write(\"пользователь\",\"password1\",InvalidLogin)",
+        "outcome": "Passed",
+        "cls": "Auditorium.Tests.Authentication.AuthServiceTests"
+      },
+      {
+        "name": "ManualAndAutomaticCloseCannotOverwriteEachOther",
+        "outcome": "Passed",
+        "cls": "Auditorium.Tests.CampusServiceTests"
+      },
+      {
+        "name": "Parallel_registration_uses_independent_connections_and_has_one_winner",
+        "outcome": "Passed",
+        "cls": "Auditorium.Tests.Authentication.AuthServiceTests"
+      },
+      {
+        "name": "Invalid_registration_does_not_write(\"\",\"password1\",InvalidLogin)",
+        "outcome": "Passed",
+        "cls": "Auditorium.Tests.Authentication.AuthServiceTests"
+      },
+      {
+        "name": "SearchAndDetailsDistinguishPartialCoverageAndMissingRoom",
+        "outcome": "Passed",
+        "cls": "Auditorium.Tests.CampusServiceTests"
+      },
+      {
+        "name": "RejectsDifferentSemester",
+        "outcome": "Passed",
+        "cls": "Auditorium.Tests.ScheduleParserTests"
+      },
+      {
+        "name": "Historical_schedule_rows_and_relations_survive_upgrade",
+        "outcome": "Passed",
+        "cls": "Auditorium.Tests.Authentication.AccountMigrationTests"
+      },
+      {
+        "name": "Invalid_registration_does_not_write(\"bad login\",\"password1\",InvalidLogin)",
+        "outcome": "Passed",
+        "cls": "Auditorium.Tests.Authentication.AuthServiceTests"
+      },
+      {
+        "name": "Duplicate_login_is_controlled_and_context_remains_usable",
+        "outcome": "Passed",
+        "cls": "Auditorium.Tests.Authentication.AuthServiceTests"
+      },
+      {
+        "name": "RejectsInvalidOrNamedRooms(\"   \")",
+        "outcome": "Passed",
+        "cls": "Auditorium.Tests.RoomTests"
+      },
+      {
+        "name": "LessonIntervalIsHalfOpenAndUncoveredRoomsCannotBeOccupied",
+        "outcome": "Passed",
+        "cls": "Auditorium.Tests.CampusServiceTests"
+      },
+      {
+        "name": "RejectsInvalidOrNamedRooms(\"УВЦ 1\")",
+        "outcome": "Passed",
+        "cls": "Auditorium.Tests.RoomTests"
+      },
+      {
+        "name": "ConcurrentCreationKeepsOneActiveMark(True)",
+        "outcome": "Passed",
+        "cls": "Auditorium.Tests.CampusServiceTests"
+      },
+      {
+        "name": "LateAutoReleaseUsesLessonTimeAndCancellationNeedsNoCoverage",
+        "outcome": "Passed",
+        "cls": "Auditorium.Tests.CampusServiceTests"
+      },
+      {
+        "name": "RejectsInvalidOrNamedRooms(\"3120\\n\")",
+        "outcome": "Passed",
+        "cls": "Auditorium.Tests.RoomTests"
+      },
+      {
+        "name": "Missing_or_malformed_hash_is_rejected(\"not a hash\")",
+        "outcome": "Passed",
+        "cls": "Auditorium.Tests.Authentication.AuthServiceTests"
+      },
+      {
+        "name": "RenameUsesSameRulesAndRecalculatesBuilding",
+        "outcome": "Passed",
+        "cls": "Auditorium.Tests.RoomTests"
+      },
+      {
+        "name": "PropagatesCallerCancellation",
+        "outcome": "Passed",
+        "cls": "Auditorium.Tests.ScheduleParserTests"
+      },
+      {
+        "name": "Fresh_database_migrates_and_snapshot_matches_model",
+        "outcome": "Passed",
+        "cls": "Auditorium.Tests.Authentication.AccountMigrationTests"
+      },
+      {
+        "name": "UpgradesExistingUtcSchemaAndPreservesOccupancyAndCoverage",
+        "outcome": "Passed",
+        "cls": "Auditorium.Tests.ScheduleMigrationTests"
+      },
+      {
+        "name": "RejectsInvalidOrNamedRooms(null)",
+        "outcome": "Passed",
+        "cls": "Auditorium.Tests.RoomTests"
+      },
+      {
+        "name": "RejectsPartialLoadWhenSecondRoomFails(\"unavailable\",SourceUnavailable)",
+        "outcome": "Passed",
+        "cls": "Auditorium.Tests.ScheduleParserTests"
+      },
+      {
+        "name": "Register_persists_hash_and_login_returns_real_id",
+        "outcome": "Passed",
+        "cls": "Auditorium.Tests.Authentication.AuthServiceTests"
+      },
+      {
+        "name": "Login_upgrades_old_identity_hash",
+        "outcome": "Passed",
+        "cls": "Auditorium.Tests.Authentication.AuthServiceTests"
+      },
+      {
+        "name": "Missing_or_malformed_hash_is_rejected(null)",
+        "outcome": "Passed",
+        "cls": "Auditorium.Tests.Authentication.AuthServiceTests"
+      },
+      {
+        "name": "Missing_or_malformed_hash_is_rejected(\"\")",
+        "outcome": "Passed",
+        "cls": "Auditorium.Tests.Authentication.AuthServiceTests"
+      },
+      {
+        "name": "AcceptsNumericRoomsAndNormalizesWhitespace(\" 4102 (м) \",\"4\")",
+        "outcome": "Passed",
+        "cls": "Auditorium.Tests.RoomTests"
+      },
+      {
+        "name": "RejectsClosingBeforeCreationAndReturnsMissingMark",
+        "outcome": "Passed",
+        "cls": "Auditorium.Tests.CampusServiceTests"
+      },
+      {
+        "name": "MoscowDateCanDifferFromUtcDate",
+        "outcome": "Passed",
+        "cls": "Auditorium.Tests.RoomTests"
+      },
+      {
+        "name": "RejectsInvalidOrNamedRooms(\"12345\")",
+        "outcome": "Passed",
+        "cls": "Auditorium.Tests.RoomTests"
+      },
+      {
+        "name": "RejectsPartialLoadWhenSecondRoomFails(\"{}\",InvalidResponse)",
+        "outcome": "Passed",
+        "cls": "Auditorium.Tests.ScheduleParserTests"
+      },
+      {
+        "name": "Database_index_itself_rejects_case_variant",
+        "outcome": "Passed",
+        "cls": "Auditorium.Tests.Authentication.AuthServiceTests"
+      },
+      {
+        "name": "AcceptsNumericRoomsAndNormalizesWhitespace(\"3120\",\"3\")",
+        "outcome": "Passed",
+        "cls": "Auditorium.Tests.RoomTests"
+      },
+      {
+        "name": "RejectsCatalogWithoutRoomsInSupportedBuildings",
+        "outcome": "Passed",
+        "cls": "Auditorium.Tests.ScheduleParserTests"
+      },
+      {
+        "name": "AcceptsNumericRoomsAndNormalizesWhitespace(\"3209 МПСУ\",\"3\")",
+        "outcome": "Passed",
+        "cls": "Auditorium.Tests.RoomTests"
+      },
+      {
+        "name": "MigratesEmptyDatabaseWithoutPendingModelChanges",
+        "outcome": "Passed",
+        "cls": "Auditorium.Tests.ScheduleMigrationTests"
+      },
+      {
+        "name": "Invalid_registration_does_not_write(\"alice\",\"short\",InvalidPassword)",
+        "outcome": "Passed",
+        "cls": "Auditorium.Tests.Authentication.AuthServiceTests"
+      },
+      {
+        "name": "RecalculatesUpcomingDeadlineAndClosesDueMarksAtLessonStart",
+        "outcome": "Passed",
+        "cls": "Auditorium.Tests.ScheduleUpdaterTests"
+      },
+      {
+        "name": "Missing_or_malformed_hash_is_rejected(\"AAAA\")",
+        "outcome": "Passed",
+        "cls": "Auditorium.Tests.Authentication.AuthServiceTests"
+      },
+      {
+        "name": "Input_boundaries_and_password_whitespace_are_explicit",
+        "outcome": "Passed",
+        "cls": "Auditorium.Tests.Authentication.AuthServiceTests"
+      },
+      {
+        "name": "RejectsInvalidOrNamedRooms(\"312\")",
+        "outcome": "Passed",
+        "cls": "Auditorium.Tests.RoomTests"
+      },
+      {
+        "name": "RejectsPartialLoadWhenSecondRoomFails(\"{malformed\",InvalidResponse)",
+        "outcome": "Passed",
+        "cls": "Auditorium.Tests.ScheduleParserTests"
+      },
+      {
+        "name": "RejectsInvalidOrNamedRooms(\"\")",
+        "outcome": "Passed",
+        "cls": "Auditorium.Tests.RoomTests"
+      },
+      {
+        "name": "ConcurrentCreationKeepsOneActiveMark(False)",
+        "outcome": "Passed",
+        "cls": "Auditorium.Tests.CampusServiceTests"
+      },
+      {
+        "name": "Case_conflict_blocks_upgrade_without_data_loss_and_allows_retry",
+        "outcome": "Passed",
+        "cls": "Auditorium.Tests.Authentication.AccountMigrationTests"
+      }
+    ]
+  },
+  "unit": {
+    "classes": {
+      "Lesson": {
+        "lines": 20,
+        "covered": 18,
+        "branches": 6,
+        "branches_covered": 6
+      },
+      "OccupancyMark": {
+        "lines": 42,
+        "covered": 40,
+        "branches": 26,
+        "branches_covered": 26
+      },
+      "Room": {
+        "lines": 51,
+        "covered": 44,
+        "branches": 54,
+        "branches_covered": 31
+      }
+    },
+    "selected": {
+      "lines": 113,
+      "covered": 102,
+      "branches": 86,
+      "branches_covered": 63
+    },
+    "core": {
+      "lines-covered": 102,
+      "lines-valid": 392,
+      "branches-covered": 63,
+      "branches-valid": 188
+    },
+    "tests": {
+      "total": "44",
+      "executed": "44",
+      "passed": "44",
+      "failed": "0",
+      "error": "0",
+      "timeout": "0",
+      "aborted": "0",
+      "inconclusive": "0",
+      "passedButRunAborted": "0",
+      "notRunnable": "0",
+      "notExecuted": "0",
+      "disconnected": "0",
+      "warning": "0",
+      "completed": "0",
+      "inProgress": "0",
+      "pending": "0"
+    },
+    "results": [
+      {
+        "name": "IsActiveAtComparesInstantsAcrossOffsets",
+        "outcome": "Passed",
+        "cls": "Auditorium.Tests.Unit.LessonTests"
+      },
+      {
+        "name": "SetAutoReleaseAtRejectsDeadlineAtOrBeforeCreation(-1)",
+        "outcome": "Passed",
+        "cls": "Auditorium.Tests.Unit.OccupancyMarkTests"
+      },
+      {
+        "name": "ApplyScheduleWithoutLessonsKeepsMarkActive",
+        "outcome": "Passed",
+        "cls": "Auditorium.Tests.Unit.OccupancyMarkTests"
+      },
+      {
+        "name": "SetAutoReleaseAtCanSetAndClearFutureDeadline",
+        "outcome": "Passed",
+        "cls": "Auditorium.Tests.Unit.OccupancyMarkTests"
+      },
+      {
+        "name": "EarlierLessonMovesDeadlineRegardlessOfCoverage(False)",
+        "outcome": "Passed",
+        "cls": "Auditorium.Tests.Unit.OccupancyMarkTests"
+      },
+      {
+        "name": "NextStartAfterReturnsOnlyFutureStart(-1,True)",
+        "outcome": "Passed",
+        "cls": "Auditorium.Tests.Unit.LessonTests"
+      },
+      {
+        "name": "ConstructorRejectsNonPositiveDuration(0)",
+        "outcome": "Passed",
+        "cls": "Auditorium.Tests.Unit.LessonTests"
+      },
+      {
+        "name": "ApplyScheduleLeavesClosedMarkUnchanged",
+        "outcome": "Passed",
+        "cls": "Auditorium.Tests.Unit.OccupancyMarkTests"
+      },
+      {
+        "name": "SetAutoReleaseAtRejectsDeadlineAtOrBeforeCreation(0)",
+        "outcome": "Passed",
+        "cls": "Auditorium.Tests.Unit.OccupancyMarkTests"
+      },
+      {
+        "name": "EarlierLessonMovesDeadlineRegardlessOfCoverage(True)",
+        "outcome": "Passed",
+        "cls": "Auditorium.Tests.Unit.OccupancyMarkTests"
+      },
+      {
+        "name": "NextStartAfterReturnsOnlyFutureStart(0,False)",
+        "outcome": "Passed",
+        "cls": "Auditorium.Tests.Unit.LessonTests"
+      },
+      {
+        "name": "NumberValidationRespectsMaximumLength(21,False)",
+        "outcome": "Passed",
+        "cls": "Auditorium.Tests.Unit.RoomUnitTests"
+      },
+      {
+        "name": "ConstructorWithRoomPreservesRoomAndInterval",
+        "outcome": "Passed",
+        "cls": "Auditorium.Tests.Unit.LessonTests"
+      },
+      {
+        "name": "StatusRequiresCoverageAndUsesOccupancy(True,True)",
+        "outcome": "Passed",
+        "cls": "Auditorium.Tests.Unit.RoomUnitTests"
+      },
+      {
+        "name": "CloseAcceptsCreationOrLaterInstant(1)",
+        "outcome": "Passed",
+        "cls": "Auditorium.Tests.Unit.OccupancyMarkTests"
+      },
+      {
+        "name": "CloseRejectsInstantBeforeCreation",
+        "outcome": "Passed",
+        "cls": "Auditorium.Tests.Unit.OccupancyMarkTests"
+      },
+      {
+        "name": "StatusRequiresCoverageAndUsesOccupancy(False,False)",
+        "outcome": "Passed",
+        "cls": "Auditorium.Tests.Unit.RoomUnitTests"
+      },
+      {
+        "name": "ApplyScheduleSortsAndDeduplicatesDates",
+        "outcome": "Passed",
+        "cls": "Auditorium.Tests.Unit.RoomUnitTests"
+      },
+      {
+        "name": "IncompleteCoveragePreservesKnownDeadlineWhenReplacementIsLaterOrMissing(True)",
+        "outcome": "Passed",
+        "cls": "Auditorium.Tests.Unit.OccupancyMarkTests"
+      },
+      {
+        "name": "ApplyScheduleClosesAtKnownDeadlineEvenWhenHandledLate(600)",
+        "outcome": "Passed",
+        "cls": "Auditorium.Tests.Unit.OccupancyMarkTests"
+      },
+      {
+        "name": "StatusRequiresCoverageAndUsesOccupancy(True,False)",
+        "outcome": "Passed",
+        "cls": "Auditorium.Tests.Unit.RoomUnitTests"
+      },
+      {
+        "name": "IncompleteCoveragePreservesKnownDeadlineWhenReplacementIsLaterOrMissing(False)",
+        "outcome": "Passed",
+        "cls": "Auditorium.Tests.Unit.OccupancyMarkTests"
+      },
+      {
+        "name": "IsActiveAtRespectsStartInclusiveAndEndExclusive(1,True)",
+        "outcome": "Passed",
+        "cls": "Auditorium.Tests.Unit.LessonTests"
+      },
+      {
+        "name": "IsActiveAtRespectsStartInclusiveAndEndExclusive(5400,False)",
+        "outcome": "Passed",
+        "cls": "Auditorium.Tests.Unit.LessonTests"
+      },
+      {
+        "name": "ApplyScheduleWithSameSourceReplacesCoverage",
+        "outcome": "Passed",
+        "cls": "Auditorium.Tests.Unit.RoomUnitTests"
+      },
+      {
+        "name": "CloseAcceptsCreationOrLaterInstant(0)",
+        "outcome": "Passed",
+        "cls": "Auditorium.Tests.Unit.OccupancyMarkTests"
+      },
+      {
+        "name": "RepeatedClosePreservesFirstClosingTime",
+        "outcome": "Passed",
+        "cls": "Auditorium.Tests.Unit.OccupancyMarkTests"
+      },
+      {
+        "name": "IsActiveAtRespectsStartInclusiveAndEndExclusive(5401,False)",
+        "outcome": "Passed",
+        "cls": "Auditorium.Tests.Unit.LessonTests"
+      },
+      {
+        "name": "ApplyScheduleRejectsInvalidOrChangedSourceWithoutChangingState(11)",
+        "outcome": "Passed",
+        "cls": "Auditorium.Tests.Unit.RoomUnitTests"
+      },
+      {
+        "name": "StatusRequiresCoverageAndUsesOccupancy(False,True)",
+        "outcome": "Passed",
+        "cls": "Auditorium.Tests.Unit.RoomUnitTests"
+      },
+      {
+        "name": "CompleteCoverageCanReplaceOrRemoveOldDeadline(True)",
+        "outcome": "Passed",
+        "cls": "Auditorium.Tests.Unit.OccupancyMarkTests"
+      },
+      {
+        "name": "ApplyScheduleClosesAtKnownDeadlineEvenWhenHandledLate(0)",
+        "outcome": "Passed",
+        "cls": "Auditorium.Tests.Unit.OccupancyMarkTests"
+      },
+      {
+        "name": "ApplyScheduleRejectsInvalidOrChangedSourceWithoutChangingState(-1)",
+        "outcome": "Passed",
+        "cls": "Auditorium.Tests.Unit.RoomUnitTests"
+      },
+      {
+        "name": "IsActiveAtRespectsStartInclusiveAndEndExclusive(0,True)",
+        "outcome": "Passed",
+        "cls": "Auditorium.Tests.Unit.LessonTests"
+      },
+      {
+        "name": "NextStartAfterReturnsOnlyFutureStart(1,False)",
+        "outcome": "Passed",
+        "cls": "Auditorium.Tests.Unit.LessonTests"
+      },
+      {
+        "name": "IsActiveAtRespectsStartInclusiveAndEndExclusive(5399,True)",
+        "outcome": "Passed",
+        "cls": "Auditorium.Tests.Unit.LessonTests"
+      },
+      {
+        "name": "ApplyScheduleClosesAtNewLessonThatAlreadyStarted",
+        "outcome": "Passed",
+        "cls": "Auditorium.Tests.Unit.OccupancyMarkTests"
+      },
+      {
+        "name": "IsActiveAtRespectsStartInclusiveAndEndExclusive(-1,False)",
+        "outcome": "Passed",
+        "cls": "Auditorium.Tests.Unit.LessonTests"
+      },
+      {
+        "name": "ApplyScheduleRejectsInvalidOrChangedSourceWithoutChangingState(0)",
+        "outcome": "Passed",
+        "cls": "Auditorium.Tests.Unit.RoomUnitTests"
+      },
+      {
+        "name": "ConstructorRejectsNonPositiveDuration(-1)",
+        "outcome": "Passed",
+        "cls": "Auditorium.Tests.Unit.LessonTests"
+      },
+      {
+        "name": "NewMarkIsActiveWithoutDeadline",
+        "outcome": "Passed",
+        "cls": "Auditorium.Tests.Unit.OccupancyMarkTests"
+      },
+      {
+        "name": "NumberValidationRespectsMaximumLength(20,True)",
+        "outcome": "Passed",
+        "cls": "Auditorium.Tests.Unit.RoomUnitTests"
+      },
+      {
+        "name": "CompleteCoverageCanReplaceOrRemoveOldDeadline(False)",
+        "outcome": "Passed",
+        "cls": "Auditorium.Tests.Unit.OccupancyMarkTests"
+      },
+      {
+        "name": "NumberValidationRespectsMaximumLength(19,True)",
+        "outcome": "Passed",
+        "cls": "Auditorium.Tests.Unit.RoomUnitTests"
+      }
+    ]
+  },
+  "full": {
+    "classes": {
+      "Lesson": {
+        "lines": 20,
+        "covered": 19,
+        "branches": 6,
+        "branches_covered": 6
+      },
+      "OccupancyMark": {
+        "lines": 42,
+        "covered": 42,
+        "branches": 26,
+        "branches_covered": 26
+      },
+      "Room": {
+        "lines": 51,
+        "covered": 51,
+        "branches": 54,
+        "branches_covered": 47
+      }
+    },
+    "selected": {
+      "lines": 113,
+      "covered": 112,
+      "branches": 86,
+      "branches_covered": 79
+    },
+    "core": {
+      "lines-covered": 365,
+      "lines-valid": 392,
+      "branches-covered": 166,
+      "branches-valid": 188
+    },
+    "tests": {
+      "total": "103",
+      "executed": "103",
+      "passed": "103",
+      "failed": "0",
+      "error": "0",
+      "timeout": "0",
+      "aborted": "0",
+      "inconclusive": "0",
+      "passedButRunAborted": "0",
+      "notRunnable": "0",
+      "notExecuted": "0",
+      "disconnected": "0",
+      "warning": "0",
+      "completed": "0",
+      "inProgress": "0",
+      "pending": "0"
+    },
+    "results": [
+      {
+        "name": "RenameUsesSameRulesAndRecalculatesBuilding",
+        "outcome": "Passed",
+        "cls": "Auditorium.Tests.RoomTests"
+      },
+      {
+        "name": "ApplyScheduleClosesAtNewLessonThatAlreadyStarted",
+        "outcome": "Passed",
+        "cls": "Auditorium.Tests.Unit.OccupancyMarkTests"
+      },
+      {
+        "name": "Register_persists_hash_and_login_returns_real_id",
+        "outcome": "Passed",
+        "cls": "Auditorium.Tests.Authentication.AuthServiceTests"
+      },
+      {
+        "name": "IsActiveAtRespectsStartInclusiveAndEndExclusive(5399,True)",
+        "outcome": "Passed",
+        "cls": "Auditorium.Tests.Unit.LessonTests"
+      },
+      {
+        "name": "IncompleteCoveragePreservesKnownDeadlineWhenReplacementIsLaterOrMissing(False)",
+        "outcome": "Passed",
+        "cls": "Auditorium.Tests.Unit.OccupancyMarkTests"
+      },
+      {
+        "name": "RejectsCatalogWithoutRoomsInSupportedBuildings",
+        "outcome": "Passed",
+        "cls": "Auditorium.Tests.ScheduleParserTests"
+      },
+      {
+        "name": "RollsBackReplacementIfSqliteRejectsAnInsert",
+        "outcome": "Passed",
+        "cls": "Auditorium.Tests.ScheduleUpdaterTests"
+      },
+      {
+        "name": "RejectsInvalidOrNamedRooms(\"   \")",
+        "outcome": "Passed",
+        "cls": "Auditorium.Tests.RoomTests"
+      },
+      {
+        "name": "ConstructorWithRoomPreservesRoomAndInterval",
+        "outcome": "Passed",
+        "cls": "Auditorium.Tests.Unit.LessonTests"
+      },
+      {
+        "name": "SetAutoReleaseAtRejectsDeadlineAtOrBeforeCreation(0)",
+        "outcome": "Passed",
+        "cls": "Auditorium.Tests.Unit.OccupancyMarkTests"
+      },
+      {
+        "name": "RejectsInvalidOrNamedRooms(\"312\")",
+        "outcome": "Passed",
+        "cls": "Auditorium.Tests.RoomTests"
+      },
+      {
+        "name": "NextStartAfterReturnsOnlyFutureStart(-1,True)",
+        "outcome": "Passed",
+        "cls": "Auditorium.Tests.Unit.LessonTests"
+      },
+      {
+        "name": "Historical_schedule_rows_and_relations_survive_upgrade",
+        "outcome": "Passed",
+        "cls": "Auditorium.Tests.Authentication.AccountMigrationTests"
+      },
+      {
+        "name": "IsActiveAtRespectsStartInclusiveAndEndExclusive(0,True)",
+        "outcome": "Passed",
+        "cls": "Auditorium.Tests.Unit.LessonTests"
+      },
+      {
+        "name": "ConstructorRejectsNonPositiveDuration(-1)",
+        "outcome": "Passed",
+        "cls": "Auditorium.Tests.Unit.LessonTests"
+      },
+      {
+        "name": "Missing_or_malformed_hash_is_rejected(\"AAAA\")",
+        "outcome": "Passed",
+        "cls": "Auditorium.Tests.Authentication.AuthServiceTests"
+      },
+      {
+        "name": "StatusRequiresCoverageAndUsesOccupancy(False,False)",
+        "outcome": "Passed",
+        "cls": "Auditorium.Tests.Unit.RoomUnitTests"
+      },
+      {
+        "name": "RejectsClosingBeforeCreationAndReturnsMissingMark",
+        "outcome": "Passed",
+        "cls": "Auditorium.Tests.CampusServiceTests"
+      },
+      {
+        "name": "SetAutoReleaseAtRejectsDeadlineAtOrBeforeCreation(-1)",
+        "outcome": "Passed",
+        "cls": "Auditorium.Tests.Unit.OccupancyMarkTests"
+      },
+      {
+        "name": "NewMarkIsActiveWithoutDeadline",
+        "outcome": "Passed",
+        "cls": "Auditorium.Tests.Unit.OccupancyMarkTests"
+      },
+      {
+        "name": "ApplyScheduleRejectsInvalidOrChangedSourceWithoutChangingState(11)",
+        "outcome": "Passed",
+        "cls": "Auditorium.Tests.Unit.RoomUnitTests"
+      },
+      {
+        "name": "AcceptsNumericRoomsAndNormalizesWhitespace(\"3120 а (к)\",\"3\")",
+        "outcome": "Passed",
+        "cls": "Auditorium.Tests.RoomTests"
+      },
+      {
+        "name": "UpgradesExistingUtcSchemaAndPreservesOccupancyAndCoverage",
+        "outcome": "Passed",
+        "cls": "Auditorium.Tests.ScheduleMigrationTests"
+      },
+      {
+        "name": "Missing_or_malformed_hash_is_rejected(\"\")",
+        "outcome": "Passed",
+        "cls": "Auditorium.Tests.Authentication.AuthServiceTests"
+      },
+      {
+        "name": "Fresh_database_migrates_and_snapshot_matches_model",
+        "outcome": "Passed",
+        "cls": "Auditorium.Tests.Authentication.AccountMigrationTests"
+      },
+      {
+        "name": "CloseRejectsInstantBeforeCreation",
+        "outcome": "Passed",
+        "cls": "Auditorium.Tests.Unit.OccupancyMarkTests"
+      },
+      {
+        "name": "ConcurrentCreationKeepsOneActiveMark(True)",
+        "outcome": "Passed",
+        "cls": "Auditorium.Tests.CampusServiceTests"
+      },
+      {
+        "name": "Duplicate_login_is_controlled_and_context_remains_usable",
+        "outcome": "Passed",
+        "cls": "Auditorium.Tests.Authentication.AuthServiceTests"
+      },
+      {
+        "name": "RecordsFirstFailureAndRetainsPriorSnapshotOnLaterFailure",
+        "outcome": "Passed",
+        "cls": "Auditorium.Tests.ScheduleUpdaterTests"
+      },
+      {
+        "name": "NumberValidationRespectsMaximumLength(19,True)",
+        "outcome": "Passed",
+        "cls": "Auditorium.Tests.Unit.RoomUnitTests"
+      },
+      {
+        "name": "Invalid_registration_does_not_write(\"bad login\",\"password1\",InvalidLogin)",
+        "outcome": "Passed",
+        "cls": "Auditorium.Tests.Authentication.AuthServiceTests"
+      },
+      {
+        "name": "IncompleteCoveragePreservesKnownDeadlineWhenReplacementIsLaterOrMissing(True)",
+        "outcome": "Passed",
+        "cls": "Auditorium.Tests.Unit.OccupancyMarkTests"
+      },
+      {
+        "name": "EarlierLessonMovesDeadlineRegardlessOfCoverage(True)",
+        "outcome": "Passed",
+        "cls": "Auditorium.Tests.Unit.OccupancyMarkTests"
+      },
+      {
+        "name": "ApplyScheduleRejectsInvalidOrChangedSourceWithoutChangingState(-1)",
+        "outcome": "Passed",
+        "cls": "Auditorium.Tests.Unit.RoomUnitTests"
+      },
+      {
+        "name": "Invalid_registration_does_not_write(\"alice\",\"short\",InvalidPassword)",
+        "outcome": "Passed",
+        "cls": "Auditorium.Tests.Authentication.AuthServiceTests"
+      },
+      {
+        "name": "Parallel_registration_uses_independent_connections_and_has_one_winner",
+        "outcome": "Passed",
+        "cls": "Auditorium.Tests.Authentication.AuthServiceTests"
+      },
+      {
+        "name": "CompleteCoverageCanReplaceOrRemoveOldDeadline(False)",
+        "outcome": "Passed",
+        "cls": "Auditorium.Tests.Unit.OccupancyMarkTests"
+      },
+      {
+        "name": "CompleteCoverageCanReplaceOrRemoveOldDeadline(True)",
+        "outcome": "Passed",
+        "cls": "Auditorium.Tests.Unit.OccupancyMarkTests"
+      },
+      {
+        "name": "NumberValidationRespectsMaximumLength(21,False)",
+        "outcome": "Passed",
+        "cls": "Auditorium.Tests.Unit.RoomUnitTests"
+      },
+      {
+        "name": "Invalid_registration_does_not_write(\"пользователь\",\"password1\",InvalidLogin)",
+        "outcome": "Passed",
+        "cls": "Auditorium.Tests.Authentication.AuthServiceTests"
+      },
+      {
+        "name": "PropagatesCallerCancellation",
+        "outcome": "Passed",
+        "cls": "Auditorium.Tests.ScheduleParserTests"
+      },
+      {
+        "name": "LateAutoReleaseUsesLessonTimeAndCancellationNeedsNoCoverage",
+        "outcome": "Passed",
+        "cls": "Auditorium.Tests.CampusServiceTests"
+      },
+      {
+        "name": "IsActiveAtRespectsStartInclusiveAndEndExclusive(1,True)",
+        "outcome": "Passed",
+        "cls": "Auditorium.Tests.Unit.LessonTests"
+      },
+      {
+        "name": "RejectsPartialLoadWhenSecondRoomFails(\"partial\",InvalidResponse)",
+        "outcome": "Passed",
+        "cls": "Auditorium.Tests.ScheduleParserTests"
+      },
+      {
+        "name": "StatusRequiresCoverageAndUsesOccupancy(True,False)",
+        "outcome": "Passed",
+        "cls": "Auditorium.Tests.Unit.RoomUnitTests"
+      },
+      {
+        "name": "Case_conflict_blocks_upgrade_without_data_loss_and_allows_retry",
+        "outcome": "Passed",
+        "cls": "Auditorium.Tests.Authentication.AccountMigrationTests"
+      },
+      {
+        "name": "StatusRequiresCoverageAndUsesOccupancy(True,True)",
+        "outcome": "Passed",
+        "cls": "Auditorium.Tests.Unit.RoomUnitTests"
+      },
+      {
+        "name": "Missing_or_malformed_hash_is_rejected(\"not a hash\")",
+        "outcome": "Passed",
+        "cls": "Auditorium.Tests.Authentication.AuthServiceTests"
+      },
+      {
+        "name": "ConcurrentCreationKeepsOneActiveMark(False)",
+        "outcome": "Passed",
+        "cls": "Auditorium.Tests.CampusServiceTests"
+      },
+      {
+        "name": "ApplyScheduleLeavesClosedMarkUnchanged",
+        "outcome": "Passed",
+        "cls": "Auditorium.Tests.Unit.OccupancyMarkTests"
+      },
+      {
+        "name": "LessonIntervalIsHalfOpenAndUncoveredRoomsCannotBeOccupied",
+        "outcome": "Passed",
+        "cls": "Auditorium.Tests.CampusServiceTests"
+      },
+      {
+        "name": "IsActiveAtRespectsStartInclusiveAndEndExclusive(-1,False)",
+        "outcome": "Passed",
+        "cls": "Auditorium.Tests.Unit.LessonTests"
+      },
+      {
+        "name": "ApplyScheduleWithoutLessonsKeepsMarkActive",
+        "outcome": "Passed",
+        "cls": "Auditorium.Tests.Unit.OccupancyMarkTests"
+      },
+      {
+        "name": "MigratesEmptyDatabaseWithoutPendingModelChanges",
+        "outcome": "Passed",
+        "cls": "Auditorium.Tests.ScheduleMigrationTests"
+      },
+      {
+        "name": "ApplyScheduleClosesAtKnownDeadlineEvenWhenHandledLate(0)",
+        "outcome": "Passed",
+        "cls": "Auditorium.Tests.Unit.OccupancyMarkTests"
+      },
+      {
+        "name": "RejectsDifferentSemester",
+        "outcome": "Passed",
+        "cls": "Auditorium.Tests.ScheduleParserTests"
+      },
+      {
+        "name": "AcceptsNumericRoomsAndNormalizesWhitespace(\"3102а\",\"3\")",
+        "outcome": "Passed",
+        "cls": "Auditorium.Tests.RoomTests"
+      },
+      {
+        "name": "LoadsFourWeekCycleAndRetainsCoverageForEmptyRooms",
+        "outcome": "Passed",
+        "cls": "Auditorium.Tests.ScheduleParserTests"
+      },
+      {
+        "name": "SetAutoReleaseAtCanSetAndClearFutureDeadline",
+        "outcome": "Passed",
+        "cls": "Auditorium.Tests.Unit.OccupancyMarkTests"
+      },
+      {
+        "name": "CloseAcceptsCreationOrLaterInstant(0)",
+        "outcome": "Passed",
+        "cls": "Auditorium.Tests.Unit.OccupancyMarkTests"
+      },
+      {
+        "name": "EarlierLessonMovesDeadlineRegardlessOfCoverage(False)",
+        "outcome": "Passed",
+        "cls": "Auditorium.Tests.Unit.OccupancyMarkTests"
+      },
+      {
+        "name": "Login_upgrades_old_identity_hash",
+        "outcome": "Passed",
+        "cls": "Auditorium.Tests.Authentication.AuthServiceTests"
+      },
+      {
+        "name": "ApplyScheduleClosesAtKnownDeadlineEvenWhenHandledLate(600)",
+        "outcome": "Passed",
+        "cls": "Auditorium.Tests.Unit.OccupancyMarkTests"
+      },
+      {
+        "name": "Invalid_registration_does_not_write(\"\",\"password1\",InvalidLogin)",
+        "outcome": "Passed",
+        "cls": "Auditorium.Tests.Authentication.AuthServiceTests"
+      },
+      {
+        "name": "RejectsPartialLoadWhenSecondRoomFails(\"unavailable\",SourceUnavailable)",
+        "outcome": "Passed",
+        "cls": "Auditorium.Tests.ScheduleParserTests"
+      },
+      {
+        "name": "RejectsInvalidOrNamedRooms(\"УВЦ 1\")",
+        "outcome": "Passed",
+        "cls": "Auditorium.Tests.RoomTests"
+      },
+      {
+        "name": "Missing_or_malformed_hash_is_rejected(null)",
+        "outcome": "Passed",
+        "cls": "Auditorium.Tests.Authentication.AuthServiceTests"
+      },
+      {
+        "name": "IsActiveAtRespectsStartInclusiveAndEndExclusive(5400,False)",
+        "outcome": "Passed",
+        "cls": "Auditorium.Tests.Unit.LessonTests"
+      },
+      {
+        "name": "AcceptsNumericRoomsAndNormalizesWhitespace(\"3209 МПСУ\",\"3\")",
+        "outcome": "Passed",
+        "cls": "Auditorium.Tests.RoomTests"
+      },
+      {
+        "name": "IsActiveAtRespectsStartInclusiveAndEndExclusive(5401,False)",
+        "outcome": "Passed",
+        "cls": "Auditorium.Tests.Unit.LessonTests"
+      },
+      {
+        "name": "MatchesLegacyRoomByCodeAndKeepsMissingRoomAndHistory",
+        "outcome": "Passed",
+        "cls": "Auditorium.Tests.ScheduleUpdaterTests"
+      },
+      {
+        "name": "ApplyScheduleRejectsInvalidOrChangedSourceWithoutChangingState(0)",
+        "outcome": "Passed",
+        "cls": "Auditorium.Tests.Unit.RoomUnitTests"
+      },
+      {
+        "name": "Invalid_registration_does_not_write(\"alice\",\"long\\npassword\",InvalidPassword)",
+        "outcome": "Passed",
+        "cls": "Auditorium.Tests.Authentication.AuthServiceTests"
+      },
+      {
+        "name": "NumberValidationRespectsMaximumLength(20,True)",
+        "outcome": "Passed",
+        "cls": "Auditorium.Tests.Unit.RoomUnitTests"
+      },
+      {
+        "name": "RejectsInvalidOrNamedRooms(\"0123\")",
+        "outcome": "Passed",
+        "cls": "Auditorium.Tests.RoomTests"
+      },
+      {
+        "name": "ConstructorRejectsNonPositiveDuration(0)",
+        "outcome": "Passed",
+        "cls": "Auditorium.Tests.Unit.LessonTests"
+      },
+      {
+        "name": "ApplyScheduleWithSameSourceReplacesCoverage",
+        "outcome": "Passed",
+        "cls": "Auditorium.Tests.Unit.RoomUnitTests"
+      },
+      {
+        "name": "ManualAndAutomaticCloseCannotOverwriteEachOther",
+        "outcome": "Passed",
+        "cls": "Auditorium.Tests.CampusServiceTests"
+      },
+      {
+        "name": "NextStartAfterReturnsOnlyFutureStart(0,False)",
+        "outcome": "Passed",
+        "cls": "Auditorium.Tests.Unit.LessonTests"
+      },
+      {
+        "name": "SearchAndDetailsDistinguishPartialCoverageAndMissingRoom",
+        "outcome": "Passed",
+        "cls": "Auditorium.Tests.CampusServiceTests"
+      },
+      {
+        "name": "NextStartAfterReturnsOnlyFutureStart(1,False)",
+        "outcome": "Passed",
+        "cls": "Auditorium.Tests.Unit.LessonTests"
+      },
+      {
+        "name": "AcceptsNumericRoomsAndNormalizesWhitespace(\"3120\",\"3\")",
+        "outcome": "Passed",
+        "cls": "Auditorium.Tests.RoomTests"
+      },
+      {
+        "name": "RejectsInvalidOrNamedRooms(\"3120\\n\")",
+        "outcome": "Passed",
+        "cls": "Auditorium.Tests.RoomTests"
+      },
+      {
+        "name": "CancellationTargetsShownMarkAndPreservesHistory",
+        "outcome": "Passed",
+        "cls": "Auditorium.Tests.CampusServiceTests"
+      },
+      {
+        "name": "RejectsPartialLoadWhenSecondRoomFails(\"[]\",InvalidResponse)",
+        "outcome": "Passed",
+        "cls": "Auditorium.Tests.ScheduleParserTests"
+      },
+      {
+        "name": "RejectsPartialLoadWhenSecondRoomFails(\"{}\",InvalidResponse)",
+        "outcome": "Passed",
+        "cls": "Auditorium.Tests.ScheduleParserTests"
+      },
+      {
+        "name": "AcceptsNumericRoomsAndNormalizesWhitespace(\" 4102 (м) \",\"4\")",
+        "outcome": "Passed",
+        "cls": "Auditorium.Tests.RoomTests"
+      },
+      {
+        "name": "RejectsInvalidOrNamedRooms(null)",
+        "outcome": "Passed",
+        "cls": "Auditorium.Tests.RoomTests"
+      },
+      {
+        "name": "ApplyScheduleSortsAndDeduplicatesDates",
+        "outcome": "Passed",
+        "cls": "Auditorium.Tests.Unit.RoomUnitTests"
+      },
+      {
+        "name": "RejectsInvalidOrNamedRooms(\"12345\")",
+        "outcome": "Passed",
+        "cls": "Auditorium.Tests.RoomTests"
+      },
+      {
+        "name": "RejectsInvalidOrNamedRooms(\"\")",
+        "outcome": "Passed",
+        "cls": "Auditorium.Tests.RoomTests"
+      },
+      {
+        "name": "Input_boundaries_and_password_whitespace_are_explicit",
+        "outcome": "Passed",
+        "cls": "Auditorium.Tests.Authentication.AuthServiceTests"
+      },
+      {
+        "name": "RejectsInvalidOrNamedRooms(\"٣١٢٠\")",
+        "outcome": "Passed",
+        "cls": "Auditorium.Tests.RoomTests"
+      },
+      {
+        "name": "Invalid_registration_does_not_write(\"alice\",\"        \",InvalidPassword)",
+        "outcome": "Passed",
+        "cls": "Auditorium.Tests.Authentication.AuthServiceTests"
+      },
+      {
+        "name": "RejectsPartialLoadWhenSecondRoomFails(\"{malformed\",InvalidResponse)",
+        "outcome": "Passed",
+        "cls": "Auditorium.Tests.ScheduleParserTests"
+      },
+      {
+        "name": "IsActiveAtComparesInstantsAcrossOffsets",
+        "outcome": "Passed",
+        "cls": "Auditorium.Tests.Unit.LessonTests"
+      },
+      {
+        "name": "RecalculatesUpcomingDeadlineAndClosesDueMarksAtLessonStart",
+        "outcome": "Passed",
+        "cls": "Auditorium.Tests.ScheduleUpdaterTests"
+      },
+      {
+        "name": "Database_index_itself_rejects_case_variant",
+        "outcome": "Passed",
+        "cls": "Auditorium.Tests.Authentication.AuthServiceTests"
+      },
+      {
+        "name": "CloseAcceptsCreationOrLaterInstant(1)",
+        "outcome": "Passed",
+        "cls": "Auditorium.Tests.Unit.OccupancyMarkTests"
+      },
+      {
+        "name": "RepeatedClosePreservesFirstClosingTime",
+        "outcome": "Passed",
+        "cls": "Auditorium.Tests.Unit.OccupancyMarkTests"
+      },
+      {
+        "name": "Invalid_registration_does_not_write(\"ab\",\"password1\",InvalidLogin)",
+        "outcome": "Passed",
+        "cls": "Auditorium.Tests.Authentication.AuthServiceTests"
+      },
+      {
+        "name": "StatusRequiresCoverageAndUsesOccupancy(False,True)",
+        "outcome": "Passed",
+        "cls": "Auditorium.Tests.Unit.RoomUnitTests"
+      },
+      {
+        "name": "MoscowDateCanDifferFromUtcDate",
+        "outcome": "Passed",
+        "cls": "Auditorium.Tests.RoomTests"
+      }
+    ]
+  },
+  "source": {
+    "repo": "/home/vladimir/RiderProjects/source/repos/Xcx9/Auditorium",
+    "branch": "dev",
+    "commit": "edddbfed6d4ca9c009b583d7246c3f9b546a93c6",
+    "date": "2026-11-30"
+  },
+  "hashes": {
+    "Auditorium.Core/Interfaces/IScheduleParser.cs": "8e297f1cbd2bbff27ab153b339af62a08e90e392a1fb1201c591d078b3d43a32",
+    "Auditorium.Core/Interfaces/IPasswordHasher.cs": "046162fe4673a773be92c8edacd2eb88abf824c0347ab260d627c0f9941cbd34",
+    "Auditorium.Core/Interfaces/ICampusStore.cs": "c00b31226d6311c35c5b05d4194ef5ba684ddda0681ae71dd7bf0e2101a92372",
+    "Auditorium.Core/Interfaces/IClock.cs": "3c85a2422aff37f8e612a2d1933ff8012880d13c5b02df256e7d075ab7246b00",
+    "Auditorium.Core/Interfaces/IUserRepository.cs": "c98ab679304d11ebfdf7a502e09c4b164f58c10f824cf7580013a7b4e4a37f98",
+    "Auditorium.Core/Interfaces/IScheduleSnapshotStore.cs": "f5f6ea19209c8e12777a6d0a2927787b459f8d91f2a07a4150bef216706114cb",
+    "Auditorium.Core/Services/ScheduleUpdater.cs": "3f1576e3ca2bc1b55697b348111bf789a1f858806ffa175225009ae152d387e9",
+    "Auditorium.Core/Services/CampusService.cs": "115bfd343df637a0a450a1e0c20ba36ac574caff328f7e09a74b1e25944f5500",
+    "Auditorium.Core/Services/AuthService.cs": "a508212702c52261dc16dcc9a8bfbb3ccbc209bbb7ed421e929c76b715b17bc8",
+    "Auditorium.Core/Entities/User.cs": "d0a2645d5da16279f66521ab08365c1f629b7a4e140b8162e36ada11fb76b03e",
+    "Auditorium.Core/Entities/Lesson.cs": "f41a2722ec1a8202cff5f73805799f7ea90cf23c9366b9b31c86cbe3a443fe4e",
+    "Auditorium.Core/Entities/Room.cs": "4c4075e3022c08d669d838874e0a1225a9e68e08edc6a4d61c19d99ec0fa9bf7",
+    "Auditorium.Core/Entities/OccupancyMark.cs": "d140679d7ec9331a6d130a5e8b69bbd62918b67a69bf79531f1d9b383eb31a1c",
+    "Auditorium.Core/Entities/ScheduleSnapshot.cs": "6d14b2b285e59063d82e9ccfe7143ea5071112efed46eb7cb32fe92c6facc4ec",
+    "Auditorium.Core/DTOs/OwnMarkDTO.cs": "4c45320b3921d0b94b66e8192ba66392d8f9510b52421f2ec273334aafd3703c",
+    "Auditorium.Core/DTOs/ScheduleLoadResult.cs": "fbc599f360972da3f231cb81d60dde012e64430eabb51246e0616ad808631627",
+    "Auditorium.Core/DTOs/ScheduleRefreshResult.cs": "01767d9816752aa4f89eb9d62ab724565a9d570a8784e0889ae9a65caa78ef0b",
+    "Auditorium.Core/DTOs/CampusOperationalResult.cs": "dce6f146d76fc35ec8bc8c122e4a297487e40be5d64bbd9e65d330d26fd08ffb",
+    "Auditorium.Core/Authentication/AuthResult.cs": "e6258833874fc08255af490735b1e4a04047e2307d734d95387b65518ba58603",
+    "Auditorium.Core/Authentication/AuthRules.cs": "f4836418a75996d6445c1550865eab40c2eaaece86981254d642fd9490e46501",
+    "Auditorium.Infrastructure/Scheduling/ScheduleParser.cs": "f09f4e175edafba0c38bd87e503e3ceec4ae798b008514f07df3b5dbd2992558",
+    "Auditorium.Infrastructure/Time/MoscowClock.cs": "c82a8eed3f19c44a72e41ee9d6846b8e99051af5f5a539ef2012ea413a831cba",
+    "Auditorium.Infrastructure/Security/IdentityPasswordHasher.cs": "f9dc76ebd268493ebd13246437edc94f0dd77011eac6d75e2a0c6fdfce985653",
+    "Auditorium.Infrastructure/Data/ScheduleSnapshotStore.cs": "9558ab1f73c4c668b5ef96fb1cb964f16405645866c6f192e9165d838cc7a183",
+    "Auditorium.Infrastructure/Data/AppDbContext.cs": "ce5b869b33f3ee87a42be774bd8d1de95d2a70d6b1fe974c3ac0eddf095a57fe",
+    "Auditorium.Infrastructure/Data/ScheduleImportState.cs": "789d3386664423539e6c41e4a14568e40ca9660d8577f330025fb90a137e0469",
+    "Auditorium.Infrastructure/Data/AppDbContextFactory.cs": "a7eb532f5c4a9f07c174758c2a2fed4cfdace14721a3ca17dbe2143bbee25508",
+    "Auditorium.Infrastructure/Data/CampusStore.cs": "2cc816c1eb8f984b88ce75f0772014fe5237be1942a20f1535a68bca61e68990",
+    "Auditorium.Infrastructure/Data/UserRepository.cs": "cd4809e18818a4629294f5973e48accbf3283cc7b10945f79ce9e347917dec5b",
+    "Auditorium.Infrastructure/Migrations/20260930082925_InitialCreate.Designer.cs": "4535b2015a565cada57d8cfc39f0b338f87dcec71068c9617266dce4f4e4f9cc",
+    "Auditorium.Infrastructure/Migrations/20260930084535_AddSemester.Designer.cs": "78d23ad6d45bd874c2a650fd371e97c48ac813f5f88eb5adea9b6d16a81bd213",
+    "Auditorium.Infrastructure/Migrations/20261115221039_AddAuthenticationStorage.Designer.cs": "79a81031e001160697572a5a963dddf8a1e013ca4c807ed31ba4b64c27e0b789",
+    "Auditorium.Infrastructure/Migrations/20261108125752_AlignScheduleStorage.Designer.cs": "b76db0584e763ae34f174d0bae30c53906b01a5c555cb2d1abe96813789f441a",
+    "Auditorium.Infrastructure/Migrations/AppDbContextModelSnapshot.cs": "0936802a7a40a7db43cac399145c145985d78900fabb734cd77f2555e6d8de91",
+    "Auditorium.Infrastructure/Migrations/20261108130929_MapRoomsByScheduleCode.Designer.cs": "58876675d851bcd79c6c2f1ce1b9bb6b48d28239cbeaac527ef3eb6fd651d494",
+    "Auditorium.Infrastructure/Migrations/20261115221039_AddAuthenticationStorage.cs": "ff1f5a4659849e97ad908fac908474cf66357bdbd2fa6053ea46fc1b9f312213",
+    "Auditorium.Infrastructure/Migrations/20260930130609_AddAudiencesTable.Designer.cs": "9c6e6f806c3bcb25ac661a2429e0f6078840fc4ecefecc4443de41d3169cfdbb",
+    "Auditorium.Infrastructure/Migrations/20260930130609_AddAudiencesTable.cs": "d7682fa430e6d1412def18577e609b67df4231fd69a6a052a29a75040f058b63",
+    "Auditorium.Infrastructure/Migrations/20260930082925_InitialCreate.cs": "778265b85bc960bcd1b9c7dd23b7746246b432e0e7261df8b2a1ab53c4cbf617",
+    "Auditorium.Infrastructure/Migrations/20261027191206_PreserveLegacyScheduleAndUseUtcTime.Designer.cs": "6749b79a456fc8fa839d2d6ac3603fada70efbe44582dd8ab2eb6149d0a58d5c",
+    "Auditorium.Infrastructure/Migrations/20260930084535_AddSemester.cs": "c54b5b788310781a0e46b7337a52634f30cb267e9342bd56fcb3eb3a5140b56c",
+    "Auditorium.Infrastructure/Migrations/20261108130929_MapRoomsByScheduleCode.cs": "a5dcda159ca2db11dfe693e80c35ed927842661d237da94db93f4a25ca1a2dbf",
+    "Auditorium.Infrastructure/Migrations/20261108125752_AlignScheduleStorage.cs": "9a19ed646732183e2cf35e20ffe7418e3eb0c50554097f8cfe44b56f36a49d5d",
+    "Auditorium.Infrastructure/Migrations/20261027191206_PreserveLegacyScheduleAndUseUtcTime.cs": "e01d2f59b7866b761b534a1bb74e36bb6e8a760b16e2ae12e6bed0bbbd25cbd2",
+    "Auditorium.Infrastructure/Scheduling/SourceDtos/ScheduleResponse.cs": "e689a777c10657073e92ea46880dbe4935976b6c222c1860bb4c3e3db9467a6b"
+  }
+}
