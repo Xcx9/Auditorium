@@ -1,61 +1,47 @@
-using Microsoft.AspNetCore.Authorization;
-using Microsoft.AspNetCore.Mvc;
 using Auditorium.Web.Models;
-
-namespace Auditorium.Web.Controllers
+using Auditorium.Core.Services;
+using Auditorium.Core.Interfaces;
+using Auditorium.Infrastructure.Data;
+using Microsoft.EntityFrameworkCore;
+using Microsoft.AspNetCore.Mvc;
+using Microsoft.AspNetCore.Authorization;
+using System.Security.Claims;
+using System.Diagnostics;
+namespace Auditorium.Web.Controllers;
+public class HomeController(CampusService campus, ICampusStore store, IClock clock, AppDbContext db) : Controller
 {
-    [Authorize] // Доступ только после входа
-    public class HomeController : Controller
+    public async Task<IActionResult> Index(string? q, int? building, int? floor, string? status)
     {
-        public IActionResult Index(string search)
-        {
-            // ==========================================
-            // ЗАГЛУШКА (MOCK DATA)
-            // Позже бэкендеры заменят это на вызов из БД
-            // ==========================================
-            var allRooms = new List<RoomStatusDto>
-            {
-                new() { Id = 1, Number = "3102а л ПМТ", IsOccupied = true, StatusMessage = "Занята. 3-я пара с 12:00 до 13:50" },
-                new() { Id = 2, Number = "3104 м", IsOccupied = false, StatusMessage = "Свободна. Следующая пара с 14:00 до 15:30" },
-                new() { Id = 3, Number = "3107 м", IsOccupied = false, StatusMessage = "Свободна до конца дня" },
-                new() { Id = 4, Number = "3120а", IsOccupied = false, StatusMessage = "Свободна. Следующая пара с 14:00" },
-                new() { Id = 5, Number = "31206", IsOccupied = true, StatusMessage = "Занята. 2-я пара с 10:15 до 11:50" },
-                new() { Id = 6, Number = "3201л МПСУ", IsOccupied = false, StatusMessage = "Свободна" },
-                new() { Id = 7, Number = "3202л МПСУ", IsOccupied = true, StatusMessage = "Занята. 1-я пара с 09:00 до 10:35" },
-                new() { Id = 8, Number = "3205 МПСУ", IsOccupied = false, StatusMessage = "Свободна" },
-                new() { Id = 9, Number = "3208л МПСУ", IsOccupied = false, StatusMessage = "Свободна" },
-                new() { Id = 10, Number = "4307", IsOccupied = true, StatusMessage = "Занята. 3-я пара с 12:00 до 13:50" }
-            };
-
-            // Логика поиска по части номера
-            if (!string.IsNullOrEmpty(search))
-            {
-                allRooms = allRooms.Where(r => r.Number.Contains(search, StringComparison.OrdinalIgnoreCase)).ToList();
-            }
-
-            // Группируем: если номер начинается на "3", то это Корпус 3.
-            var model = new MainViewModel
-            {
-                SearchQuery = search,
-                RoomsByBuilding = allRooms
-                    .GroupBy(r => $"Корпус {r.Number[0]}")
-                    .ToDictionary(g => g.Key, g => g.ToList())
-            };
-
-            return View(model);
-        }
-
-        [HttpPost]
-        public IActionResult MarkOccupied(int roomId)
-        {
-            // ЗАГЛУШКА: Здесь бэкендеры должны вызывать метод сохранения в БД.
-            TempData["Success"] = "Аудитория успешно отмечена как занятая!";
-            return RedirectToAction(nameof(Index));
-        }
-
-        public IActionResult Settings()
-        {
-            return View();
-        }
+        var all = await campus.GetRooms();
+        q = q?.Trim() ?? ""; status ??= "all";
+        var now = clock.Now;
+        var future = await db.ScheduleEntries.AsNoTracking().Where(x => x.StartsAt > now).Select(x => new { x.RoomId, x.StartsAt }).ToListAsync();
+        var next = future.GroupBy(x => x.RoomId).ToDictionary(g => g.Key, g => g.Min(x => x.StartsAt));
+        var rooms = all.Where(x => x.Room.Number.Contains(q, StringComparison.OrdinalIgnoreCase) && (!building.HasValue || x.Room.BuildingNumber() == building) && (!floor.HasValue || x.Room.FloorNumber() == floor) && (status switch { "free" => x.State == RoomState.Free, "busy" => x.State == RoomState.Busy, "unknown" => x.State == null, _ => true })).OrderBy(x => x.State == RoomState.Free ? 0 : x.State == RoomState.Busy ? 1 : 2).ThenBy(x => x.Room.Number).Select(x => new RoomCard(x, next.TryGetValue(x.Room.Id, out var start) ? start.ToOffset(now.Offset) : null)).ToList();
+        var mark = int.TryParse(User.FindFirstValue(ClaimTypes.NameIdentifier), out var userId) ? await store.GetActiveMarkByIdAsync(userId) : null;
+        var updated = await db.ScheduleImportStates.AsNoTracking().Select(x => x.LastSuccessfulUpdate).FirstOrDefaultAsync();
+        return View(new CampusViewModel(rooms, all.Count(x => x.State == RoomState.Free), all.Count(x => x.State == RoomState.Busy), all.Count(x => x.State == null), all.Count, all.Select(x => x.Room.BuildingNumber()).Where(x => x > 0).Distinct().Order().ToList(), all.Select(x => x.Room.FloorNumber()).Where(x => x > 0).Distinct().Order().ToList(), q, building, floor, status, now, mark, updated?.ToOffset(now.Offset)));
     }
+    public async Task<IActionResult> Room(int id)
+    {
+        var room = await campus.GetRoom(id); if (room is null) return NotFound();
+        var now = clock.Now; var from = new DateTimeOffset(now.Date, now.Offset); var end = from.AddDays(1);
+        var lessons = await db.ScheduleEntries.AsNoTracking().Where(x => x.RoomId == id && x.StartsAt < end && x.EndsAt > from).OrderBy(x => x.StartsAt).ToListAsync();
+        return View(new RoomDetails(room.RoomInfo, lessons, now));
+    }
+    [Authorize, HttpPost, ValidateAntiForgeryToken]
+    public async Task<IActionResult> Occupy(int id)
+    {
+        if (!int.TryParse(User.FindFirstValue(ClaimTypes.NameIdentifier), out var userId)) return Challenge();
+        TempData["Notice"] = (await campus.CreateMark(userId, id)).Message; return RedirectToAction(nameof(Room), new { id });
+    }
+    [Authorize, HttpPost, ValidateAntiForgeryToken]
+    public async Task<IActionResult> Release(int id)
+    {
+        if (!int.TryParse(User.FindFirstValue(ClaimTypes.NameIdentifier), out var userId)) return Challenge();
+        TempData["Notice"] = (await campus.CancelMark(userId, id)).Message; return RedirectToAction(nameof(Index));
+    }
+    public IActionResult Privacy() => View();
+    [ResponseCache(Duration = 0, Location = ResponseCacheLocation.None, NoStore = true)]
+    public IActionResult Error() => View(new ErrorViewModel { RequestId = Activity.Current?.Id ?? HttpContext.TraceIdentifier });
 }
