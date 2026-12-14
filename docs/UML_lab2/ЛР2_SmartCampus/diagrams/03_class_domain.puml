@@ -1,4 +1,5 @@
 @startuml
+!pragma layout smetana
 skinparam backgroundColor white
 skinparam defaultFontName Arial
 skinparam defaultFontSize 15
@@ -51,10 +52,11 @@ Room "1" -- "0..*" Lesson : проходит в <
 ScheduleSnapshot "1" --> "0..*" Lesson : содержит сведения
 ScheduleSnapshot "1" --> "0..*" Room : каталог и покрытие дат
 note bottom of Room
- /Status — вычисляемое поле самого Room:
- «занято», если идет занятие или есть активная отметка;
- иначе «свободно». Отдельного класса статуса нет.
- Без данных на дату статус не публикуется, создание запрещено.
+ /Status — производное значение модели.
+ В веб-версии Room.Status(date, isOccupied) возвращает
+ Free, Busy или null. Web показывает «Свободна»,
+ «Занята» или «Нет данных».
+ Без покрытия даты создание отметки запрещено.
  ScheduleDates отличает «нет занятий» от «нет данных».
 end note
 note bottom of OccupancyMark

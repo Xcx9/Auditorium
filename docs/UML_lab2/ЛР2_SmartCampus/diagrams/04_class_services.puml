@@ -1,4 +1,5 @@
 @startuml
+!pragma layout smetana
 skinparam backgroundColor white
 skinparam defaultFontName Arial
 skinparam defaultFontSize 15
@@ -20,42 +21,40 @@ class AuthService <<service>> {
  + Login(login, password)
 }
 class CampusService <<service>> {
- + FindFree(building, numberPart)
- + GetRoom(roomId)
- + GetOwnMark(userId)
+ + GetRoomsAt(now)
+ + GetRoomAt(roomId, now)
  + CreateMark(userId, roomId)
  + CancelMark(userId, markId)
  + ReleaseDueMarks(now)
 }
 class ScheduleParser <<service>> {
- + LoadAndValidate()
+ + LoadAndValidate(request)
 }
 class ScheduleUpdater <<service>> {
- + Refresh()
+ + Refresh(request)
 }
 class "Серверные часы" as Clock <<infrastructure>>
-class "Хранилище данных" as Store <<infrastructure>>
-class "Планировщик" as Timer <<infrastructure>>
+class "Хранилище каталога и отметок" as Store <<infrastructure>>
+class ScheduleSnapshotStore <<infrastructure>>
+class ScheduleBackgroundService <<service>>
 Web --> AuthService
 Web --> CampusService
 CampusService --> Clock
 CampusService --> Store
 AuthService --> Store
 ScheduleUpdater --> ScheduleParser
-ScheduleUpdater --> Store
-ScheduleUpdater --> CampusService : пересчитать после обновления
-Timer --> ScheduleUpdater : запуск / интервал <= 60 минут
-Timer --> CampusService : начало занятия
+ScheduleUpdater --> ScheduleSnapshotStore : сохранить копию и сроки
+ScheduleBackgroundService --> ScheduleUpdater : запуск и каждый час
+ScheduleBackgroundService --> CampusService : запуск и каждые 30 секунд
+Web --> Store : данные каталога и карточки
 note bottom of Store
- Постоянное хранение User, Room, OccupancyMark,
- Lesson и ScheduleSnapshot из диаграммы 03.
+ Общая SQLite хранит User, Room, Lesson,
+ OccupancyMark и метаданные импорта.
  Транзакция и уникальность активных отметок
  по UserId и RoomId защищают от одновременных запросов.
 end note
 note bottom of CampusService
- Это операции над сущностями, а не дополнительные
- классы для каждого значения или статуса.
- Диаграмма описывает проект веб-системы.
- Учебный консольный пример реализует ядро отметок.
+ Web открывает транзакцию чтения для каталога и карточки.
+ Статусы и расписание берутся из одного снимка.
 end note
 @enduml

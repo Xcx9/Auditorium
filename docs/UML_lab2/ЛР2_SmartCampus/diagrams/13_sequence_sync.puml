@@ -12,36 +12,30 @@ skinparam activityBackgroundColor #F3F7FB
 skinparam conditionStyle diamond
 skinparam sequenceMessageAlign center
 hide footbox
-title SmartCampus — загрузка и резервная копия
-participant Планировщик as T
+title SmartCampus — импорт и резервная копия
+participant "Фоновый сервис /\nкоманда импорта" as T
 control ScheduleUpdater as Up
 control ScheduleParser as P
 participant "Сайт МИЭТ" as Site
-database Хранилище as DB
-T -> Up : Refresh() при запуске / интервал <= 60 минут
-Up -> P : LoadAndValidate()
-P -> Site : получить официальное расписание
-alt ошибка сети
- Site --> P : ошибка / тайм-аут
- P --> Up : загрузка не выполнена
- Up -> DB : UpdateFailed = true; прежнюю копию сохранить
-else ответ получен
- Site --> P : данные расписания
- P -> P : разобрать и проверить полноту;\nсформировать аудитории, занятия и покрытие дат
- alt ошибка или неполный разбор
-  P --> Up : кандидат отклонен
-  Up -> DB : UpdateFailed = true; прежнюю копию сохранить
- else кандидат корректен
-  P --> Up : проверенный кандидат
-  Up -> DB : атомарно заменить копию;\nLastSuccessfulUpdate = now, UpdateFailed = false
-  DB --> Up : сохранено
-  Up -> Up : вызвать пересчет автоснятия и статусов
+database ScheduleSnapshotStore as DB
+T -> Up : Refresh(request)
+Up -> P : LoadAndValidate(request)
+P -> Site : прочитать страницу, каталог и занятия
+Site --> P : данные или ошибка
+alt неверные параметры ручного импорта
+ P --> Up : неверный период или семестр
+ Up --> T : сообщить оператору причину
+else сбой источника или разбора
+ P --> Up : ошибка
+ Up -> DB : зафиксировать сбой, сохранить прежнюю копию
+else кандидат проверен
+ P --> Up : аудитории, покрытие и занятия
+ Up -> DB : заменить копию в транзакции, пересчитать сроки отметок
+ alt запись успешна
+  DB --> Up : новое время обновления, UpdateFailed = false
+ else ошибка записи
+  DB --> Up : откат замены
+  Up -> DB : зафиксировать сбой
  end
 end
-Up --> T : результат обновления
-note over Up, DB
-Ошибка загрузки не очищает существующие аудитории и отметки.
-При первом сбое без копии поиск сообщает об отсутствии данных.
-Старая копия используется только для дат, которые она покрывает.
-end note
 @enduml

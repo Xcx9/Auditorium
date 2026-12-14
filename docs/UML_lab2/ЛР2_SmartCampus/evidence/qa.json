@@ -8,13 +8,12 @@
   "svg_count": 15,
   "core_checks_passed": 22,
   "refactoring_input_sets_passed": 3,
-  "docx_visual_render": false,
-  "docx_render_reason": "LibreOffice soffice.exe was not found on PATH",
-  "pdf_visual_review": "All 28 pages inspected; changed pages re-rendered and inspected",
-  "diagram_visual_review": "All 15 diagrams inspected",
+  "docx_visual_render": true,
+  "pdf_visual_review": "All 28 rendered pages reviewed; all 15 captions and source names remain with their diagrams",
+  "diagram_visual_review": "All 15 diagrams reviewed in the rendered report",
   "plantuml_version": "1.2024.3",
   "extension": "jebbs.plantuml 2.18.1",
   "java": "OpenJDK 25.0.4",
   "dotnet_sdk": "10.0.401",
-  "source_tz_sha256": "9f1f1d1cfc7dd73d20677e9c5a467081f3e4fe210af950e6c961e985073393f9"
+  "source_tz_sha256": "9512c61f38529ce6e42b3308c7d20d3ab2a63c0262161d4634adac71dc99e015"
 }
