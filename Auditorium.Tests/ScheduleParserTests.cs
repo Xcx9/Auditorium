@@ -50,11 +50,12 @@ public class ScheduleParserTests
     }
 
     [Test]
-    public async Task RejectsDifferentSemester()
+    public async Task RejectsManualSemesterThatDiffersFromSource()
     {
         using var client = new HttpClient(new MietHandler());
         var result = await new ScheduleParser(client).LoadAndValidate(Request with { Semester = "Другой семестр" });
-        Assert.That(result, Is.InstanceOf<ScheduleLoadResult.Failed>());
+        Assert.That(result, Is.TypeOf<ScheduleLoadResult.Failed>());
+        Assert.That(((ScheduleLoadResult.Failed)result).Error, Is.EqualTo(ScheduleLoadError.InvalidSemester));
     }
 
     [Test]

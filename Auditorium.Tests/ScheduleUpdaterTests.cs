@@ -68,13 +68,14 @@ public class ScheduleUpdaterTests
         Assert.That(snapshot.Lessons.Single().StartsAt, Is.EqualTo(Now.AddHours(1)));
     }
 
-    [Test]
-    public async Task InvalidManualPeriodLeavesLastSuccessfulUpdateUnchanged()
+    [TestCase(ScheduleLoadError.InvalidPeriod)]
+    [TestCase(ScheduleLoadError.InvalidSemester)]
+    public async Task InvalidManualParametersLeaveLastSuccessfulUpdateUnchanged(ScheduleLoadError error)
     {
         await using var database = await TestDatabase.CreateAsync();
         await database.CreateUpdater(Load(Room(120, "1201", Now.AddHours(1)))).Refresh(Request);
         var updater = database.CreateUpdater(
-            new ScheduleLoadResult.Failed(ScheduleLoadError.InvalidPeriod, "Некорректный период."));
+            new ScheduleLoadResult.Failed(error, "Некорректные параметры импорта."));
 
         var result = await updater.Refresh(Request with { Through = Day.AddDays(28) });
 

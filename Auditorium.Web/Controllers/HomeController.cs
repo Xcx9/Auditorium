@@ -1,4 +1,5 @@
 using Auditorium.Web.Models;
+using Auditorium.Core.DTOs;
 using Auditorium.Core.Services;
 using Auditorium.Core.Interfaces;
 using Auditorium.Infrastructure.Data;
@@ -101,13 +102,26 @@ public class HomeController(CampusService campus, ICampusStore store, IClock clo
     public async Task<IActionResult> Occupy(int id)
     {
         if (!int.TryParse(User.FindFirstValue(ClaimTypes.NameIdentifier), out var userId)) return Challenge();
-        TempData["Notice"] = (await campus.CreateMark(userId, id)).Message; return RedirectToAction(nameof(Room), new { id });
+        if (!ModelState.IsValid || id <= 0)
+        {
+            TempData["Notice"] = "Некорректный идентификатор аудитории.";
+            return RedirectToAction(nameof(Index));
+        }
+
+        var result = await campus.CreateMark(userId, id);
+        TempData["Notice"] = result.Message;
+        return result.Code == CampusOperationCode.RoomNotFound
+            ? RedirectToAction(nameof(Index))
+            : RedirectToAction(nameof(Room), new { id });
     }
     [Authorize, HttpPost, ValidateAntiForgeryToken]
     public async Task<IActionResult> Release(int id)
     {
         if (!int.TryParse(User.FindFirstValue(ClaimTypes.NameIdentifier), out var userId)) return Challenge();
-        TempData["Notice"] = (await campus.CancelMark(userId, id)).Message; return RedirectToAction(nameof(Index));
+        TempData["Notice"] = !ModelState.IsValid || id <= 0
+            ? "Некорректный идентификатор отметки занятости."
+            : (await campus.CancelMark(userId, id)).Message;
+        return RedirectToAction(nameof(Index));
     }
     public IActionResult Privacy() => View();
     [ResponseCache(Duration = 0, Location = ResponseCacheLocation.None, NoStore = true)]

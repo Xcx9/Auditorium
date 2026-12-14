@@ -44,15 +44,22 @@ public sealed class ScheduleParser(HttpClient client) : IScheduleParser
             if (campusRooms.Length == 0)
                 throw new InvalidDataException("В каталоге МИЭТ нет аудиторий 1-го, 3-го и 4-го корпусов.");
 
-            string? semester = request.DetectSemester ? null : request.Semester.Trim();
+            string? sourceSemester = null;
             var rooms = new List<RoomSchedule>(campusRooms.Length);
             foreach (var info in campusRooms)
             {
                 using var form = new MultipartFormDataContent();
                 form.Add(new StringContent(info.Code.ToString(CultureInfo.InvariantCulture)), "audience");
                 var data = await Post<ScheduleResponse>("data", form, cancellationToken);
-                semester ??= data.Semestr?.Trim();
-                rooms.Add(CreateRoomSchedule(info, data, semester ?? string.Empty, semesterStart, dates));
+                sourceSemester ??= data.Semestr?.Trim();
+                var room = CreateRoomSchedule(info, data, sourceSemester ?? string.Empty, semesterStart, dates);
+                if (!request.DetectSemester && sourceSemester != request.Semester.Trim())
+                {
+                    return new ScheduleLoadResult.Failed(ScheduleLoadError.InvalidSemester,
+                        $"Источник публикует расписание на семестр «{sourceSemester}». Проверьте параметр импорта.");
+                }
+
+                rooms.Add(room);
                 if (rooms.Count < campusRooms.Length)
                     await Task.Delay(TimeSpan.FromMilliseconds(150), cancellationToken);
             }

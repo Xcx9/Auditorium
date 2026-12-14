@@ -14,7 +14,8 @@ public enum ScheduleLoadError
 {
     InvalidPeriod,
     SourceUnavailable,
-    InvalidResponse
+    InvalidResponse,
+    InvalidSemester
 }
 
 public abstract record ScheduleLoadResult
