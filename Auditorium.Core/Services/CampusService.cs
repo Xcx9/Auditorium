@@ -74,7 +74,8 @@ public class CampusService
         var date = _clock.GetDate(now);
         var rooms = await _store.GetAllRoomsAsync();
         var occupiedRoomIds = (await _store.GetOccupiedRoomIdsAsync(now)).ToHashSet();
-        return rooms.Select(room => new RoomStatusInfo(room, room.Status(date, occupiedRoomIds.Contains(room.Id))))
+        return rooms.Where(room => Room.IsSupportedNumber(room.Number))
+            .Select(room => new RoomStatusInfo(room, room.Status(date, occupiedRoomIds.Contains(room.Id))))
             .ToList();
     }
 
@@ -112,7 +113,7 @@ public class CampusService
         await ReleaseDueMarksAt(now);
 
         var room = await _store.GetRoomByIdAsync(roomId);
-        if (room is null)
+        if (room is null || !Room.IsSupportedNumber(room.Number))
             return null;
 
         var status = await GetStatusAt(room, now);
@@ -146,7 +147,7 @@ public class CampusService
         if (await _store.CheckUserExistance(userId) == null)
             return new(CampusOperationCode.UserNotFound, "Пользователь не найден.");
         var room = await _store.GetRoomByIdAsync(roomId);
-        if (room == null) return new(CampusOperationCode.RoomNotFound, "Аудитория не найдена.");
+        if (room == null || !Room.IsSupportedNumber(room.Number)) return new(CampusOperationCode.RoomNotFound, "Аудитория не найдена.");
         if (!HasScheduleFor(room, now))
             return new(CampusOperationCode.ScheduleNotCovered, "Нет данных расписания на текущую московскую дату.");
         if (await _store.GetActiveMarkByIdAsync(userId) != null)

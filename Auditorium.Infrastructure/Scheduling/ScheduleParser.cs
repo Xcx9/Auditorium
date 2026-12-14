@@ -40,9 +40,9 @@ public sealed class ScheduleParser(HttpClient client) : IScheduleParser
             ValidateCatalog(catalog);
 
             var campusRooms = catalog.Select(info => info!)
-                .Where(info => info.Name!.Trim()[0] is '3' or '4').ToArray();
+                .Where(info => Room.IsSupportedNumber(info.Name)).ToArray();
             if (campusRooms.Length == 0)
-                throw new InvalidDataException("В каталоге МИЭТ нет аудиторий 3-го и 4-го корпусов.");
+                throw new InvalidDataException("В каталоге МИЭТ нет аудиторий 1-го, 3-го и 4-го корпусов.");
 
             var rooms = new List<RoomSchedule>(campusRooms.Length);
             foreach (var info in campusRooms)
@@ -114,8 +114,8 @@ public sealed class ScheduleParser(HttpClient client) : IScheduleParser
                 info.Code <= 0 || !codes.Add(info.Code) || !names.Add(name))
                 throw new InvalidDataException("Каталог МИЭТ содержит неполные или повторяющиеся аудитории.");
 
-            // Импортируем только аудитории 3-го и 4-го корпусов.
-            if (name[0] is '3' or '4' && !Room.IsValidNumber(name))
+            // Импортируем только аудитории 1-го, 3-го и 4-го корпусов.
+            if (name[0] is '1' or '3' or '4' && !Room.IsValidNumber(name))
                 throw new InvalidDataException("Каталог МИЭТ содержит некорректный номер аудитории.");
         }
     }

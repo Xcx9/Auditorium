@@ -60,6 +60,9 @@ public class Room
                 || character is ' ' or '(' or ')' or '-');
     }
 
+    public static bool IsSupportedNumber(string? number)
+        => IsValidNumber(number) && number!.Trim()[0] is '1' or '3' or '4';
+
     public string FullName() => Number;
     
     public List<DateOnly> GetScheduleDates(){return ScheduleDates;}

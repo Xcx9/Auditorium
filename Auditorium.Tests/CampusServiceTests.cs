@@ -13,6 +13,33 @@ public class CampusServiceTests
     private static readonly DateTimeOffset Now = new(2026, 11, 23, 9, 30, 0, TimeSpan.FromHours(3));
     private static readonly DateOnly Today = new(2026, 11, 23);
 
+    [Test]
+    public async Task CatalogAndDetailsExcludeLegacyRoomsOutsideSupportedBuildings()
+    {
+        await using var database = await Database.CreateAsync();
+        await using var db = database.Open();
+        var firstBuilding = new Room("1101");
+        var fourthBuilding = new Room("4101");
+        var secondBuilding = new Room("2101");
+        db.AddRange(firstBuilding, fourthBuilding, secondBuilding);
+        await db.SaveChangesAsync();
+        await db.Database.ExecuteSqlRawAsync(
+            """INSERT INTO Rooms (Number, ScheduleDates) VALUES ('Виртуальная аудитория 1', '[]');""");
+        var service = Service(db);
+
+        var rooms = await service.GetRooms();
+        var excluded = await service.GetRoom(secondBuilding.Id);
+        var search = await service.FindFree(2);
+        var creation = await service.CreateMark(database.UserId, secondBuilding.Id);
+
+        Assert.That(rooms.Select(room => room.Room.Number),
+            Is.EquivalentTo(new[] { "1101", "3101", "3102 (м)", "3103", "4101" }));
+        Assert.That(excluded, Is.Null);
+        Assert.That(search.MatchingRoomCount, Is.Zero);
+        Assert.That(creation.Code, Is.EqualTo(CampusOperationCode.RoomNotFound));
+        Assert.That(await db.Rooms.CountAsync(), Is.EqualTo(7));
+    }
+
     [TestCase(false)]
     [TestCase(true)]
     public async Task ConcurrentCreationKeepsOneActiveMark(bool sameUser)

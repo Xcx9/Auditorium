@@ -33,6 +33,21 @@ public class RoomTests
         Assert.Throws<ArgumentException>(() => new Room(number!));
     }
 
+    [TestCase("1101", true)]
+    [TestCase("3101", true)]
+    [TestCase(" 4102 (м) ", true)]
+    [TestCase("2101", false)]
+    [TestCase("8110", false)]
+    [TestCase("УВЦ 1", false)]
+    [TestCase("Виртуальная аудитория 1", false)]
+    [TestCase("Аудитория практической подготовки 1", false)]
+    [TestCase("3 виртуальная", false)]
+    [TestCase(null, false)]
+    public void SupportedCatalogContainsOnlyNumericRoomsInBuildingsOneThreeAndFour(string? number, bool expected)
+    {
+        Assert.That(Room.IsSupportedNumber(number), Is.EqualTo(expected));
+    }
+
     [Test]
     public void MoscowDateCanDifferFromUtcDate()
     {
