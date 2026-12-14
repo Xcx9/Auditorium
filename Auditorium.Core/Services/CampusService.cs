@@ -10,6 +10,17 @@ public enum RoomState
     Busy
 }
 
+public sealed record FreeRoomSearchResult(
+    IReadOnlyList<RoomStatusInfo> Rooms,
+    int MatchingRoomCount,
+    int RoomsWithoutScheduleCount,
+    bool HasScheduleCoverage,
+    ScheduleSnapshotState ScheduleState);
+
+public sealed record RoomDetailsResult(
+    RoomStatusInfo RoomInfo,
+    ScheduleSnapshotState ScheduleState);
+
 public sealed class RoomStatusInfo
 {
     public Room Room { get; }
@@ -38,7 +49,7 @@ public class CampusService
         var now = _clock.UtcNow;
         await ReleaseDueMarksAt(now);
         return await GetStatusAt(room, now)
-            ?? throw new InvalidOperationException("Нет данных расписания на текущую московскую дату.");
+            ?? throw new InvalidOperationException("Нет данных расписания на текущую дату.");
     }
 
     private async Task<RoomState?> GetStatusAt(Room room, DateTimeOffset now)
@@ -63,31 +74,70 @@ public class CampusService
         var date = _clock.GetDate(now);
         var rooms = await _store.GetAllRoomsAsync();
         var occupiedRoomIds = (await _store.GetOccupiedRoomIdsAsync(now)).ToHashSet();
-        return rooms.Select(room => new RoomStatusInfo(room, room.Status(date, occupiedRoomIds.Contains(room.Id))))
+        return rooms.Where(room => Room.IsSupportedNumber(room.Number))
+            .Select(room => new RoomStatusInfo(room, room.Status(date, occupiedRoomIds.Contains(room.Id))))
             .ToList();
     }
 
-    public async Task<List<RoomStatusInfo>> FindFree(int building)
-        => (await GetRooms())
-            .Where(room => room.State == RoomState.Free && room.Room.BuildingNumber() == building)
+    public async Task<FreeRoomSearchResult> FindFree(
+        int building, string? numberPart = null)
+    {
+        var numberFilter = numberPart?.Trim();
+        var rooms = await GetRooms();
+
+        var matchingRooms = rooms
+            .Where(room => room.Room.BuildingNumber() == building
+                           && (string.IsNullOrEmpty(numberFilter)
+                               || room.Room.Number.Contains(
+                                   numberFilter, StringComparison.OrdinalIgnoreCase)))
             .ToList();
 
-    public async Task<RoomStatusInfo?> GetRoom(int roomId)
+        var freeRooms = matchingRooms
+            .Where(room => room.State == RoomState.Free)
+            .ToList();
+
+        var roomsWithoutScheduleCount = matchingRooms
+            .Count(room => room.State is null);
+
+        return new FreeRoomSearchResult(
+            freeRooms,
+            matchingRooms.Count,
+            roomsWithoutScheduleCount,
+            matchingRooms.Any(room => room.State.HasValue),
+            await _store.GetScheduleStateAsync());
+    }
+
+    public async Task<RoomDetailsResult?> GetRoom(int roomId)
     {
         var now = _clock.UtcNow;
         await ReleaseDueMarksAt(now);
-        var room = await _store.GetRoomByIdAsync(roomId);
-        return room == null
-            ? null : new RoomStatusInfo(room, await GetStatusAt(room, now));
-    }
 
-    public async Task<CampusOperationResult> GetOwnMark(int userId)
+        var room = await _store.GetRoomByIdAsync(roomId);
+        if (room is null || !Room.IsSupportedNumber(room.Number))
+            return null;
+
+        var status = await GetStatusAt(room, now);
+        var scheduleState = await _store.GetScheduleStateAsync();
+
+        return new RoomDetailsResult(
+            new RoomStatusInfo(room, status),
+            scheduleState);
+    }
+    
+    public async Task<OwnMarkDto?> GetOwnMark(int userId)
     {
         await ReleaseDueMarksAt(_clock.UtcNow);
+
         var mark = await _store.GetActiveMarkByIdAsync(userId);
-        return mark == null
-            ? new(CampusOperationCode.MarkNotFound, "Активная отметка не найдена.")
-            : new(CampusOperationCode.Success, $"Ваша аудитория: {mark.Room.Number}, занято.");
+        if (mark is null)
+            return null;
+
+        return new OwnMarkDto(
+            mark.Id,
+            mark.RoomId,
+            mark.Room.Number,
+            mark.CreatedAt,
+            mark.AutoReleaseAt);
     }
     
     public async Task<CampusOperationResult> CreateMark(int userId, int roomId)
@@ -97,7 +147,7 @@ public class CampusService
         if (await _store.CheckUserExistance(userId) == null)
             return new(CampusOperationCode.UserNotFound, "Пользователь не найден.");
         var room = await _store.GetRoomByIdAsync(roomId);
-        if (room == null) return new(CampusOperationCode.RoomNotFound, "Аудитория не найдена.");
+        if (room == null || !Room.IsSupportedNumber(room.Number)) return new(CampusOperationCode.RoomNotFound, "Аудитория не найдена.");
         if (!HasScheduleFor(room, now))
             return new(CampusOperationCode.ScheduleNotCovered, "Нет данных расписания на текущую московскую дату.");
         if (await _store.GetActiveMarkByIdAsync(userId) != null)
@@ -127,6 +177,9 @@ public class CampusService
             return new(CampusOperationCode.NotOwner, "Снять отметку может только её автор.");
         if (mark.ClosedAt != null)
             return new(CampusOperationCode.MarkAlreadyClosed, "Отметка уже закрыта.");
+        if (now < mark.CreatedAt)
+            throw new InvalidOperationException(
+                "Серверное время предшествует времени создания отметки.");
         if (!await _store.RemoveMarkAsync(userId, markId, now))
             return new(CampusOperationCode.MarkAlreadyClosed, "Отметка уже закрыта.");
 

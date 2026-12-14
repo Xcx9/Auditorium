@@ -1,0 +1,22 @@
+  Determining projects to restore...
+  Restored /tmp/auditorium-lr6.oKQyRA/Auditorium.Core/Auditorium.Core.csproj (in 301 ms).
+  Restored /tmp/auditorium-lr6.oKQyRA/Auditorium.Tests/Auditorium.Tests.csproj (in 839 ms).
+  Restored /tmp/auditorium-lr6.oKQyRA/Auditorium.Infrastructure/Auditorium.Infrastructure.csproj (in 968 ms).
+/tmp/auditorium-lr6.oKQyRA/Auditorium.Core/Entities/User.cs(5,17): warning CS0649: Field 'User._id' is never assigned to, and will always have its default value 0 [/tmp/auditorium-lr6.oKQyRA/Auditorium.Core/Auditorium.Core.csproj]
+/tmp/auditorium-lr6.oKQyRA/Auditorium.Core/Entities/OccupancyMark.cs(5,17): warning CS0649: Field 'OccupancyMark._id' is never assigned to, and will always have its default value 0 [/tmp/auditorium-lr6.oKQyRA/Auditorium.Core/Auditorium.Core.csproj]
+/tmp/auditorium-lr6.oKQyRA/Auditorium.Core/Entities/Room.cs(7,17): warning CS0649: Field 'Room._room_id' is never assigned to, and will always have its default value 0 [/tmp/auditorium-lr6.oKQyRA/Auditorium.Core/Auditorium.Core.csproj]
+/tmp/auditorium-lr6.oKQyRA/Auditorium.Core/Entities/Lesson.cs(5,17): warning CS0649: Field 'Lesson._id' is never assigned to, and will always have its default value 0 [/tmp/auditorium-lr6.oKQyRA/Auditorium.Core/Auditorium.Core.csproj]
+  Auditorium.Core -> /tmp/auditorium-lr6.oKQyRA/Auditorium.Core/bin/Debug/net10.0/Auditorium.Core.dll
+  Auditorium.Infrastructure -> /tmp/auditorium-lr6.oKQyRA/Auditorium.Infrastructure/bin/Debug/net10.0/Auditorium.Infrastructure.dll
+  Auditorium.Tests -> /tmp/auditorium-lr6.oKQyRA/Auditorium.Tests/bin/Debug/net10.0/Auditorium.Tests.dll
+Test run for /tmp/auditorium-lr6.oKQyRA/Auditorium.Tests/bin/Debug/net10.0/Auditorium.Tests.dll (.NETCoreApp,Version=v10.0)
+VSTest version 18.0.2 (x64)
+
+Starting test execution, please wait...
+A total of 1 test files matched the specified pattern.
+Results File: /tmp/auditorium-lr6.oKQyRA/baseline/tests.trx
+
+Passed!  - Failed:     0, Passed:    59, Skipped:     0, Total:    59, Duration: 18 s - Auditorium.Tests.dll (net10.0)
+
+Attachments:
+  /tmp/auditorium-lr6.oKQyRA/baseline/dbe71034-eb98-4045-b044-fd92221f7a8a/coverage.cobertura.xml

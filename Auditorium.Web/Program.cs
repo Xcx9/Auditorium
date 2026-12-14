@@ -1,3 +1,5 @@
+using Auditorium.Infrastructure.Security;
+using Microsoft.AspNetCore.Authentication.Cookies;
 using Auditorium.Infrastructure.Scheduling;
 using Auditorium.Core.DTOs;
 using Auditorium.Core.Interfaces;
@@ -10,6 +12,15 @@ var refreshSchedule = args.FirstOrDefault() == "refresh-schedule";
 var builder = WebApplication.CreateBuilder(refreshSchedule ? [] : args);
 
 builder.Services.AddControllersWithViews();
+builder.Services.AddScoped<IUserRepository, UserRepository>();
+builder.Services.AddSingleton<IPasswordHasher, IdentityPasswordHasher>();
+builder.Services.AddScoped<AuthService>();
+builder.Services.AddAuthentication(CookieAuthenticationDefaults.AuthenticationScheme).AddCookie(options => {
+    options.LoginPath = "/Account/Login";
+    options.Cookie.HttpOnly = true;
+    options.Cookie.SameSite = SameSiteMode.Lax;
+});
+builder.Services.AddAuthorization();
 builder.Services.AddHttpClient<IScheduleParser, ScheduleParser>(client =>
     client.Timeout = TimeSpan.FromSeconds(30));
 builder.Services.AddSingleton(TimeProvider.System);
@@ -24,6 +35,11 @@ builder.Services.AddDbContextFactory<AppDbContext>(options =>
         builder.Configuration.GetConnectionString("DefaultConnection")));
 
 await using var app = builder.Build();
+
+await using (var scope = app.Services.CreateAsyncScope())
+{
+    await scope.ServiceProvider.GetRequiredService<AppDbContext>().Database.MigrateAsync();
+}
 
 if (refreshSchedule)
 {
@@ -55,102 +71,9 @@ if (!app.Environment.IsDevelopment())
     app.UseHsts();
 }
 
-/*using (var scope = app.Services.CreateScope())
-{
-    var db = scope.ServiceProvider
-        .GetRequiredService<AppDbContext>();
-
-    Console.WriteLine();
-    Console.WriteLine("============================================");
-    Console.WriteLine(" МИЭТ: импорт расписания по аудиториям");
-    Console.WriteLine("============================================");
-
-    try
-    {
-        await db.Database.MigrateAsync();
-
-        using var parser = new ScheduleParser();
-
-        var lessons =
-            await parser.ParseAllScheduleAsync();
-
-        var audiences =
-            parser.ExtractAudiences(lessons);
-
-        var byAudience =
-            parser.GroupLessonsByAudience(lessons);
-
-        Console.WriteLine();
-        Console.WriteLine(
-            $"Получено занятий:   {lessons.Count}");
-
-        Console.WriteLine(
-            $"Получено аудиторий: {audiences.Count}");
-
-        Console.WriteLine();
-
-        await using var transaction =
-            await db.Database.BeginTransactionAsync();
-
-        db.Lessons.RemoveRange(
-            db.Lessons);
-
-        db.Audiences.RemoveRange(
-            db.Audiences);
-
-        await db.SaveChangesAsync();
-
-        db.Audiences.AddRange(
-            audiences);
-
-        await db.SaveChangesAsync();
-
-        db.Lessons.AddRange(
-            lessons);
-
-        await db.SaveChangesAsync();
-
-        await transaction.CommitAsync();
-
-        Console.WriteLine(
-            $"В БД аудиторий: {audiences.Count}");
-
-        Console.WriteLine(
-            $"В БД занятий: {lessons.Count}");
-
-        Console.WriteLine();
-        Console.WriteLine("Пример:");
-
-        foreach (var audience in audiences.Take(10))
-        {
-            byAudience.TryGetValue(
-                audience.Id,
-                out var roomLessons);
-
-            roomLessons ??= [];
-
-            Console.WriteLine(
-                $"{audience.Id} | " +
-                $"{audience.Name} | " +
-                $"занятий: {roomLessons.Count}");
-        }
-
-        Console.WriteLine();
-        Console.WriteLine("Импорт завершён.");
-    }
-    catch (Exception ex)
-    {
-        Console.WriteLine();
-        Console.WriteLine("ОШИБКА ИМПОРТА:");
-        Console.WriteLine(ex);
-    }
-
-    Console.WriteLine("============================================");
-    Console.WriteLine();
-}
-*/
 app.UseHttpsRedirection();
 app.UseRouting();
+app.UseAuthentication();
 app.UseAuthorization();
 
 app.MapStaticAssets();

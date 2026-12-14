@@ -1,0 +1,654 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<TestRun id="f7c6967c-082c-469b-a0bc-631fe45f624f" name="@vladimir 2026-11-30 22:38:21" xmlns="http://microsoft.com/schemas/VisualStudio/TeamTest/2010">
+  <Times creation="2026-11-30T22:38:21.2364282+03:00" queuing="2026-11-30T22:38:21.2364285+03:00" start="2026-11-30T22:38:16.4716191+03:00" finish="2026-11-30T22:38:34.9051493+03:00" />
+  <TestSettings name="default" id="10712bc3-b08e-45e7-9527-2903e380b43e">
+    <Deployment runDeploymentRoot="_vladimir_2026-11-30_22_38_21" />
+  </TestSettings>
+  <Results>
+    <UnitTestResult executionId="01984457-9885-430a-91c2-0ab1618141bf" testId="a6b996ae-ce6c-7152-ec2a-67ac3428df60" testName="RenameUsesSameRulesAndRecalculatesBuilding" computerName="vladimir" duration="00:00:00.0094640" startTime="2026-11-30T22:38:32.7794880+03:00" endTime="2026-11-30T22:38:32.7889515+03:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="01984457-9885-430a-91c2-0ab1618141bf" />
+    <UnitTestResult executionId="d13a49bf-98c2-43f8-836d-0548dd90da3a" testId="23dba7c7-42f2-f50c-8490-c911cbe6d842" testName="ApplyScheduleClosesAtNewLessonThatAlreadyStarted" computerName="vladimir" duration="00:00:00.0003050" startTime="2026-11-30T22:38:34.3976894+03:00" endTime="2026-11-30T22:38:34.3979942+03:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="d13a49bf-98c2-43f8-836d-0548dd90da3a" />
+    <UnitTestResult executionId="38fff9ea-f2da-46f3-96c1-cb9992bab585" testId="ec3d6da6-c38f-4d80-ebba-8bc94f773e26" testName="Register_persists_hash_and_login_returns_real_id" computerName="vladimir" duration="00:00:01.5745120" startTime="2026-11-30T22:38:28.2515231+03:00" endTime="2026-11-30T22:38:29.8260354+03:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="38fff9ea-f2da-46f3-96c1-cb9992bab585" />
+    <UnitTestResult executionId="749aff56-fed3-4e57-87b8-86790e1e8860" testId="d2679e4a-201b-4495-96ef-af0695aa7087" testName="IsActiveAtRespectsStartInclusiveAndEndExclusive(5399,True)" computerName="vladimir" duration="00:00:00.0000150" startTime="2026-11-30T22:38:34.3958527+03:00" endTime="2026-11-30T22:38:34.3958681+03:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="749aff56-fed3-4e57-87b8-86790e1e8860" />
+    <UnitTestResult executionId="59d6d559-b5f9-4062-96c1-fd2eb7622d58" testId="0a277af6-5109-7e76-ba36-cbef0c98f0b7" testName="IncompleteCoveragePreservesKnownDeadlineWhenReplacementIsLaterOrMissing(False)" computerName="vladimir" duration="00:00:00.0004350" startTime="2026-11-30T22:38:34.4030754+03:00" endTime="2026-11-30T22:38:34.4035101+03:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="59d6d559-b5f9-4062-96c1-fd2eb7622d58" />
+    <UnitTestResult executionId="80141775-e869-41b5-8ed7-d3c1dd268ec2" testId="75cde0b3-5b08-4bcf-9f20-1fd47e6ad7bc" testName="RejectsCatalogWithoutRoomsInSupportedBuildings" computerName="vladimir" duration="00:00:00.0036680" startTime="2026-11-30T22:38:33.1488978+03:00" endTime="2026-11-30T22:38:33.1525652+03:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="80141775-e869-41b5-8ed7-d3c1dd268ec2" />
+    <UnitTestResult executionId="12a743b0-4b44-4454-a7eb-b46e50300b64" testId="9fe61750-3c30-9c99-0ca9-783a3db8536a" testName="RollsBackReplacementIfSqliteRejectsAnInsert" computerName="vladimir" duration="00:00:00.0321220" startTime="2026-11-30T22:38:34.3572433+03:00" endTime="2026-11-30T22:38:34.3893646+03:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="12a743b0-4b44-4454-a7eb-b46e50300b64" />
+    <UnitTestResult executionId="594cb6f4-a0a6-4a0b-8e87-f58b24cf697d" testId="d54fc225-af98-e5b3-66ab-45f405704ef7" testName="RejectsInvalidOrNamedRooms(&quot;   &quot;)" computerName="vladimir" duration="00:00:00.0000460" startTime="2026-11-30T22:38:32.7791676+03:00" endTime="2026-11-30T22:38:32.7792132+03:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="594cb6f4-a0a6-4a0b-8e87-f58b24cf697d" />
+    <UnitTestResult executionId="03380a74-cfdf-485c-bf27-5d53c782bd30" testId="a60083b4-78f3-6a51-6ccd-c55e6fab18b6" testName="ConstructorWithRoomPreservesRoomAndInterval" computerName="vladimir" duration="00:00:00.0021419" startTime="2026-11-30T22:38:34.3906979+03:00" endTime="2026-11-30T22:38:34.3928380+03:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="03380a74-cfdf-485c-bf27-5d53c782bd30" />
+    <UnitTestResult executionId="5d6d070c-2fd3-4b97-9e87-5b854d1c7c72" testId="9e30015c-1e58-eb09-afe4-79a9d520fc6a" testName="SetAutoReleaseAtRejectsDeadlineAtOrBeforeCreation(0)" computerName="vladimir" duration="00:00:00.0002610" startTime="2026-11-30T22:38:34.4057965+03:00" endTime="2026-11-30T22:38:34.4060577+03:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="5d6d070c-2fd3-4b97-9e87-5b854d1c7c72" />
+    <UnitTestResult executionId="b2e206a4-d352-46e4-876a-147835600f97" testId="27f73ffc-10d4-baa8-64f1-d668e21da692" testName="RejectsInvalidOrNamedRooms(&quot;312&quot;)" computerName="vladimir" duration="00:00:00.0000340" startTime="2026-11-30T22:38:32.7792229+03:00" endTime="2026-11-30T22:38:32.7792568+03:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="b2e206a4-d352-46e4-876a-147835600f97" />
+    <UnitTestResult executionId="ad17b3cd-65a3-4765-9741-86b4897beacb" testId="866c345f-9542-abb7-36e0-47dbdb615bf8" testName="NextStartAfterReturnsOnlyFutureStart(-1,True)" computerName="vladimir" duration="00:00:00.0004960" startTime="2026-11-30T22:38:34.3959541+03:00" endTime="2026-11-30T22:38:34.3964497+03:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="ad17b3cd-65a3-4765-9741-86b4897beacb" />
+    <UnitTestResult executionId="304bcd98-37ea-44ac-a78f-e3e99bb7d36f" testId="207b3a9a-4121-eef4-cb78-eaa364690002" testName="Historical_schedule_rows_and_relations_survive_upgrade" computerName="vladimir" duration="00:00:00.3273270" startTime="2026-11-30T22:38:22.2829420+03:00" endTime="2026-11-30T22:38:22.6102689+03:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="304bcd98-37ea-44ac-a78f-e3e99bb7d36f" />
+    <UnitTestResult executionId="186934ad-827b-4615-94f5-71e8ababf99a" testId="967fef06-a030-2b9f-49d3-6222ad1937be" testName="IsActiveAtRespectsStartInclusiveAndEndExclusive(0,True)" computerName="vladimir" duration="00:00:00.0008740" startTime="2026-11-30T22:38:34.3949105+03:00" endTime="2026-11-30T22:38:34.3957845+03:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="186934ad-827b-4615-94f5-71e8ababf99a" />
+    <UnitTestResult executionId="768daa21-db91-47ef-a78e-d56c6bcf90e8" testId="95a590d3-4371-e5e1-a35c-dd7dec11b5a6" testName="ConstructorRejectsNonPositiveDuration(-1)" computerName="vladimir" duration="00:00:00.0003690" startTime="2026-11-30T22:38:34.3902981+03:00" endTime="2026-11-30T22:38:34.3906669+03:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="768daa21-db91-47ef-a78e-d56c6bcf90e8" />
+    <UnitTestResult executionId="6117c64e-cf40-40cf-a50b-cb60eb898f24" testId="6c969e32-916a-229e-0844-d60fdcd83939" testName="Missing_or_malformed_hash_is_rejected(&quot;AAAA&quot;)" computerName="vladimir" duration="00:00:00.0000220" startTime="2026-11-30T22:38:27.6727114+03:00" endTime="2026-11-30T22:38:27.6727335+03:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="6117c64e-cf40-40cf-a50b-cb60eb898f24" />
+    <UnitTestResult executionId="78479109-c9bf-4486-bdc5-5ecabe1d60f0" testId="1c08d971-2653-d8a5-3902-4360fb66e705" testName="StatusRequiresCoverageAndUsesOccupancy(False,False)" computerName="vladimir" duration="00:00:00.0004370" startTime="2026-11-30T22:38:34.4130627+03:00" endTime="2026-11-30T22:38:34.4134998+03:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="78479109-c9bf-4486-bdc5-5ecabe1d60f0" />
+    <UnitTestResult executionId="fd2e684b-4662-4651-86ae-34ec10ef2e04" testId="08a1f15a-392c-88dc-fa48-57b7546292e3" testName="RejectsClosingBeforeCreationAndReturnsMissingMark" computerName="vladimir" duration="00:00:00.2893299" startTime="2026-11-30T22:38:32.0678529+03:00" endTime="2026-11-30T22:38:32.3571852+03:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="fd2e684b-4662-4651-86ae-34ec10ef2e04" />
+    <UnitTestResult executionId="6251db6a-bfc0-45ae-b8ac-647202c56972" testId="8612919a-1cd5-d776-c9ce-027c914259e8" testName="SetAutoReleaseAtRejectsDeadlineAtOrBeforeCreation(-1)" computerName="vladimir" duration="00:00:00.0005240" startTime="2026-11-30T22:38:34.4052543+03:00" endTime="2026-11-30T22:38:34.4057784+03:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="6251db6a-bfc0-45ae-b8ac-647202c56972" />
+    <UnitTestResult executionId="0cf5a891-a292-4afa-ad50-0b1757345b0f" testId="8cc34875-edfe-861f-011a-bc59a8abded6" testName="NewMarkIsActiveWithoutDeadline" computerName="vladimir" duration="00:00:00.0007660" startTime="2026-11-30T22:38:34.4037765+03:00" endTime="2026-11-30T22:38:34.4045421+03:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="0cf5a891-a292-4afa-ad50-0b1757345b0f" />
+    <UnitTestResult executionId="7d3c1b84-4f74-4071-8f67-5ca0f4873667" testId="389a51a2-f2cc-f000-26d1-d35ee114cc0d" testName="ApplyScheduleRejectsInvalidOrChangedSourceWithoutChangingState(11)" computerName="vladimir" duration="00:00:00.0000730" startTime="2026-11-30T22:38:34.4084424+03:00" endTime="2026-11-30T22:38:34.4085152+03:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="7d3c1b84-4f74-4071-8f67-5ca0f4873667" />
+    <UnitTestResult executionId="68d29f4c-fb2b-455a-9ad7-8e6c732054d0" testId="57145fe6-5b17-74a7-4a39-f5607864c28f" testName="AcceptsNumericRoomsAndNormalizesWhitespace(&quot;3120 а (к)&quot;,&quot;3&quot;)" computerName="vladimir" duration="00:00:00.0000220" startTime="2026-11-30T22:38:32.7739326+03:00" endTime="2026-11-30T22:38:32.7739545+03:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="68d29f4c-fb2b-455a-9ad7-8e6c732054d0" />
+    <UnitTestResult executionId="ca238e0d-cd5e-4cd1-a4b3-2b44988464c8" testId="9e53a552-e918-c302-5e10-17505f8e9414" testName="UpgradesExistingUtcSchemaAndPreservesOccupancyAndCoverage" computerName="vladimir" duration="00:00:00.0461090" startTime="2026-11-30T22:38:32.8146044+03:00" endTime="2026-11-30T22:38:32.8607135+03:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="ca238e0d-cd5e-4cd1-a4b3-2b44988464c8" />
+    <UnitTestResult executionId="86d3dbb0-6fe2-46b9-9788-608e41f45056" testId="72c11123-0d1f-59c5-16c0-c33bbb5a2589" testName="Missing_or_malformed_hash_is_rejected(&quot;&quot;)" computerName="vladimir" duration="00:00:00.0002850" startTime="2026-11-30T22:38:27.6723660+03:00" endTime="2026-11-30T22:38:27.6726506+03:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="86d3dbb0-6fe2-46b9-9788-608e41f45056" />
+    <UnitTestResult executionId="2b5cc95d-0731-4ff2-b126-f3d158992dbb" testId="733b34ec-53fd-056c-b6ec-df5994a330f2" testName="Fresh_database_migrates_and_snapshot_matches_model" computerName="vladimir" duration="00:00:01.3378200" startTime="2026-11-30T22:38:20.9449213+03:00" endTime="2026-11-30T22:38:22.2827403+03:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="2b5cc95d-0731-4ff2-b126-f3d158992dbb" />
+    <UnitTestResult executionId="77164218-f514-4e8f-aea1-0771660ee08a" testId="a376c953-0e32-a5a9-eb0c-bc28ac3d6c18" testName="CloseRejectsInstantBeforeCreation" computerName="vladimir" duration="00:00:00.0025720" startTime="2026-11-30T22:38:34.3990758+03:00" endTime="2026-11-30T22:38:34.4016469+03:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="77164218-f514-4e8f-aea1-0771660ee08a" />
+    <UnitTestResult executionId="be7aac73-6af0-4722-b4f5-9764c9a3bd09" testId="7ba54ace-1af6-a664-8db3-3d910a1aa3ea" testName="ConcurrentCreationKeepsOneActiveMark(True)" computerName="vladimir" duration="00:00:00.3500789" startTime="2026-11-30T22:38:30.6865703+03:00" endTime="2026-11-30T22:38:31.0366502+03:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="be7aac73-6af0-4722-b4f5-9764c9a3bd09" />
+    <UnitTestResult executionId="393b9df8-6769-4378-b279-bcabab50d148" testId="e7e5ad61-7e4d-fb3a-4f93-7abdb689305a" testName="Duplicate_login_is_controlled_and_context_remains_usable" computerName="vladimir" duration="00:00:00.9631990" startTime="2026-11-30T22:38:23.4964978+03:00" endTime="2026-11-30T22:38:24.4596963+03:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="393b9df8-6769-4378-b279-bcabab50d148" />
+    <UnitTestResult executionId="97da2bf1-0dcd-4865-bc4d-5b2bf712f5d4" testId="2014f6ce-7ebd-8c7a-2916-1040ae76e630" testName="RecordsFirstFailureAndRetainsPriorSnapshotOnLaterFailure" computerName="vladimir" duration="00:00:00.0389320" startTime="2026-11-30T22:38:34.3182756+03:00" endTime="2026-11-30T22:38:34.3572073+03:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="97da2bf1-0dcd-4865-bc4d-5b2bf712f5d4" />
+    <UnitTestResult executionId="d6ded021-d8ce-42f4-9cac-f11b303f2ce8" testId="8e1cabbd-c982-dc60-167a-3110c069df43" testName="NumberValidationRespectsMaximumLength(19,True)" computerName="vladimir" duration="00:00:00.0002090" startTime="2026-11-30T22:38:34.4124181+03:00" endTime="2026-11-30T22:38:34.4126262+03:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="d6ded021-d8ce-42f4-9cac-f11b303f2ce8" />
+    <UnitTestResult executionId="93df9c31-a3b4-4a44-a7ab-6d5921019585" testId="f26243da-6a4d-4833-ebf3-0ea32301f781" testName="Invalid_registration_does_not_write(&quot;bad login&quot;,&quot;password1&quot;,InvalidLogin)" computerName="vladimir" duration="00:00:00.2646980" startTime="2026-11-30T22:38:25.6781340+03:00" endTime="2026-11-30T22:38:25.9428300+03:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="93df9c31-a3b4-4a44-a7ab-6d5921019585" />
+    <UnitTestResult executionId="b8550b3d-060e-41ff-978c-4d9b285b06ef" testId="599b436f-1df9-8cc5-8b9b-29a38066b6b4" testName="IncompleteCoveragePreservesKnownDeadlineWhenReplacementIsLaterOrMissing(True)" computerName="vladimir" duration="00:00:00.0002140" startTime="2026-11-30T22:38:34.4035303+03:00" endTime="2026-11-30T22:38:34.4037442+03:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="b8550b3d-060e-41ff-978c-4d9b285b06ef" />
+    <UnitTestResult executionId="34fa733b-6811-4624-88fe-933a57e050fd" testId="6b11f8bf-2c74-daf2-b992-217f1c063fb6" testName="EarlierLessonMovesDeadlineRegardlessOfCoverage(True)" computerName="vladimir" duration="00:00:00.0002010" startTime="2026-11-30T22:38:34.4028258+03:00" endTime="2026-11-30T22:38:34.4030271+03:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="34fa733b-6811-4624-88fe-933a57e050fd" />
+    <UnitTestResult executionId="70bd7915-5d69-4fc2-9bf1-7a6c0f19ee99" testId="46941bae-29f0-be01-6dec-801d62827c64" testName="ApplyScheduleRejectsInvalidOrChangedSourceWithoutChangingState(-1)" computerName="vladimir" duration="00:00:00.0003790" startTime="2026-11-30T22:38:34.4080467+03:00" endTime="2026-11-30T22:38:34.4084255+03:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="70bd7915-5d69-4fc2-9bf1-7a6c0f19ee99" />
+    <UnitTestResult executionId="7b86f3b2-6279-4409-940e-83984a1c19c8" testId="612df687-13fc-cf5f-8b35-b87d968f5db3" testName="Invalid_registration_does_not_write(&quot;alice&quot;,&quot;short&quot;,InvalidPassword)" computerName="vladimir" duration="00:00:00.1383200" startTime="2026-11-30T22:38:26.0991121+03:00" endTime="2026-11-30T22:38:26.2374309+03:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="7b86f3b2-6279-4409-940e-83984a1c19c8" />
+    <UnitTestResult executionId="ecd422d5-0746-4328-89fe-de42ba6e1271" testId="9339e53f-c935-4076-7ae8-6261238d2526" testName="Parallel_registration_uses_independent_connections_and_has_one_winner" computerName="vladimir" duration="00:00:00.5786470" startTime="2026-11-30T22:38:27.6727674+03:00" endTime="2026-11-30T22:38:28.2514135+03:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="ecd422d5-0746-4328-89fe-de42ba6e1271" />
+    <UnitTestResult executionId="90a24902-29a8-46f6-bd48-843664f65b11" testId="fc92e6f0-ef98-530b-3a76-ca5c7a1b43f5" testName="CompleteCoverageCanReplaceOrRemoveOldDeadline(False)" computerName="vladimir" duration="00:00:00.0004280" startTime="2026-11-30T22:38:34.4017131+03:00" endTime="2026-11-30T22:38:34.4021409+03:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="90a24902-29a8-46f6-bd48-843664f65b11" />
+    <UnitTestResult executionId="7f1b2308-19a2-427c-87a8-e07bde60c5a7" testId="60c09ca9-2ad6-3c28-c956-cdbd3a36243b" testName="CompleteCoverageCanReplaceOrRemoveOldDeadline(True)" computerName="vladimir" duration="00:00:00.0002300" startTime="2026-11-30T22:38:34.4021585+03:00" endTime="2026-11-30T22:38:34.4023888+03:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="7f1b2308-19a2-427c-87a8-e07bde60c5a7" />
+    <UnitTestResult executionId="3ac8e114-5153-4a5d-ad46-f4cf45d37236" testId="0ec2469b-6e62-2898-cf58-3a9a2f10c2d0" testName="NumberValidationRespectsMaximumLength(21,False)" computerName="vladimir" duration="00:00:00.0000240" startTime="2026-11-30T22:38:34.4129941+03:00" endTime="2026-11-30T22:38:34.4130184+03:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="3ac8e114-5153-4a5d-ad46-f4cf45d37236" />
+    <UnitTestResult executionId="d00dab01-6e5b-4cd8-bd24-65eb8f659b00" testId="bc718dcb-160f-fcb8-d0b9-b929a6f8d21c" testName="Invalid_registration_does_not_write(&quot;пользователь&quot;,&quot;password1&quot;,InvalidLogin)" computerName="vladimir" duration="00:00:00.1560600" startTime="2026-11-30T22:38:25.9429834+03:00" endTime="2026-11-30T22:38:26.0990439+03:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="d00dab01-6e5b-4cd8-bd24-65eb8f659b00" />
+    <UnitTestResult executionId="32d4bb08-efc2-4161-91ac-6e26d086a6cf" testId="5049e320-8ee0-ad1d-50da-f2bc6617903c" testName="PropagatesCallerCancellation" computerName="vladimir" duration="00:00:00.0029480" startTime="2026-11-30T22:38:33.1458000+03:00" endTime="2026-11-30T22:38:33.1487482+03:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="32d4bb08-efc2-4161-91ac-6e26d086a6cf" />
+    <UnitTestResult executionId="6e56ff8f-46b6-48c4-8b6e-d705d9d07fbb" testId="dcdd226c-673c-91b4-5d8f-8bc3b6deca05" testName="LateAutoReleaseUsesLessonTimeAndCancellationNeedsNoCoverage" computerName="vladimir" duration="00:00:00.2966780" startTime="2026-11-30T22:38:31.0367064+03:00" endTime="2026-11-30T22:38:31.3333835+03:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="6e56ff8f-46b6-48c4-8b6e-d705d9d07fbb" />
+    <UnitTestResult executionId="e1c7d969-dc21-4330-ae65-944011c3a45a" testId="d16f054d-2b14-30be-6413-f02eff830180" testName="IsActiveAtRespectsStartInclusiveAndEndExclusive(1,True)" computerName="vladimir" duration="00:00:00.0000330" startTime="2026-11-30T22:38:34.3958101+03:00" endTime="2026-11-30T22:38:34.3958428+03:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="e1c7d969-dc21-4330-ae65-944011c3a45a" />
+    <UnitTestResult executionId="1f31d83b-0b27-4add-8ab5-bc0936438abb" testId="9c1f57a7-3759-3c09-70a8-d6336394b3d5" testName="RejectsPartialLoadWhenSecondRoomFails(&quot;partial&quot;,InvalidResponse)" computerName="vladimir" duration="00:00:00.1537160" startTime="2026-11-30T22:38:33.6168742+03:00" endTime="2026-11-30T22:38:33.7705893+03:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="1f31d83b-0b27-4add-8ab5-bc0936438abb" />
+    <UnitTestResult executionId="f2766869-a602-4bb1-a03b-141af1934fab" testId="89dea721-d8f3-a6aa-82c2-a36fe2790804" testName="StatusRequiresCoverageAndUsesOccupancy(True,False)" computerName="vladimir" duration="00:00:00.0000280" startTime="2026-11-30T22:38:34.4138012+03:00" endTime="2026-11-30T22:38:34.4138291+03:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="f2766869-a602-4bb1-a03b-141af1934fab" />
+    <UnitTestResult executionId="b75c4716-616e-4679-89ca-684228047943" testId="be7b349a-77fa-6ec9-090d-cfa1905c0341" testName="Case_conflict_blocks_upgrade_without_data_loss_and_allows_retry" computerName="vladimir" duration="00:00:02.5064320" startTime="2026-11-30T22:38:18.4356670+03:00" endTime="2026-11-30T22:38:20.9419211+03:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="b75c4716-616e-4679-89ca-684228047943" />
+    <UnitTestResult executionId="099a6f9c-1bfd-4633-b9ca-6d68f03d4990" testId="63151c38-d43e-587d-a2ca-aa9a9dbf0528" testName="StatusRequiresCoverageAndUsesOccupancy(True,True)" computerName="vladimir" duration="00:00:00.0000130" startTime="2026-11-30T22:38:34.4138376+03:00" endTime="2026-11-30T22:38:34.4138507+03:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="099a6f9c-1bfd-4633-b9ca-6d68f03d4990" />
+    <UnitTestResult executionId="434f4cec-2e94-47a1-864a-0e4b5fa6a9fc" testId="a26e6000-4ace-e91d-890f-152e024e91ad" testName="Missing_or_malformed_hash_is_rejected(&quot;not a hash&quot;)" computerName="vladimir" duration="00:00:00.0000280" startTime="2026-11-30T22:38:27.6726729+03:00" endTime="2026-11-30T22:38:27.6727005+03:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="434f4cec-2e94-47a1-864a-0e4b5fa6a9fc" />
+    <UnitTestResult executionId="6da3a3f0-29ca-4535-8f7c-241b704d2c78" testId="8784e8b0-ff53-d966-ad54-688c1fce6662" testName="ConcurrentCreationKeepsOneActiveMark(False)" computerName="vladimir" duration="00:00:00.3422520" startTime="2026-11-30T22:38:30.3442074+03:00" endTime="2026-11-30T22:38:30.6864577+03:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="6da3a3f0-29ca-4535-8f7c-241b704d2c78" />
+    <UnitTestResult executionId="e83d2a4a-5e4a-4dd2-ab8a-a24feaa6ab1a" testId="17ba5ddc-5608-a179-56c9-a200cab73bad" testName="ApplyScheduleLeavesClosedMarkUnchanged" computerName="vladimir" duration="00:00:00.0003330" startTime="2026-11-30T22:38:34.3980094+03:00" endTime="2026-11-30T22:38:34.3983423+03:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="e83d2a4a-5e4a-4dd2-ab8a-a24feaa6ab1a" />
+    <UnitTestResult executionId="df64e83d-5a17-43de-8170-a5d4082698f9" testId="44938682-6d50-1831-4d65-b485d3476fe7" testName="LessonIntervalIsHalfOpenAndUncoveredRoomsCannotBeOccupied" computerName="vladimir" duration="00:00:00.3894079" startTime="2026-11-30T22:38:31.3334931+03:00" endTime="2026-11-30T22:38:31.7228952+03:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="df64e83d-5a17-43de-8170-a5d4082698f9" />
+    <UnitTestResult executionId="ace85328-ed9e-4814-a708-ebe20a1bfa37" testId="5fa6b056-c2c7-0a77-411b-6c7b298a03f8" testName="IsActiveAtRespectsStartInclusiveAndEndExclusive(-1,False)" computerName="vladimir" duration="00:00:00.0009490" startTime="2026-11-30T22:38:34.3939341+03:00" endTime="2026-11-30T22:38:34.3948833+03:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="ace85328-ed9e-4814-a708-ebe20a1bfa37" />
+    <UnitTestResult executionId="342b3c93-6a1f-48a5-a594-e052e8a4619d" testId="087d3d3f-a0d2-47a8-c2b0-a64c1c4b4f77" testName="ApplyScheduleWithoutLessonsKeepsMarkActive" computerName="vladimir" duration="00:00:00.0002270" startTime="2026-11-30T22:38:34.3983593+03:00" endTime="2026-11-30T22:38:34.3985864+03:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="342b3c93-6a1f-48a5-a594-e052e8a4619d" />
+    <UnitTestResult executionId="1f8d20f0-7bd9-4995-93e1-1ce16e8f95b5" testId="da7cff5b-04db-ffbe-8ca4-911681c75655" testName="MigratesEmptyDatabaseWithoutPendingModelChanges" computerName="vladimir" duration="00:00:00.0253670" startTime="2026-11-30T22:38:32.7892041+03:00" endTime="2026-11-30T22:38:32.8145712+03:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="1f8d20f0-7bd9-4995-93e1-1ce16e8f95b5" />
+    <UnitTestResult executionId="cd83e1a3-b912-46a6-89bd-afdd010cd052" testId="ea826f48-ad20-6b93-00d9-4d817e259e5e" testName="ApplyScheduleClosesAtKnownDeadlineEvenWhenHandledLate(0)" computerName="vladimir" duration="00:00:00.0004310" startTime="2026-11-30T22:38:34.3969878+03:00" endTime="2026-11-30T22:38:34.3974187+03:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="cd83e1a3-b912-46a6-89bd-afdd010cd052" />
+    <UnitTestResult executionId="04b6394c-880e-4a84-9f40-316c24bfec66" testId="2fbdda1e-8904-1600-3077-79a1d20853cc" testName="RejectsDifferentSemester" computerName="vladimir" duration="00:00:00.0027010" startTime="2026-11-30T22:38:33.1526012+03:00" endTime="2026-11-30T22:38:33.1553012+03:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="04b6394c-880e-4a84-9f40-316c24bfec66" />
+    <UnitTestResult executionId="8bfe8f56-7463-4ebd-a42a-b0fc08295b55" testId="3e554dc6-785f-de22-93fe-31d53b54f83c" testName="AcceptsNumericRoomsAndNormalizesWhitespace(&quot;3102а&quot;,&quot;3&quot;)" computerName="vladimir" duration="00:00:00.0002799" startTime="2026-11-30T22:38:32.7736378+03:00" endTime="2026-11-30T22:38:32.7739177+03:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="8bfe8f56-7463-4ebd-a42a-b0fc08295b55" />
+    <UnitTestResult executionId="de6241cf-2ea2-47cb-815b-af114f845d9a" testId="43d3e32c-5832-0a40-63f6-93d49121517d" testName="LoadsFourWeekCycleAndRetainsCoverageForEmptyRooms" computerName="vladimir" duration="00:00:00.2848130" startTime="2026-11-30T22:38:32.8609336+03:00" endTime="2026-11-30T22:38:33.1457459+03:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="de6241cf-2ea2-47cb-815b-af114f845d9a" />
+    <UnitTestResult executionId="d5279c8e-7a54-4b78-a102-ecc83e94faf6" testId="fb1341ff-91c0-234c-1758-b7e5b9de664b" testName="SetAutoReleaseAtCanSetAndClearFutureDeadline" computerName="vladimir" duration="00:00:00.0003400" startTime="2026-11-30T22:38:34.4048655+03:00" endTime="2026-11-30T22:38:34.4052055+03:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="d5279c8e-7a54-4b78-a102-ecc83e94faf6" />
+    <UnitTestResult executionId="093bf82f-2b23-425a-b917-9dd6cbdb5d1c" testId="efb96758-95b2-b816-b528-1a6c4600f52c" testName="CloseAcceptsCreationOrLaterInstant(0)" computerName="vladimir" duration="00:00:00.0002000" startTime="2026-11-30T22:38:34.3986262+03:00" endTime="2026-11-30T22:38:34.3988265+03:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="093bf82f-2b23-425a-b917-9dd6cbdb5d1c" />
+    <UnitTestResult executionId="f4baf0f8-22be-4eb4-b183-72c2b879efc2" testId="32a94583-2376-6f15-0101-a4f180c5c0ed" testName="EarlierLessonMovesDeadlineRegardlessOfCoverage(False)" computerName="vladimir" duration="00:00:00.0003660" startTime="2026-11-30T22:38:34.4024449+03:00" endTime="2026-11-30T22:38:34.4028105+03:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="f4baf0f8-22be-4eb4-b183-72c2b879efc2" />
+    <UnitTestResult executionId="4f25bd7d-74e2-4a82-ab7b-b1e889f99653" testId="84602547-69f9-eb4f-2259-af08b3696855" testName="Login_upgrades_old_identity_hash" computerName="vladimir" duration="00:00:00.7288100" startTime="2026-11-30T22:38:26.6797029+03:00" endTime="2026-11-30T22:38:27.4085120+03:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="4f25bd7d-74e2-4a82-ab7b-b1e889f99653" />
+    <UnitTestResult executionId="e73d2927-3968-4b87-acad-aacca95465a6" testId="db0185e5-93bb-4465-e2ec-4f1492e803da" testName="ApplyScheduleClosesAtKnownDeadlineEvenWhenHandledLate(600)" computerName="vladimir" duration="00:00:00.0002170" startTime="2026-11-30T22:38:34.3974369+03:00" endTime="2026-11-30T22:38:34.3976537+03:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="e73d2927-3968-4b87-acad-aacca95465a6" />
+    <UnitTestResult executionId="7f505c08-a0b6-454c-8279-c0609d124ee8" testId="8e35631e-a457-5964-f13c-94055b1f3b26" testName="Invalid_registration_does_not_write(&quot;&quot;,&quot;password1&quot;,InvalidLogin)" computerName="vladimir" duration="00:00:00.1240030" startTime="2026-11-30T22:38:25.4218469+03:00" endTime="2026-11-30T22:38:25.5458493+03:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="7f505c08-a0b6-454c-8279-c0609d124ee8" />
+    <UnitTestResult executionId="f4f672a5-4ad4-4739-b68d-31e25377e13e" testId="c25ea2a2-9de9-a6bd-547e-8fe41d157b10" testName="RejectsPartialLoadWhenSecondRoomFails(&quot;unavailable&quot;,SourceUnavailable)" computerName="vladimir" duration="00:00:00.1597870" startTime="2026-11-30T22:38:33.7706734+03:00" endTime="2026-11-30T22:38:33.9304582+03:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="f4f672a5-4ad4-4739-b68d-31e25377e13e" />
+    <UnitTestResult executionId="ca174f57-b025-4dd4-b1f8-341f60d3ba90" testId="03dd7409-af40-ced1-62f7-80ce1d617f98" testName="RejectsInvalidOrNamedRooms(&quot;УВЦ 1&quot;)" computerName="vladimir" duration="00:00:00.0000300" startTime="2026-11-30T22:38:32.7794291+03:00" endTime="2026-11-30T22:38:32.7794591+03:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="ca174f57-b025-4dd4-b1f8-341f60d3ba90" />
+    <UnitTestResult executionId="6483de8b-b8e9-45eb-b6a3-e7d06d611325" testId="13cf3a2a-3f68-71b2-5518-9ec6ca4b232b" testName="Missing_or_malformed_hash_is_rejected(null)" computerName="vladimir" duration="00:00:00.2636810" startTime="2026-11-30T22:38:27.4086365+03:00" endTime="2026-11-30T22:38:27.6723173+03:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="6483de8b-b8e9-45eb-b6a3-e7d06d611325" />
+    <UnitTestResult executionId="93d3f6c2-da73-4d3d-810a-cd8961b73a05" testId="aa26c1e3-4b23-ba7f-1389-7c69131f3706" testName="IsActiveAtRespectsStartInclusiveAndEndExclusive(5400,False)" computerName="vladimir" duration="00:00:00.0000120" startTime="2026-11-30T22:38:34.3958782+03:00" endTime="2026-11-30T22:38:34.3958902+03:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="93d3f6c2-da73-4d3d-810a-cd8961b73a05" />
+    <UnitTestResult executionId="ea749c97-1b68-4837-9222-1d3dc2161d19" testId="e8f5cb1f-626f-f45b-4794-f129077c931c" testName="AcceptsNumericRoomsAndNormalizesWhitespace(&quot;3209 МПСУ&quot;,&quot;3&quot;)" computerName="vladimir" duration="00:00:00.0000210" startTime="2026-11-30T22:38:32.7739628+03:00" endTime="2026-11-30T22:38:32.7739841+03:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="ea749c97-1b68-4837-9222-1d3dc2161d19" />
+    <UnitTestResult executionId="f2856ba9-4a37-4a83-aef2-99af064c428f" testId="777ad1d7-c123-9bd3-2aa5-c5ea0dda5c36" testName="IsActiveAtRespectsStartInclusiveAndEndExclusive(5401,False)" computerName="vladimir" duration="00:00:00.0000110" startTime="2026-11-30T22:38:34.3958976+03:00" endTime="2026-11-30T22:38:34.3959082+03:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="f2856ba9-4a37-4a83-aef2-99af064c428f" />
+    <UnitTestResult executionId="138a35a6-e2f4-4fae-82f9-d0ebc1a01f9f" testId="352d500b-f98d-6c4f-8c91-667e6b972a7c" testName="MatchesLegacyRoomByCodeAndKeepsMissingRoomAndHistory" computerName="vladimir" duration="00:00:00.3462010" startTime="2026-11-30T22:38:33.9325712+03:00" endTime="2026-11-30T22:38:34.2787723+03:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="138a35a6-e2f4-4fae-82f9-d0ebc1a01f9f" />
+    <UnitTestResult executionId="791f38fc-2c36-4da6-aa2f-d48c9ad27cd9" testId="907057a6-5a0a-9b40-c0c4-cd1b2b877dc4" testName="ApplyScheduleRejectsInvalidOrChangedSourceWithoutChangingState(0)" computerName="vladimir" duration="00:00:00.0016600" startTime="2026-11-30T22:38:34.4063630+03:00" endTime="2026-11-30T22:38:34.4080229+03:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="791f38fc-2c36-4da6-aa2f-d48c9ad27cd9" />
+    <UnitTestResult executionId="a59a2838-a6f8-4a9b-a9b0-fc5e71d29a5b" testId="e5f7250a-94e6-a851-04ce-2f8dc9cb34a5" testName="Invalid_registration_does_not_write(&quot;alice&quot;,&quot;long\npassword&quot;,InvalidPassword)" computerName="vladimir" duration="00:00:00.1846080" startTime="2026-11-30T22:38:26.4948431+03:00" endTime="2026-11-30T22:38:26.6794513+03:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="a59a2838-a6f8-4a9b-a9b0-fc5e71d29a5b" />
+    <UnitTestResult executionId="10739f1b-32a1-4d11-939e-bd98d968a0a7" testId="9d72d06d-ed12-f361-5e04-e5931940fed6" testName="NumberValidationRespectsMaximumLength(20,True)" computerName="vladimir" duration="00:00:00.0003310" startTime="2026-11-30T22:38:34.4126419+03:00" endTime="2026-11-30T22:38:34.4129731+03:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="10739f1b-32a1-4d11-939e-bd98d968a0a7" />
+    <UnitTestResult executionId="756c7aaa-c82d-46b6-b9c6-52b961a77e6f" testId="8805ca04-3147-c2c0-8a42-973c69f0f599" testName="RejectsInvalidOrNamedRooms(&quot;0123&quot;)" computerName="vladimir" duration="00:00:00.0000290" startTime="2026-11-30T22:38:32.7793156+03:00" endTime="2026-11-30T22:38:32.7793448+03:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="756c7aaa-c82d-46b6-b9c6-52b961a77e6f" />
+    <UnitTestResult executionId="9d463c99-e0f4-4503-936b-436bf0d2fcd2" testId="117a376b-63f6-4f4c-4b4e-78cb56bc423b" testName="ConstructorRejectsNonPositiveDuration(0)" computerName="vladimir" duration="00:00:00.0006030" startTime="2026-11-30T22:38:34.3896730+03:00" endTime="2026-11-30T22:38:34.3902757+03:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="9d463c99-e0f4-4503-936b-436bf0d2fcd2" />
+    <UnitTestResult executionId="eaad49d1-74db-45d4-8f8a-215633e9cd54" testId="79415bf2-a737-3543-e3cc-625a5433bf32" testName="ApplyScheduleWithSameSourceReplacesCoverage" computerName="vladimir" duration="00:00:00.0003280" startTime="2026-11-30T22:38:34.4120430+03:00" endTime="2026-11-30T22:38:34.4123706+03:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="eaad49d1-74db-45d4-8f8a-215633e9cd54" />
+    <UnitTestResult executionId="8a12ec97-7dcf-4e99-90fb-cf0389a88c72" testId="e7b80bb1-9f4a-e776-9101-3b5feb580f89" testName="ManualAndAutomaticCloseCannotOverwriteEachOther" computerName="vladimir" duration="00:00:00.3446810" startTime="2026-11-30T22:38:31.7230341+03:00" endTime="2026-11-30T22:38:32.0677146+03:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="8a12ec97-7dcf-4e99-90fb-cf0389a88c72" />
+    <UnitTestResult executionId="2aec50e7-cbf8-47e1-9a73-d9caad3f2dcd" testId="2c8e4fe6-f4a2-7fcc-2b3f-eaade56843d5" testName="NextStartAfterReturnsOnlyFutureStart(0,False)" computerName="vladimir" duration="00:00:00.0002650" startTime="2026-11-30T22:38:34.3964669+03:00" endTime="2026-11-30T22:38:34.3967320+03:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="2aec50e7-cbf8-47e1-9a73-d9caad3f2dcd" />
+    <UnitTestResult executionId="6ef88093-4775-44ef-8c93-945c490839f6" testId="b496b8e0-3145-2eee-067f-a781d50080c8" testName="SearchAndDetailsDistinguishPartialCoverageAndMissingRoom" computerName="vladimir" duration="00:00:00.4155750" startTime="2026-11-30T22:38:32.3573035+03:00" endTime="2026-11-30T22:38:32.7728784+03:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="6ef88093-4775-44ef-8c93-945c490839f6" />
+    <UnitTestResult executionId="877b820e-a41f-4453-875a-d366b08cba2a" testId="d453b826-8319-d7e7-921e-cc9b7eae0418" testName="NextStartAfterReturnsOnlyFutureStart(1,False)" computerName="vladimir" duration="00:00:00.0000110" startTime="2026-11-30T22:38:34.3967480+03:00" endTime="2026-11-30T22:38:34.3967589+03:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="877b820e-a41f-4453-875a-d366b08cba2a" />
+    <UnitTestResult executionId="7e4a4fcf-40e3-40b4-88ce-6e84f8849e4c" testId="a773f8e7-1eeb-7ce1-a335-28199396bba2" testName="AcceptsNumericRoomsAndNormalizesWhitespace(&quot;3120&quot;,&quot;3&quot;)" computerName="vladimir" duration="00:00:00.0003579" startTime="2026-11-30T22:38:32.7732625+03:00" endTime="2026-11-30T22:38:32.7736206+03:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="7e4a4fcf-40e3-40b4-88ce-6e84f8849e4c" />
+    <UnitTestResult executionId="0e262e69-dcbb-4d6e-b798-7c9fa5a6a618" testId="6912afa8-3a3d-47de-965c-542902114df5" testName="RejectsInvalidOrNamedRooms(&quot;3120\n&quot;)" computerName="vladimir" duration="00:00:00.0000270" startTime="2026-11-30T22:38:32.7793930+03:00" endTime="2026-11-30T22:38:32.7794201+03:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="0e262e69-dcbb-4d6e-b798-7c9fa5a6a618" />
+    <UnitTestResult executionId="6201601b-caa7-4888-9aef-1597e73ab9b2" testId="774111ec-306e-540a-8331-a5dadae8b095" testName="CancellationTargetsShownMarkAndPreservesHistory" computerName="vladimir" duration="00:00:00.5175840" startTime="2026-11-30T22:38:29.8263738+03:00" endTime="2026-11-30T22:38:30.3439569+03:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="6201601b-caa7-4888-9aef-1597e73ab9b2" />
+    <UnitTestResult executionId="39023f97-210d-4fc7-967f-a93e88fb77b9" testId="b2e88d28-9417-11f0-bf2c-aa490179a504" testName="RejectsPartialLoadWhenSecondRoomFails(&quot;[]&quot;,InvalidResponse)" computerName="vladimir" duration="00:00:00.1517770" startTime="2026-11-30T22:38:33.4650440+03:00" endTime="2026-11-30T22:38:33.6168208+03:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="39023f97-210d-4fc7-967f-a93e88fb77b9" />
+    <UnitTestResult executionId="9da1ff73-b847-49e0-8142-951366c75282" testId="32ede89e-4b7c-cf9f-12d5-c91bf11e7cdc" testName="RejectsPartialLoadWhenSecondRoomFails(&quot;{}&quot;,InvalidResponse)" computerName="vladimir" duration="00:00:00.1536279" startTime="2026-11-30T22:38:33.1554128+03:00" endTime="2026-11-30T22:38:33.3090388+03:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="9da1ff73-b847-49e0-8142-951366c75282" />
+    <UnitTestResult executionId="79775068-e508-4c4e-9dac-6cb7ac0bb974" testId="9ecac371-1412-4de2-c739-699074620c7b" testName="AcceptsNumericRoomsAndNormalizesWhitespace(&quot; 4102 (м) &quot;,&quot;4&quot;)" computerName="vladimir" duration="00:00:00.0000110" startTime="2026-11-30T22:38:32.7739917+03:00" endTime="2026-11-30T22:38:32.7740029+03:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="79775068-e508-4c4e-9dac-6cb7ac0bb974" />
+    <UnitTestResult executionId="8c695851-efd1-4a6d-84c5-b1f1c2df773c" testId="bbeddac7-4639-1429-a404-204795e75f03" testName="RejectsInvalidOrNamedRooms(null)" computerName="vladimir" duration="00:00:00.0019270" startTime="2026-11-30T22:38:32.7769076+03:00" endTime="2026-11-30T22:38:32.7788342+03:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="8c695851-efd1-4a6d-84c5-b1f1c2df773c" />
+    <UnitTestResult executionId="0892ded1-ac79-4d59-8f9d-d0c066fbc2dc" testId="1886d54a-45d2-a5c6-474f-cc207654d1e9" testName="ApplyScheduleSortsAndDeduplicatesDates" computerName="vladimir" duration="00:00:00.0034740" startTime="2026-11-30T22:38:34.4085443+03:00" endTime="2026-11-30T22:38:34.4120184+03:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="0892ded1-ac79-4d59-8f9d-d0c066fbc2dc" />
+    <UnitTestResult executionId="eaeffddd-adb9-4cc6-9753-559923e23332" testId="530862c6-ae9f-ff29-dc69-a4fff29edb58" testName="RejectsInvalidOrNamedRooms(&quot;12345&quot;)" computerName="vladimir" duration="00:00:00.0000400" startTime="2026-11-30T22:38:32.7792659+03:00" endTime="2026-11-30T22:38:32.7793062+03:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="eaeffddd-adb9-4cc6-9753-559923e23332" />
+    <UnitTestResult executionId="6db37d33-70d5-4d81-9868-fe25e58b6d4a" testId="37e46392-fd37-142b-a0fd-07bfb82ffd15" testName="RejectsInvalidOrNamedRooms(&quot;&quot;)" computerName="vladimir" duration="00:00:00.0002910" startTime="2026-11-30T22:38:32.7788624+03:00" endTime="2026-11-30T22:38:32.7791528+03:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="6db37d33-70d5-4d81-9868-fe25e58b6d4a" />
+    <UnitTestResult executionId="7fc26573-24e1-409e-b33d-574c8a052b1e" testId="8c4f6343-59f3-ccff-afa3-cde7e93e3c1d" testName="Input_boundaries_and_password_whitespace_are_explicit" computerName="vladimir" duration="00:00:00.9619530" startTime="2026-11-30T22:38:24.4597473+03:00" endTime="2026-11-30T22:38:25.4216995+03:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="7fc26573-24e1-409e-b33d-574c8a052b1e" />
+    <UnitTestResult executionId="5f243c1c-7004-4f66-b321-2c4dc7006caf" testId="ffd1b5a2-a20f-4bc1-5a7d-75ed2510abee" testName="RejectsInvalidOrNamedRooms(&quot;٣١٢٠&quot;)" computerName="vladimir" duration="00:00:00.0000310" startTime="2026-11-30T22:38:32.7793536+03:00" endTime="2026-11-30T22:38:32.7793841+03:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="5f243c1c-7004-4f66-b321-2c4dc7006caf" />
+    <UnitTestResult executionId="d5c9551b-cf6b-4a36-9874-b5f7a7190bbd" testId="1817cc46-b2e7-235a-2f84-0573e5827d91" testName="Invalid_registration_does_not_write(&quot;alice&quot;,&quot;        &quot;,InvalidPassword)" computerName="vladimir" duration="00:00:00.2571000" startTime="2026-11-30T22:38:26.2375628+03:00" endTime="2026-11-30T22:38:26.4946611+03:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="d5c9551b-cf6b-4a36-9874-b5f7a7190bbd" />
+    <UnitTestResult executionId="a9d18bda-6f06-4749-a3b7-9ed723c25f7c" testId="699951ee-63cb-e7d6-5360-39b5c2652dbd" testName="RejectsPartialLoadWhenSecondRoomFails(&quot;{malformed&quot;,InvalidResponse)" computerName="vladimir" duration="00:00:00.1558120" startTime="2026-11-30T22:38:33.3091922+03:00" endTime="2026-11-30T22:38:33.4650041+03:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="a9d18bda-6f06-4749-a3b7-9ed723c25f7c" />
+    <UnitTestResult executionId="042aaf20-a7c1-4f9e-bd18-ef85b6fc4c80" testId="33052980-2142-1a1a-620e-c06facf6caee" testName="IsActiveAtComparesInstantsAcrossOffsets" computerName="vladimir" duration="00:00:00.0009320" startTime="2026-11-30T22:38:34.3929001+03:00" endTime="2026-11-30T22:38:34.3938315+03:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="042aaf20-a7c1-4f9e-bd18-ef85b6fc4c80" />
+    <UnitTestResult executionId="df87d211-e11e-4b54-83f3-c0ec1a12a370" testId="65bd360c-96d2-d814-e698-7a8375082c01" testName="RecalculatesUpcomingDeadlineAndClosesDueMarksAtLessonStart" computerName="vladimir" duration="00:00:00.0394339" startTime="2026-11-30T22:38:34.2788063+03:00" endTime="2026-11-30T22:38:34.3182397+03:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="df87d211-e11e-4b54-83f3-c0ec1a12a370" />
+    <UnitTestResult executionId="830b52eb-49e2-486e-b84b-8f490d3f275e" testId="8d5af056-5ed5-7921-148f-e830207bde36" testName="Database_index_itself_rejects_case_variant" computerName="vladimir" duration="00:00:00.8810400" startTime="2026-11-30T22:38:22.6154017+03:00" endTime="2026-11-30T22:38:23.4964413+03:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="830b52eb-49e2-486e-b84b-8f490d3f275e" />
+    <UnitTestResult executionId="c771dd0d-6a3d-498f-914b-7fb829688933" testId="6d21a864-de56-e272-a6d4-6f275a131083" testName="CloseAcceptsCreationOrLaterInstant(1)" computerName="vladimir" duration="00:00:00.0002030" startTime="2026-11-30T22:38:34.3988413+03:00" endTime="2026-11-30T22:38:34.3990447+03:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="c771dd0d-6a3d-498f-914b-7fb829688933" />
+    <UnitTestResult executionId="895d5aa4-b265-4431-bee8-a2d5a1f26c3e" testId="0f76c1e0-4fa8-91f8-b0c6-d30e883ff585" testName="RepeatedClosePreservesFirstClosingTime" computerName="vladimir" duration="00:00:00.0002860" startTime="2026-11-30T22:38:34.4045620+03:00" endTime="2026-11-30T22:38:34.4048484+03:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="895d5aa4-b265-4431-bee8-a2d5a1f26c3e" />
+    <UnitTestResult executionId="9535d669-c3ee-4770-bf5b-606621868c38" testId="cb083e8d-dc9a-bed5-3e75-37d19186bd2d" testName="Invalid_registration_does_not_write(&quot;ab&quot;,&quot;password1&quot;,InvalidLogin)" computerName="vladimir" duration="00:00:00.1321000" startTime="2026-11-30T22:38:25.5459149+03:00" endTime="2026-11-30T22:38:25.6780143+03:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="9535d669-c3ee-4770-bf5b-606621868c38" />
+    <UnitTestResult executionId="63393126-c420-475a-85e3-55d77dab451d" testId="924494b3-a281-0dab-76c2-994c6c3b1ba7" testName="StatusRequiresCoverageAndUsesOccupancy(False,True)" computerName="vladimir" duration="00:00:00.0002700" startTime="2026-11-30T22:38:34.4135161+03:00" endTime="2026-11-30T22:38:34.4137858+03:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="63393126-c420-475a-85e3-55d77dab451d" />
+    <UnitTestResult executionId="a8f256ac-ad89-4061-9186-1bf156855332" testId="8698c326-8cdb-f1ad-18a1-141609279be0" testName="MoscowDateCanDifferFromUtcDate" computerName="vladimir" duration="00:00:00.0028060" startTime="2026-11-30T22:38:32.7740254+03:00" endTime="2026-11-30T22:38:32.7768307+03:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="a8f256ac-ad89-4061-9186-1bf156855332" />
+  </Results>
+  <TestDefinitions>
+    <UnitTest name="IsActiveAtRespectsStartInclusiveAndEndExclusive(5399,True)" storage="/tmp/auditorium-lr6.okqyra/auditorium.tests/bin/debug/net10.0/auditorium.tests.dll" id="d2679e4a-201b-4495-96ef-af0695aa7087">
+      <Execution id="749aff56-fed3-4e57-87b8-86790e1e8860" />
+      <TestMethod codeBase="/tmp/auditorium-lr6.oKQyRA/Auditorium.Tests/bin/Debug/net10.0/Auditorium.Tests.dll" adapterTypeName="executor://nunit3testexecutor/" className="Auditorium.Tests.Unit.LessonTests" name="IsActiveAtRespectsStartInclusiveAndEndExclusive(5399,True)" />
+    </UnitTest>
+    <UnitTest name="NextStartAfterReturnsOnlyFutureStart(1,False)" storage="/tmp/auditorium-lr6.okqyra/auditorium.tests/bin/debug/net10.0/auditorium.tests.dll" id="d453b826-8319-d7e7-921e-cc9b7eae0418">
+      <Execution id="877b820e-a41f-4453-875a-d366b08cba2a" />
+      <TestMethod codeBase="/tmp/auditorium-lr6.oKQyRA/Auditorium.Tests/bin/Debug/net10.0/Auditorium.Tests.dll" adapterTypeName="executor://nunit3testexecutor/" className="Auditorium.Tests.Unit.LessonTests" name="NextStartAfterReturnsOnlyFutureStart(1,False)" />
+    </UnitTest>
+    <UnitTest name="StatusRequiresCoverageAndUsesOccupancy(False,True)" storage="/tmp/auditorium-lr6.okqyra/auditorium.tests/bin/debug/net10.0/auditorium.tests.dll" id="924494b3-a281-0dab-76c2-994c6c3b1ba7">
+      <Execution id="63393126-c420-475a-85e3-55d77dab451d" />
+      <TestMethod codeBase="/tmp/auditorium-lr6.oKQyRA/Auditorium.Tests/bin/Debug/net10.0/Auditorium.Tests.dll" adapterTypeName="executor://nunit3testexecutor/" className="Auditorium.Tests.Unit.RoomUnitTests" name="StatusRequiresCoverageAndUsesOccupancy(False,True)" />
+    </UnitTest>
+    <UnitTest name="IsActiveAtRespectsStartInclusiveAndEndExclusive(5401,False)" storage="/tmp/auditorium-lr6.okqyra/auditorium.tests/bin/debug/net10.0/auditorium.tests.dll" id="777ad1d7-c123-9bd3-2aa5-c5ea0dda5c36">
+      <Execution id="f2856ba9-4a37-4a83-aef2-99af064c428f" />
+      <TestMethod codeBase="/tmp/auditorium-lr6.oKQyRA/Auditorium.Tests/bin/Debug/net10.0/Auditorium.Tests.dll" adapterTypeName="executor://nunit3testexecutor/" className="Auditorium.Tests.Unit.LessonTests" name="IsActiveAtRespectsStartInclusiveAndEndExclusive(5401,False)" />
+    </UnitTest>
+    <UnitTest name="RejectsClosingBeforeCreationAndReturnsMissingMark" storage="/tmp/auditorium-lr6.okqyra/auditorium.tests/bin/debug/net10.0/auditorium.tests.dll" id="08a1f15a-392c-88dc-fa48-57b7546292e3">
+      <Execution id="fd2e684b-4662-4651-86ae-34ec10ef2e04" />
+      <TestMethod codeBase="/tmp/auditorium-lr6.oKQyRA/Auditorium.Tests/bin/Debug/net10.0/Auditorium.Tests.dll" adapterTypeName="executor://nunit3testexecutor/" className="Auditorium.Tests.CampusServiceTests" name="RejectsClosingBeforeCreationAndReturnsMissingMark" />
+    </UnitTest>
+    <UnitTest name="CompleteCoverageCanReplaceOrRemoveOldDeadline(False)" storage="/tmp/auditorium-lr6.okqyra/auditorium.tests/bin/debug/net10.0/auditorium.tests.dll" id="fc92e6f0-ef98-530b-3a76-ca5c7a1b43f5">
+      <Execution id="90a24902-29a8-46f6-bd48-843664f65b11" />
+      <TestMethod codeBase="/tmp/auditorium-lr6.oKQyRA/Auditorium.Tests/bin/Debug/net10.0/Auditorium.Tests.dll" adapterTypeName="executor://nunit3testexecutor/" className="Auditorium.Tests.Unit.OccupancyMarkTests" name="CompleteCoverageCanReplaceOrRemoveOldDeadline(False)" />
+    </UnitTest>
+    <UnitTest name="ApplyScheduleRejectsInvalidOrChangedSourceWithoutChangingState(-1)" storage="/tmp/auditorium-lr6.okqyra/auditorium.tests/bin/debug/net10.0/auditorium.tests.dll" id="46941bae-29f0-be01-6dec-801d62827c64">
+      <Execution id="70bd7915-5d69-4fc2-9bf1-7a6c0f19ee99" />
+      <TestMethod codeBase="/tmp/auditorium-lr6.oKQyRA/Auditorium.Tests/bin/Debug/net10.0/Auditorium.Tests.dll" adapterTypeName="executor://nunit3testexecutor/" className="Auditorium.Tests.Unit.RoomUnitTests" name="ApplyScheduleRejectsInvalidOrChangedSourceWithoutChangingState(-1)" />
+    </UnitTest>
+    <UnitTest name="ApplyScheduleWithSameSourceReplacesCoverage" storage="/tmp/auditorium-lr6.okqyra/auditorium.tests/bin/debug/net10.0/auditorium.tests.dll" id="79415bf2-a737-3543-e3cc-625a5433bf32">
+      <Execution id="eaad49d1-74db-45d4-8f8a-215633e9cd54" />
+      <TestMethod codeBase="/tmp/auditorium-lr6.oKQyRA/Auditorium.Tests/bin/Debug/net10.0/Auditorium.Tests.dll" adapterTypeName="executor://nunit3testexecutor/" className="Auditorium.Tests.Unit.RoomUnitTests" name="ApplyScheduleWithSameSourceReplacesCoverage" />
+    </UnitTest>
+    <UnitTest name="RenameUsesSameRulesAndRecalculatesBuilding" storage="/tmp/auditorium-lr6.okqyra/auditorium.tests/bin/debug/net10.0/auditorium.tests.dll" id="a6b996ae-ce6c-7152-ec2a-67ac3428df60">
+      <Execution id="01984457-9885-430a-91c2-0ab1618141bf" />
+      <TestMethod codeBase="/tmp/auditorium-lr6.oKQyRA/Auditorium.Tests/bin/Debug/net10.0/Auditorium.Tests.dll" adapterTypeName="executor://nunit3testexecutor/" className="Auditorium.Tests.RoomTests" name="RenameUsesSameRulesAndRecalculatesBuilding" />
+    </UnitTest>
+    <UnitTest name="ApplyScheduleLeavesClosedMarkUnchanged" storage="/tmp/auditorium-lr6.okqyra/auditorium.tests/bin/debug/net10.0/auditorium.tests.dll" id="17ba5ddc-5608-a179-56c9-a200cab73bad">
+      <Execution id="e83d2a4a-5e4a-4dd2-ab8a-a24feaa6ab1a" />
+      <TestMethod codeBase="/tmp/auditorium-lr6.oKQyRA/Auditorium.Tests/bin/Debug/net10.0/Auditorium.Tests.dll" adapterTypeName="executor://nunit3testexecutor/" className="Auditorium.Tests.Unit.OccupancyMarkTests" name="ApplyScheduleLeavesClosedMarkUnchanged" />
+    </UnitTest>
+    <UnitTest name="Invalid_registration_does_not_write(&quot;пользователь&quot;,&quot;password1&quot;,InvalidLogin)" storage="/tmp/auditorium-lr6.okqyra/auditorium.tests/bin/debug/net10.0/auditorium.tests.dll" id="bc718dcb-160f-fcb8-d0b9-b929a6f8d21c">
+      <Execution id="d00dab01-6e5b-4cd8-bd24-65eb8f659b00" />
+      <TestMethod codeBase="/tmp/auditorium-lr6.oKQyRA/Auditorium.Tests/bin/Debug/net10.0/Auditorium.Tests.dll" adapterTypeName="executor://nunit3testexecutor/" className="Auditorium.Tests.Authentication.AuthServiceTests" name="Invalid_registration_does_not_write(&quot;пользователь&quot;,&quot;password1&quot;,InvalidLogin)" />
+    </UnitTest>
+    <UnitTest name="IsActiveAtRespectsStartInclusiveAndEndExclusive(5400,False)" storage="/tmp/auditorium-lr6.okqyra/auditorium.tests/bin/debug/net10.0/auditorium.tests.dll" id="aa26c1e3-4b23-ba7f-1389-7c69131f3706">
+      <Execution id="93d3f6c2-da73-4d3d-810a-cd8961b73a05" />
+      <TestMethod codeBase="/tmp/auditorium-lr6.oKQyRA/Auditorium.Tests/bin/Debug/net10.0/Auditorium.Tests.dll" adapterTypeName="executor://nunit3testexecutor/" className="Auditorium.Tests.Unit.LessonTests" name="IsActiveAtRespectsStartInclusiveAndEndExclusive(5400,False)" />
+    </UnitTest>
+    <UnitTest name="RejectsPartialLoadWhenSecondRoomFails(&quot;partial&quot;,InvalidResponse)" storage="/tmp/auditorium-lr6.okqyra/auditorium.tests/bin/debug/net10.0/auditorium.tests.dll" id="9c1f57a7-3759-3c09-70a8-d6336394b3d5">
+      <Execution id="1f31d83b-0b27-4add-8ab5-bc0936438abb" />
+      <TestMethod codeBase="/tmp/auditorium-lr6.oKQyRA/Auditorium.Tests/bin/Debug/net10.0/Auditorium.Tests.dll" adapterTypeName="executor://nunit3testexecutor/" className="Auditorium.Tests.ScheduleParserTests" name="RejectsPartialLoadWhenSecondRoomFails(&quot;partial&quot;,InvalidResponse)" />
+    </UnitTest>
+    <UnitTest name="RejectsInvalidOrNamedRooms(&quot;12345&quot;)" storage="/tmp/auditorium-lr6.okqyra/auditorium.tests/bin/debug/net10.0/auditorium.tests.dll" id="530862c6-ae9f-ff29-dc69-a4fff29edb58">
+      <Execution id="eaeffddd-adb9-4cc6-9753-559923e23332" />
+      <TestMethod codeBase="/tmp/auditorium-lr6.oKQyRA/Auditorium.Tests/bin/Debug/net10.0/Auditorium.Tests.dll" adapterTypeName="executor://nunit3testexecutor/" className="Auditorium.Tests.RoomTests" name="RejectsInvalidOrNamedRooms(&quot;12345&quot;)" />
+    </UnitTest>
+    <UnitTest name="ApplyScheduleRejectsInvalidOrChangedSourceWithoutChangingState(11)" storage="/tmp/auditorium-lr6.okqyra/auditorium.tests/bin/debug/net10.0/auditorium.tests.dll" id="389a51a2-f2cc-f000-26d1-d35ee114cc0d">
+      <Execution id="7d3c1b84-4f74-4071-8f67-5ca0f4873667" />
+      <TestMethod codeBase="/tmp/auditorium-lr6.oKQyRA/Auditorium.Tests/bin/Debug/net10.0/Auditorium.Tests.dll" adapterTypeName="executor://nunit3testexecutor/" className="Auditorium.Tests.Unit.RoomUnitTests" name="ApplyScheduleRejectsInvalidOrChangedSourceWithoutChangingState(11)" />
+    </UnitTest>
+    <UnitTest name="ConstructorRejectsNonPositiveDuration(-1)" storage="/tmp/auditorium-lr6.okqyra/auditorium.tests/bin/debug/net10.0/auditorium.tests.dll" id="95a590d3-4371-e5e1-a35c-dd7dec11b5a6">
+      <Execution id="768daa21-db91-47ef-a78e-d56c6bcf90e8" />
+      <TestMethod codeBase="/tmp/auditorium-lr6.oKQyRA/Auditorium.Tests/bin/Debug/net10.0/Auditorium.Tests.dll" adapterTypeName="executor://nunit3testexecutor/" className="Auditorium.Tests.Unit.LessonTests" name="ConstructorRejectsNonPositiveDuration(-1)" />
+    </UnitTest>
+    <UnitTest name="ConstructorRejectsNonPositiveDuration(0)" storage="/tmp/auditorium-lr6.okqyra/auditorium.tests/bin/debug/net10.0/auditorium.tests.dll" id="117a376b-63f6-4f4c-4b4e-78cb56bc423b">
+      <Execution id="9d463c99-e0f4-4503-936b-436bf0d2fcd2" />
+      <TestMethod codeBase="/tmp/auditorium-lr6.oKQyRA/Auditorium.Tests/bin/Debug/net10.0/Auditorium.Tests.dll" adapterTypeName="executor://nunit3testexecutor/" className="Auditorium.Tests.Unit.LessonTests" name="ConstructorRejectsNonPositiveDuration(0)" />
+    </UnitTest>
+    <UnitTest name="RejectsInvalidOrNamedRooms(&quot;٣١٢٠&quot;)" storage="/tmp/auditorium-lr6.okqyra/auditorium.tests/bin/debug/net10.0/auditorium.tests.dll" id="ffd1b5a2-a20f-4bc1-5a7d-75ed2510abee">
+      <Execution id="5f243c1c-7004-4f66-b321-2c4dc7006caf" />
+      <TestMethod codeBase="/tmp/auditorium-lr6.oKQyRA/Auditorium.Tests/bin/Debug/net10.0/Auditorium.Tests.dll" adapterTypeName="executor://nunit3testexecutor/" className="Auditorium.Tests.RoomTests" name="RejectsInvalidOrNamedRooms(&quot;٣١٢٠&quot;)" />
+    </UnitTest>
+    <UnitTest name="SetAutoReleaseAtRejectsDeadlineAtOrBeforeCreation(0)" storage="/tmp/auditorium-lr6.okqyra/auditorium.tests/bin/debug/net10.0/auditorium.tests.dll" id="9e30015c-1e58-eb09-afe4-79a9d520fc6a">
+      <Execution id="5d6d070c-2fd3-4b97-9e87-5b854d1c7c72" />
+      <TestMethod codeBase="/tmp/auditorium-lr6.oKQyRA/Auditorium.Tests/bin/Debug/net10.0/Auditorium.Tests.dll" adapterTypeName="executor://nunit3testexecutor/" className="Auditorium.Tests.Unit.OccupancyMarkTests" name="SetAutoReleaseAtRejectsDeadlineAtOrBeforeCreation(0)" />
+    </UnitTest>
+    <UnitTest name="ApplyScheduleClosesAtNewLessonThatAlreadyStarted" storage="/tmp/auditorium-lr6.okqyra/auditorium.tests/bin/debug/net10.0/auditorium.tests.dll" id="23dba7c7-42f2-f50c-8490-c911cbe6d842">
+      <Execution id="d13a49bf-98c2-43f8-836d-0548dd90da3a" />
+      <TestMethod codeBase="/tmp/auditorium-lr6.oKQyRA/Auditorium.Tests/bin/Debug/net10.0/Auditorium.Tests.dll" adapterTypeName="executor://nunit3testexecutor/" className="Auditorium.Tests.Unit.OccupancyMarkTests" name="ApplyScheduleClosesAtNewLessonThatAlreadyStarted" />
+    </UnitTest>
+    <UnitTest name="EarlierLessonMovesDeadlineRegardlessOfCoverage(True)" storage="/tmp/auditorium-lr6.okqyra/auditorium.tests/bin/debug/net10.0/auditorium.tests.dll" id="6b11f8bf-2c74-daf2-b992-217f1c063fb6">
+      <Execution id="34fa733b-6811-4624-88fe-933a57e050fd" />
+      <TestMethod codeBase="/tmp/auditorium-lr6.oKQyRA/Auditorium.Tests/bin/Debug/net10.0/Auditorium.Tests.dll" adapterTypeName="executor://nunit3testexecutor/" className="Auditorium.Tests.Unit.OccupancyMarkTests" name="EarlierLessonMovesDeadlineRegardlessOfCoverage(True)" />
+    </UnitTest>
+    <UnitTest name="RecalculatesUpcomingDeadlineAndClosesDueMarksAtLessonStart" storage="/tmp/auditorium-lr6.okqyra/auditorium.tests/bin/debug/net10.0/auditorium.tests.dll" id="65bd360c-96d2-d814-e698-7a8375082c01">
+      <Execution id="df87d211-e11e-4b54-83f3-c0ec1a12a370" />
+      <TestMethod codeBase="/tmp/auditorium-lr6.oKQyRA/Auditorium.Tests/bin/Debug/net10.0/Auditorium.Tests.dll" adapterTypeName="executor://nunit3testexecutor/" className="Auditorium.Tests.ScheduleUpdaterTests" name="RecalculatesUpcomingDeadlineAndClosesDueMarksAtLessonStart" />
+    </UnitTest>
+    <UnitTest name="LoadsFourWeekCycleAndRetainsCoverageForEmptyRooms" storage="/tmp/auditorium-lr6.okqyra/auditorium.tests/bin/debug/net10.0/auditorium.tests.dll" id="43d3e32c-5832-0a40-63f6-93d49121517d">
+      <Execution id="de6241cf-2ea2-47cb-815b-af114f845d9a" />
+      <TestMethod codeBase="/tmp/auditorium-lr6.oKQyRA/Auditorium.Tests/bin/Debug/net10.0/Auditorium.Tests.dll" adapterTypeName="executor://nunit3testexecutor/" className="Auditorium.Tests.ScheduleParserTests" name="LoadsFourWeekCycleAndRetainsCoverageForEmptyRooms" />
+    </UnitTest>
+    <UnitTest name="MatchesLegacyRoomByCodeAndKeepsMissingRoomAndHistory" storage="/tmp/auditorium-lr6.okqyra/auditorium.tests/bin/debug/net10.0/auditorium.tests.dll" id="352d500b-f98d-6c4f-8c91-667e6b972a7c">
+      <Execution id="138a35a6-e2f4-4fae-82f9-d0ebc1a01f9f" />
+      <TestMethod codeBase="/tmp/auditorium-lr6.oKQyRA/Auditorium.Tests/bin/Debug/net10.0/Auditorium.Tests.dll" adapterTypeName="executor://nunit3testexecutor/" className="Auditorium.Tests.ScheduleUpdaterTests" name="MatchesLegacyRoomByCodeAndKeepsMissingRoomAndHistory" />
+    </UnitTest>
+    <UnitTest name="StatusRequiresCoverageAndUsesOccupancy(True,True)" storage="/tmp/auditorium-lr6.okqyra/auditorium.tests/bin/debug/net10.0/auditorium.tests.dll" id="63151c38-d43e-587d-a2ca-aa9a9dbf0528">
+      <Execution id="099a6f9c-1bfd-4633-b9ca-6d68f03d4990" />
+      <TestMethod codeBase="/tmp/auditorium-lr6.oKQyRA/Auditorium.Tests/bin/Debug/net10.0/Auditorium.Tests.dll" adapterTypeName="executor://nunit3testexecutor/" className="Auditorium.Tests.Unit.RoomUnitTests" name="StatusRequiresCoverageAndUsesOccupancy(True,True)" />
+    </UnitTest>
+    <UnitTest name="RejectsInvalidOrNamedRooms(&quot;&quot;)" storage="/tmp/auditorium-lr6.okqyra/auditorium.tests/bin/debug/net10.0/auditorium.tests.dll" id="37e46392-fd37-142b-a0fd-07bfb82ffd15">
+      <Execution id="6db37d33-70d5-4d81-9868-fe25e58b6d4a" />
+      <TestMethod codeBase="/tmp/auditorium-lr6.oKQyRA/Auditorium.Tests/bin/Debug/net10.0/Auditorium.Tests.dll" adapterTypeName="executor://nunit3testexecutor/" className="Auditorium.Tests.RoomTests" name="RejectsInvalidOrNamedRooms(&quot;&quot;)" />
+    </UnitTest>
+    <UnitTest name="AcceptsNumericRoomsAndNormalizesWhitespace(&quot;3209 МПСУ&quot;,&quot;3&quot;)" storage="/tmp/auditorium-lr6.okqyra/auditorium.tests/bin/debug/net10.0/auditorium.tests.dll" id="e8f5cb1f-626f-f45b-4794-f129077c931c">
+      <Execution id="ea749c97-1b68-4837-9222-1d3dc2161d19" />
+      <TestMethod codeBase="/tmp/auditorium-lr6.oKQyRA/Auditorium.Tests/bin/Debug/net10.0/Auditorium.Tests.dll" adapterTypeName="executor://nunit3testexecutor/" className="Auditorium.Tests.RoomTests" name="AcceptsNumericRoomsAndNormalizesWhitespace(&quot;3209 МПСУ&quot;,&quot;3&quot;)" />
+    </UnitTest>
+    <UnitTest name="StatusRequiresCoverageAndUsesOccupancy(True,False)" storage="/tmp/auditorium-lr6.okqyra/auditorium.tests/bin/debug/net10.0/auditorium.tests.dll" id="89dea721-d8f3-a6aa-82c2-a36fe2790804">
+      <Execution id="f2766869-a602-4bb1-a03b-141af1934fab" />
+      <TestMethod codeBase="/tmp/auditorium-lr6.oKQyRA/Auditorium.Tests/bin/Debug/net10.0/Auditorium.Tests.dll" adapterTypeName="executor://nunit3testexecutor/" className="Auditorium.Tests.Unit.RoomUnitTests" name="StatusRequiresCoverageAndUsesOccupancy(True,False)" />
+    </UnitTest>
+    <UnitTest name="Register_persists_hash_and_login_returns_real_id" storage="/tmp/auditorium-lr6.okqyra/auditorium.tests/bin/debug/net10.0/auditorium.tests.dll" id="ec3d6da6-c38f-4d80-ebba-8bc94f773e26">
+      <Execution id="38fff9ea-f2da-46f3-96c1-cb9992bab585" />
+      <TestMethod codeBase="/tmp/auditorium-lr6.oKQyRA/Auditorium.Tests/bin/Debug/net10.0/Auditorium.Tests.dll" adapterTypeName="executor://nunit3testexecutor/" className="Auditorium.Tests.Authentication.AuthServiceTests" name="Register_persists_hash_and_login_returns_real_id" />
+    </UnitTest>
+    <UnitTest name="RollsBackReplacementIfSqliteRejectsAnInsert" storage="/tmp/auditorium-lr6.okqyra/auditorium.tests/bin/debug/net10.0/auditorium.tests.dll" id="9fe61750-3c30-9c99-0ca9-783a3db8536a">
+      <Execution id="12a743b0-4b44-4454-a7eb-b46e50300b64" />
+      <TestMethod codeBase="/tmp/auditorium-lr6.oKQyRA/Auditorium.Tests/bin/Debug/net10.0/Auditorium.Tests.dll" adapterTypeName="executor://nunit3testexecutor/" className="Auditorium.Tests.ScheduleUpdaterTests" name="RollsBackReplacementIfSqliteRejectsAnInsert" />
+    </UnitTest>
+    <UnitTest name="UpgradesExistingUtcSchemaAndPreservesOccupancyAndCoverage" storage="/tmp/auditorium-lr6.okqyra/auditorium.tests/bin/debug/net10.0/auditorium.tests.dll" id="9e53a552-e918-c302-5e10-17505f8e9414">
+      <Execution id="ca238e0d-cd5e-4cd1-a4b3-2b44988464c8" />
+      <TestMethod codeBase="/tmp/auditorium-lr6.oKQyRA/Auditorium.Tests/bin/Debug/net10.0/Auditorium.Tests.dll" adapterTypeName="executor://nunit3testexecutor/" className="Auditorium.Tests.ScheduleMigrationTests" name="UpgradesExistingUtcSchemaAndPreservesOccupancyAndCoverage" />
+    </UnitTest>
+    <UnitTest name="Invalid_registration_does_not_write(&quot;alice&quot;,&quot;short&quot;,InvalidPassword)" storage="/tmp/auditorium-lr6.okqyra/auditorium.tests/bin/debug/net10.0/auditorium.tests.dll" id="612df687-13fc-cf5f-8b35-b87d968f5db3">
+      <Execution id="7b86f3b2-6279-4409-940e-83984a1c19c8" />
+      <TestMethod codeBase="/tmp/auditorium-lr6.oKQyRA/Auditorium.Tests/bin/Debug/net10.0/Auditorium.Tests.dll" adapterTypeName="executor://nunit3testexecutor/" className="Auditorium.Tests.Authentication.AuthServiceTests" name="Invalid_registration_does_not_write(&quot;alice&quot;,&quot;short&quot;,InvalidPassword)" />
+    </UnitTest>
+    <UnitTest name="Fresh_database_migrates_and_snapshot_matches_model" storage="/tmp/auditorium-lr6.okqyra/auditorium.tests/bin/debug/net10.0/auditorium.tests.dll" id="733b34ec-53fd-056c-b6ec-df5994a330f2">
+      <Execution id="2b5cc95d-0731-4ff2-b126-f3d158992dbb" />
+      <TestMethod codeBase="/tmp/auditorium-lr6.oKQyRA/Auditorium.Tests/bin/Debug/net10.0/Auditorium.Tests.dll" adapterTypeName="executor://nunit3testexecutor/" className="Auditorium.Tests.Authentication.AccountMigrationTests" name="Fresh_database_migrates_and_snapshot_matches_model" />
+    </UnitTest>
+    <UnitTest name="RejectsInvalidOrNamedRooms(&quot;   &quot;)" storage="/tmp/auditorium-lr6.okqyra/auditorium.tests/bin/debug/net10.0/auditorium.tests.dll" id="d54fc225-af98-e5b3-66ab-45f405704ef7">
+      <Execution id="594cb6f4-a0a6-4a0b-8e87-f58b24cf697d" />
+      <TestMethod codeBase="/tmp/auditorium-lr6.oKQyRA/Auditorium.Tests/bin/Debug/net10.0/Auditorium.Tests.dll" adapterTypeName="executor://nunit3testexecutor/" className="Auditorium.Tests.RoomTests" name="RejectsInvalidOrNamedRooms(&quot;   &quot;)" />
+    </UnitTest>
+    <UnitTest name="RejectsPartialLoadWhenSecondRoomFails(&quot;unavailable&quot;,SourceUnavailable)" storage="/tmp/auditorium-lr6.okqyra/auditorium.tests/bin/debug/net10.0/auditorium.tests.dll" id="c25ea2a2-9de9-a6bd-547e-8fe41d157b10">
+      <Execution id="f4f672a5-4ad4-4739-b68d-31e25377e13e" />
+      <TestMethod codeBase="/tmp/auditorium-lr6.oKQyRA/Auditorium.Tests/bin/Debug/net10.0/Auditorium.Tests.dll" adapterTypeName="executor://nunit3testexecutor/" className="Auditorium.Tests.ScheduleParserTests" name="RejectsPartialLoadWhenSecondRoomFails(&quot;unavailable&quot;,SourceUnavailable)" />
+    </UnitTest>
+    <UnitTest name="IncompleteCoveragePreservesKnownDeadlineWhenReplacementIsLaterOrMissing(True)" storage="/tmp/auditorium-lr6.okqyra/auditorium.tests/bin/debug/net10.0/auditorium.tests.dll" id="599b436f-1df9-8cc5-8b9b-29a38066b6b4">
+      <Execution id="b8550b3d-060e-41ff-978c-4d9b285b06ef" />
+      <TestMethod codeBase="/tmp/auditorium-lr6.oKQyRA/Auditorium.Tests/bin/Debug/net10.0/Auditorium.Tests.dll" adapterTypeName="executor://nunit3testexecutor/" className="Auditorium.Tests.Unit.OccupancyMarkTests" name="IncompleteCoveragePreservesKnownDeadlineWhenReplacementIsLaterOrMissing(True)" />
+    </UnitTest>
+    <UnitTest name="Invalid_registration_does_not_write(&quot;ab&quot;,&quot;password1&quot;,InvalidLogin)" storage="/tmp/auditorium-lr6.okqyra/auditorium.tests/bin/debug/net10.0/auditorium.tests.dll" id="cb083e8d-dc9a-bed5-3e75-37d19186bd2d">
+      <Execution id="9535d669-c3ee-4770-bf5b-606621868c38" />
+      <TestMethod codeBase="/tmp/auditorium-lr6.oKQyRA/Auditorium.Tests/bin/Debug/net10.0/Auditorium.Tests.dll" adapterTypeName="executor://nunit3testexecutor/" className="Auditorium.Tests.Authentication.AuthServiceTests" name="Invalid_registration_does_not_write(&quot;ab&quot;,&quot;password1&quot;,InvalidLogin)" />
+    </UnitTest>
+    <UnitTest name="NewMarkIsActiveWithoutDeadline" storage="/tmp/auditorium-lr6.okqyra/auditorium.tests/bin/debug/net10.0/auditorium.tests.dll" id="8cc34875-edfe-861f-011a-bc59a8abded6">
+      <Execution id="0cf5a891-a292-4afa-ad50-0b1757345b0f" />
+      <TestMethod codeBase="/tmp/auditorium-lr6.oKQyRA/Auditorium.Tests/bin/Debug/net10.0/Auditorium.Tests.dll" adapterTypeName="executor://nunit3testexecutor/" className="Auditorium.Tests.Unit.OccupancyMarkTests" name="NewMarkIsActiveWithoutDeadline" />
+    </UnitTest>
+    <UnitTest name="ConstructorWithRoomPreservesRoomAndInterval" storage="/tmp/auditorium-lr6.okqyra/auditorium.tests/bin/debug/net10.0/auditorium.tests.dll" id="a60083b4-78f3-6a51-6ccd-c55e6fab18b6">
+      <Execution id="03380a74-cfdf-485c-bf27-5d53c782bd30" />
+      <TestMethod codeBase="/tmp/auditorium-lr6.oKQyRA/Auditorium.Tests/bin/Debug/net10.0/Auditorium.Tests.dll" adapterTypeName="executor://nunit3testexecutor/" className="Auditorium.Tests.Unit.LessonTests" name="ConstructorWithRoomPreservesRoomAndInterval" />
+    </UnitTest>
+    <UnitTest name="NumberValidationRespectsMaximumLength(19,True)" storage="/tmp/auditorium-lr6.okqyra/auditorium.tests/bin/debug/net10.0/auditorium.tests.dll" id="8e1cabbd-c982-dc60-167a-3110c069df43">
+      <Execution id="d6ded021-d8ce-42f4-9cac-f11b303f2ce8" />
+      <TestMethod codeBase="/tmp/auditorium-lr6.oKQyRA/Auditorium.Tests/bin/Debug/net10.0/Auditorium.Tests.dll" adapterTypeName="executor://nunit3testexecutor/" className="Auditorium.Tests.Unit.RoomUnitTests" name="NumberValidationRespectsMaximumLength(19,True)" />
+    </UnitTest>
+    <UnitTest name="RejectsDifferentSemester" storage="/tmp/auditorium-lr6.okqyra/auditorium.tests/bin/debug/net10.0/auditorium.tests.dll" id="2fbdda1e-8904-1600-3077-79a1d20853cc">
+      <Execution id="04b6394c-880e-4a84-9f40-316c24bfec66" />
+      <TestMethod codeBase="/tmp/auditorium-lr6.oKQyRA/Auditorium.Tests/bin/Debug/net10.0/Auditorium.Tests.dll" adapterTypeName="executor://nunit3testexecutor/" className="Auditorium.Tests.ScheduleParserTests" name="RejectsDifferentSemester" />
+    </UnitTest>
+    <UnitTest name="SearchAndDetailsDistinguishPartialCoverageAndMissingRoom" storage="/tmp/auditorium-lr6.okqyra/auditorium.tests/bin/debug/net10.0/auditorium.tests.dll" id="b496b8e0-3145-2eee-067f-a781d50080c8">
+      <Execution id="6ef88093-4775-44ef-8c93-945c490839f6" />
+      <TestMethod codeBase="/tmp/auditorium-lr6.oKQyRA/Auditorium.Tests/bin/Debug/net10.0/Auditorium.Tests.dll" adapterTypeName="executor://nunit3testexecutor/" className="Auditorium.Tests.CampusServiceTests" name="SearchAndDetailsDistinguishPartialCoverageAndMissingRoom" />
+    </UnitTest>
+    <UnitTest name="StatusRequiresCoverageAndUsesOccupancy(False,False)" storage="/tmp/auditorium-lr6.okqyra/auditorium.tests/bin/debug/net10.0/auditorium.tests.dll" id="1c08d971-2653-d8a5-3902-4360fb66e705">
+      <Execution id="78479109-c9bf-4486-bdc5-5ecabe1d60f0" />
+      <TestMethod codeBase="/tmp/auditorium-lr6.oKQyRA/Auditorium.Tests/bin/Debug/net10.0/Auditorium.Tests.dll" adapterTypeName="executor://nunit3testexecutor/" className="Auditorium.Tests.Unit.RoomUnitTests" name="StatusRequiresCoverageAndUsesOccupancy(False,False)" />
+    </UnitTest>
+    <UnitTest name="RejectsInvalidOrNamedRooms(&quot;3120\n&quot;)" storage="/tmp/auditorium-lr6.okqyra/auditorium.tests/bin/debug/net10.0/auditorium.tests.dll" id="6912afa8-3a3d-47de-965c-542902114df5">
+      <Execution id="0e262e69-dcbb-4d6e-b798-7c9fa5a6a618" />
+      <TestMethod codeBase="/tmp/auditorium-lr6.oKQyRA/Auditorium.Tests/bin/Debug/net10.0/Auditorium.Tests.dll" adapterTypeName="executor://nunit3testexecutor/" className="Auditorium.Tests.RoomTests" name="RejectsInvalidOrNamedRooms(&quot;3120\n&quot;)" />
+    </UnitTest>
+    <UnitTest name="RejectsPartialLoadWhenSecondRoomFails(&quot;{}&quot;,InvalidResponse)" storage="/tmp/auditorium-lr6.okqyra/auditorium.tests/bin/debug/net10.0/auditorium.tests.dll" id="32ede89e-4b7c-cf9f-12d5-c91bf11e7cdc">
+      <Execution id="9da1ff73-b847-49e0-8142-951366c75282" />
+      <TestMethod codeBase="/tmp/auditorium-lr6.oKQyRA/Auditorium.Tests/bin/Debug/net10.0/Auditorium.Tests.dll" adapterTypeName="executor://nunit3testexecutor/" className="Auditorium.Tests.ScheduleParserTests" name="RejectsPartialLoadWhenSecondRoomFails(&quot;{}&quot;,InvalidResponse)" />
+    </UnitTest>
+    <UnitTest name="AcceptsNumericRoomsAndNormalizesWhitespace(&quot; 4102 (м) &quot;,&quot;4&quot;)" storage="/tmp/auditorium-lr6.okqyra/auditorium.tests/bin/debug/net10.0/auditorium.tests.dll" id="9ecac371-1412-4de2-c739-699074620c7b">
+      <Execution id="79775068-e508-4c4e-9dac-6cb7ac0bb974" />
+      <TestMethod codeBase="/tmp/auditorium-lr6.oKQyRA/Auditorium.Tests/bin/Debug/net10.0/Auditorium.Tests.dll" adapterTypeName="executor://nunit3testexecutor/" className="Auditorium.Tests.RoomTests" name="AcceptsNumericRoomsAndNormalizesWhitespace(&quot; 4102 (м) &quot;,&quot;4&quot;)" />
+    </UnitTest>
+    <UnitTest name="IsActiveAtRespectsStartInclusiveAndEndExclusive(1,True)" storage="/tmp/auditorium-lr6.okqyra/auditorium.tests/bin/debug/net10.0/auditorium.tests.dll" id="d16f054d-2b14-30be-6413-f02eff830180">
+      <Execution id="e1c7d969-dc21-4330-ae65-944011c3a45a" />
+      <TestMethod codeBase="/tmp/auditorium-lr6.oKQyRA/Auditorium.Tests/bin/Debug/net10.0/Auditorium.Tests.dll" adapterTypeName="executor://nunit3testexecutor/" className="Auditorium.Tests.Unit.LessonTests" name="IsActiveAtRespectsStartInclusiveAndEndExclusive(1,True)" />
+    </UnitTest>
+    <UnitTest name="CloseAcceptsCreationOrLaterInstant(1)" storage="/tmp/auditorium-lr6.okqyra/auditorium.tests/bin/debug/net10.0/auditorium.tests.dll" id="6d21a864-de56-e272-a6d4-6f275a131083">
+      <Execution id="c771dd0d-6a3d-498f-914b-7fb829688933" />
+      <TestMethod codeBase="/tmp/auditorium-lr6.oKQyRA/Auditorium.Tests/bin/Debug/net10.0/Auditorium.Tests.dll" adapterTypeName="executor://nunit3testexecutor/" className="Auditorium.Tests.Unit.OccupancyMarkTests" name="CloseAcceptsCreationOrLaterInstant(1)" />
+    </UnitTest>
+    <UnitTest name="Database_index_itself_rejects_case_variant" storage="/tmp/auditorium-lr6.okqyra/auditorium.tests/bin/debug/net10.0/auditorium.tests.dll" id="8d5af056-5ed5-7921-148f-e830207bde36">
+      <Execution id="830b52eb-49e2-486e-b84b-8f490d3f275e" />
+      <TestMethod codeBase="/tmp/auditorium-lr6.oKQyRA/Auditorium.Tests/bin/Debug/net10.0/Auditorium.Tests.dll" adapterTypeName="executor://nunit3testexecutor/" className="Auditorium.Tests.Authentication.AuthServiceTests" name="Database_index_itself_rejects_case_variant" />
+    </UnitTest>
+    <UnitTest name="Login_upgrades_old_identity_hash" storage="/tmp/auditorium-lr6.okqyra/auditorium.tests/bin/debug/net10.0/auditorium.tests.dll" id="84602547-69f9-eb4f-2259-af08b3696855">
+      <Execution id="4f25bd7d-74e2-4a82-ab7b-b1e889f99653" />
+      <TestMethod codeBase="/tmp/auditorium-lr6.oKQyRA/Auditorium.Tests/bin/Debug/net10.0/Auditorium.Tests.dll" adapterTypeName="executor://nunit3testexecutor/" className="Auditorium.Tests.Authentication.AuthServiceTests" name="Login_upgrades_old_identity_hash" />
+    </UnitTest>
+    <UnitTest name="Missing_or_malformed_hash_is_rejected(&quot;AAAA&quot;)" storage="/tmp/auditorium-lr6.okqyra/auditorium.tests/bin/debug/net10.0/auditorium.tests.dll" id="6c969e32-916a-229e-0844-d60fdcd83939">
+      <Execution id="6117c64e-cf40-40cf-a50b-cb60eb898f24" />
+      <TestMethod codeBase="/tmp/auditorium-lr6.oKQyRA/Auditorium.Tests/bin/Debug/net10.0/Auditorium.Tests.dll" adapterTypeName="executor://nunit3testexecutor/" className="Auditorium.Tests.Authentication.AuthServiceTests" name="Missing_or_malformed_hash_is_rejected(&quot;AAAA&quot;)" />
+    </UnitTest>
+    <UnitTest name="ApplyScheduleRejectsInvalidOrChangedSourceWithoutChangingState(0)" storage="/tmp/auditorium-lr6.okqyra/auditorium.tests/bin/debug/net10.0/auditorium.tests.dll" id="907057a6-5a0a-9b40-c0c4-cd1b2b877dc4">
+      <Execution id="791f38fc-2c36-4da6-aa2f-d48c9ad27cd9" />
+      <TestMethod codeBase="/tmp/auditorium-lr6.oKQyRA/Auditorium.Tests/bin/Debug/net10.0/Auditorium.Tests.dll" adapterTypeName="executor://nunit3testexecutor/" className="Auditorium.Tests.Unit.RoomUnitTests" name="ApplyScheduleRejectsInvalidOrChangedSourceWithoutChangingState(0)" />
+    </UnitTest>
+    <UnitTest name="EarlierLessonMovesDeadlineRegardlessOfCoverage(False)" storage="/tmp/auditorium-lr6.okqyra/auditorium.tests/bin/debug/net10.0/auditorium.tests.dll" id="32a94583-2376-6f15-0101-a4f180c5c0ed">
+      <Execution id="f4baf0f8-22be-4eb4-b183-72c2b879efc2" />
+      <TestMethod codeBase="/tmp/auditorium-lr6.oKQyRA/Auditorium.Tests/bin/Debug/net10.0/Auditorium.Tests.dll" adapterTypeName="executor://nunit3testexecutor/" className="Auditorium.Tests.Unit.OccupancyMarkTests" name="EarlierLessonMovesDeadlineRegardlessOfCoverage(False)" />
+    </UnitTest>
+    <UnitTest name="Missing_or_malformed_hash_is_rejected(&quot;not a hash&quot;)" storage="/tmp/auditorium-lr6.okqyra/auditorium.tests/bin/debug/net10.0/auditorium.tests.dll" id="a26e6000-4ace-e91d-890f-152e024e91ad">
+      <Execution id="434f4cec-2e94-47a1-864a-0e4b5fa6a9fc" />
+      <TestMethod codeBase="/tmp/auditorium-lr6.oKQyRA/Auditorium.Tests/bin/Debug/net10.0/Auditorium.Tests.dll" adapterTypeName="executor://nunit3testexecutor/" className="Auditorium.Tests.Authentication.AuthServiceTests" name="Missing_or_malformed_hash_is_rejected(&quot;not a hash&quot;)" />
+    </UnitTest>
+    <UnitTest name="Parallel_registration_uses_independent_connections_and_has_one_winner" storage="/tmp/auditorium-lr6.okqyra/auditorium.tests/bin/debug/net10.0/auditorium.tests.dll" id="9339e53f-c935-4076-7ae8-6261238d2526">
+      <Execution id="ecd422d5-0746-4328-89fe-de42ba6e1271" />
+      <TestMethod codeBase="/tmp/auditorium-lr6.oKQyRA/Auditorium.Tests/bin/Debug/net10.0/Auditorium.Tests.dll" adapterTypeName="executor://nunit3testexecutor/" className="Auditorium.Tests.Authentication.AuthServiceTests" name="Parallel_registration_uses_independent_connections_and_has_one_winner" />
+    </UnitTest>
+    <UnitTest name="SetAutoReleaseAtCanSetAndClearFutureDeadline" storage="/tmp/auditorium-lr6.okqyra/auditorium.tests/bin/debug/net10.0/auditorium.tests.dll" id="fb1341ff-91c0-234c-1758-b7e5b9de664b">
+      <Execution id="d5279c8e-7a54-4b78-a102-ecc83e94faf6" />
+      <TestMethod codeBase="/tmp/auditorium-lr6.oKQyRA/Auditorium.Tests/bin/Debug/net10.0/Auditorium.Tests.dll" adapterTypeName="executor://nunit3testexecutor/" className="Auditorium.Tests.Unit.OccupancyMarkTests" name="SetAutoReleaseAtCanSetAndClearFutureDeadline" />
+    </UnitTest>
+    <UnitTest name="Invalid_registration_does_not_write(&quot;alice&quot;,&quot;long\npassword&quot;,InvalidPassword)" storage="/tmp/auditorium-lr6.okqyra/auditorium.tests/bin/debug/net10.0/auditorium.tests.dll" id="e5f7250a-94e6-a851-04ce-2f8dc9cb34a5">
+      <Execution id="a59a2838-a6f8-4a9b-a9b0-fc5e71d29a5b" />
+      <TestMethod codeBase="/tmp/auditorium-lr6.oKQyRA/Auditorium.Tests/bin/Debug/net10.0/Auditorium.Tests.dll" adapterTypeName="executor://nunit3testexecutor/" className="Auditorium.Tests.Authentication.AuthServiceTests" name="Invalid_registration_does_not_write(&quot;alice&quot;,&quot;long\npassword&quot;,InvalidPassword)" />
+    </UnitTest>
+    <UnitTest name="IsActiveAtComparesInstantsAcrossOffsets" storage="/tmp/auditorium-lr6.okqyra/auditorium.tests/bin/debug/net10.0/auditorium.tests.dll" id="33052980-2142-1a1a-620e-c06facf6caee">
+      <Execution id="042aaf20-a7c1-4f9e-bd18-ef85b6fc4c80" />
+      <TestMethod codeBase="/tmp/auditorium-lr6.oKQyRA/Auditorium.Tests/bin/Debug/net10.0/Auditorium.Tests.dll" adapterTypeName="executor://nunit3testexecutor/" className="Auditorium.Tests.Unit.LessonTests" name="IsActiveAtComparesInstantsAcrossOffsets" />
+    </UnitTest>
+    <UnitTest name="CloseAcceptsCreationOrLaterInstant(0)" storage="/tmp/auditorium-lr6.okqyra/auditorium.tests/bin/debug/net10.0/auditorium.tests.dll" id="efb96758-95b2-b816-b528-1a6c4600f52c">
+      <Execution id="093bf82f-2b23-425a-b917-9dd6cbdb5d1c" />
+      <TestMethod codeBase="/tmp/auditorium-lr6.oKQyRA/Auditorium.Tests/bin/Debug/net10.0/Auditorium.Tests.dll" adapterTypeName="executor://nunit3testexecutor/" className="Auditorium.Tests.Unit.OccupancyMarkTests" name="CloseAcceptsCreationOrLaterInstant(0)" />
+    </UnitTest>
+    <UnitTest name="ConcurrentCreationKeepsOneActiveMark(False)" storage="/tmp/auditorium-lr6.okqyra/auditorium.tests/bin/debug/net10.0/auditorium.tests.dll" id="8784e8b0-ff53-d966-ad54-688c1fce6662">
+      <Execution id="6da3a3f0-29ca-4535-8f7c-241b704d2c78" />
+      <TestMethod codeBase="/tmp/auditorium-lr6.oKQyRA/Auditorium.Tests/bin/Debug/net10.0/Auditorium.Tests.dll" adapterTypeName="executor://nunit3testexecutor/" className="Auditorium.Tests.CampusServiceTests" name="ConcurrentCreationKeepsOneActiveMark(False)" />
+    </UnitTest>
+    <UnitTest name="ApplyScheduleClosesAtKnownDeadlineEvenWhenHandledLate(600)" storage="/tmp/auditorium-lr6.okqyra/auditorium.tests/bin/debug/net10.0/auditorium.tests.dll" id="db0185e5-93bb-4465-e2ec-4f1492e803da">
+      <Execution id="e73d2927-3968-4b87-acad-aacca95465a6" />
+      <TestMethod codeBase="/tmp/auditorium-lr6.oKQyRA/Auditorium.Tests/bin/Debug/net10.0/Auditorium.Tests.dll" adapterTypeName="executor://nunit3testexecutor/" className="Auditorium.Tests.Unit.OccupancyMarkTests" name="ApplyScheduleClosesAtKnownDeadlineEvenWhenHandledLate(600)" />
+    </UnitTest>
+    <UnitTest name="NextStartAfterReturnsOnlyFutureStart(-1,True)" storage="/tmp/auditorium-lr6.okqyra/auditorium.tests/bin/debug/net10.0/auditorium.tests.dll" id="866c345f-9542-abb7-36e0-47dbdb615bf8">
+      <Execution id="ad17b3cd-65a3-4765-9741-86b4897beacb" />
+      <TestMethod codeBase="/tmp/auditorium-lr6.oKQyRA/Auditorium.Tests/bin/Debug/net10.0/Auditorium.Tests.dll" adapterTypeName="executor://nunit3testexecutor/" className="Auditorium.Tests.Unit.LessonTests" name="NextStartAfterReturnsOnlyFutureStart(-1,True)" />
+    </UnitTest>
+    <UnitTest name="IsActiveAtRespectsStartInclusiveAndEndExclusive(-1,False)" storage="/tmp/auditorium-lr6.okqyra/auditorium.tests/bin/debug/net10.0/auditorium.tests.dll" id="5fa6b056-c2c7-0a77-411b-6c7b298a03f8">
+      <Execution id="ace85328-ed9e-4814-a708-ebe20a1bfa37" />
+      <TestMethod codeBase="/tmp/auditorium-lr6.oKQyRA/Auditorium.Tests/bin/Debug/net10.0/Auditorium.Tests.dll" adapterTypeName="executor://nunit3testexecutor/" className="Auditorium.Tests.Unit.LessonTests" name="IsActiveAtRespectsStartInclusiveAndEndExclusive(-1,False)" />
+    </UnitTest>
+    <UnitTest name="ManualAndAutomaticCloseCannotOverwriteEachOther" storage="/tmp/auditorium-lr6.okqyra/auditorium.tests/bin/debug/net10.0/auditorium.tests.dll" id="e7b80bb1-9f4a-e776-9101-3b5feb580f89">
+      <Execution id="8a12ec97-7dcf-4e99-90fb-cf0389a88c72" />
+      <TestMethod codeBase="/tmp/auditorium-lr6.oKQyRA/Auditorium.Tests/bin/Debug/net10.0/Auditorium.Tests.dll" adapterTypeName="executor://nunit3testexecutor/" className="Auditorium.Tests.CampusServiceTests" name="ManualAndAutomaticCloseCannotOverwriteEachOther" />
+    </UnitTest>
+    <UnitTest name="ApplyScheduleSortsAndDeduplicatesDates" storage="/tmp/auditorium-lr6.okqyra/auditorium.tests/bin/debug/net10.0/auditorium.tests.dll" id="1886d54a-45d2-a5c6-474f-cc207654d1e9">
+      <Execution id="0892ded1-ac79-4d59-8f9d-d0c066fbc2dc" />
+      <TestMethod codeBase="/tmp/auditorium-lr6.oKQyRA/Auditorium.Tests/bin/Debug/net10.0/Auditorium.Tests.dll" adapterTypeName="executor://nunit3testexecutor/" className="Auditorium.Tests.Unit.RoomUnitTests" name="ApplyScheduleSortsAndDeduplicatesDates" />
+    </UnitTest>
+    <UnitTest name="SetAutoReleaseAtRejectsDeadlineAtOrBeforeCreation(-1)" storage="/tmp/auditorium-lr6.okqyra/auditorium.tests/bin/debug/net10.0/auditorium.tests.dll" id="8612919a-1cd5-d776-c9ce-027c914259e8">
+      <Execution id="6251db6a-bfc0-45ae-b8ac-647202c56972" />
+      <TestMethod codeBase="/tmp/auditorium-lr6.oKQyRA/Auditorium.Tests/bin/Debug/net10.0/Auditorium.Tests.dll" adapterTypeName="executor://nunit3testexecutor/" className="Auditorium.Tests.Unit.OccupancyMarkTests" name="SetAutoReleaseAtRejectsDeadlineAtOrBeforeCreation(-1)" />
+    </UnitTest>
+    <UnitTest name="RejectsInvalidOrNamedRooms(null)" storage="/tmp/auditorium-lr6.okqyra/auditorium.tests/bin/debug/net10.0/auditorium.tests.dll" id="bbeddac7-4639-1429-a404-204795e75f03">
+      <Execution id="8c695851-efd1-4a6d-84c5-b1f1c2df773c" />
+      <TestMethod codeBase="/tmp/auditorium-lr6.oKQyRA/Auditorium.Tests/bin/Debug/net10.0/Auditorium.Tests.dll" adapterTypeName="executor://nunit3testexecutor/" className="Auditorium.Tests.RoomTests" name="RejectsInvalidOrNamedRooms(null)" />
+    </UnitTest>
+    <UnitTest name="Invalid_registration_does_not_write(&quot;bad login&quot;,&quot;password1&quot;,InvalidLogin)" storage="/tmp/auditorium-lr6.okqyra/auditorium.tests/bin/debug/net10.0/auditorium.tests.dll" id="f26243da-6a4d-4833-ebf3-0ea32301f781">
+      <Execution id="93df9c31-a3b4-4a44-a7ab-6d5921019585" />
+      <TestMethod codeBase="/tmp/auditorium-lr6.oKQyRA/Auditorium.Tests/bin/Debug/net10.0/Auditorium.Tests.dll" adapterTypeName="executor://nunit3testexecutor/" className="Auditorium.Tests.Authentication.AuthServiceTests" name="Invalid_registration_does_not_write(&quot;bad login&quot;,&quot;password1&quot;,InvalidLogin)" />
+    </UnitTest>
+    <UnitTest name="Invalid_registration_does_not_write(&quot;alice&quot;,&quot;        &quot;,InvalidPassword)" storage="/tmp/auditorium-lr6.okqyra/auditorium.tests/bin/debug/net10.0/auditorium.tests.dll" id="1817cc46-b2e7-235a-2f84-0573e5827d91">
+      <Execution id="d5c9551b-cf6b-4a36-9874-b5f7a7190bbd" />
+      <TestMethod codeBase="/tmp/auditorium-lr6.oKQyRA/Auditorium.Tests/bin/Debug/net10.0/Auditorium.Tests.dll" adapterTypeName="executor://nunit3testexecutor/" className="Auditorium.Tests.Authentication.AuthServiceTests" name="Invalid_registration_does_not_write(&quot;alice&quot;,&quot;        &quot;,InvalidPassword)" />
+    </UnitTest>
+    <UnitTest name="CompleteCoverageCanReplaceOrRemoveOldDeadline(True)" storage="/tmp/auditorium-lr6.okqyra/auditorium.tests/bin/debug/net10.0/auditorium.tests.dll" id="60c09ca9-2ad6-3c28-c956-cdbd3a36243b">
+      <Execution id="7f1b2308-19a2-427c-87a8-e07bde60c5a7" />
+      <TestMethod codeBase="/tmp/auditorium-lr6.oKQyRA/Auditorium.Tests/bin/Debug/net10.0/Auditorium.Tests.dll" adapterTypeName="executor://nunit3testexecutor/" className="Auditorium.Tests.Unit.OccupancyMarkTests" name="CompleteCoverageCanReplaceOrRemoveOldDeadline(True)" />
+    </UnitTest>
+    <UnitTest name="Case_conflict_blocks_upgrade_without_data_loss_and_allows_retry" storage="/tmp/auditorium-lr6.okqyra/auditorium.tests/bin/debug/net10.0/auditorium.tests.dll" id="be7b349a-77fa-6ec9-090d-cfa1905c0341">
+      <Execution id="b75c4716-616e-4679-89ca-684228047943" />
+      <TestMethod codeBase="/tmp/auditorium-lr6.oKQyRA/Auditorium.Tests/bin/Debug/net10.0/Auditorium.Tests.dll" adapterTypeName="executor://nunit3testexecutor/" className="Auditorium.Tests.Authentication.AccountMigrationTests" name="Case_conflict_blocks_upgrade_without_data_loss_and_allows_retry" />
+    </UnitTest>
+    <UnitTest name="ConcurrentCreationKeepsOneActiveMark(True)" storage="/tmp/auditorium-lr6.okqyra/auditorium.tests/bin/debug/net10.0/auditorium.tests.dll" id="7ba54ace-1af6-a664-8db3-3d910a1aa3ea">
+      <Execution id="be7aac73-6af0-4722-b4f5-9764c9a3bd09" />
+      <TestMethod codeBase="/tmp/auditorium-lr6.oKQyRA/Auditorium.Tests/bin/Debug/net10.0/Auditorium.Tests.dll" adapterTypeName="executor://nunit3testexecutor/" className="Auditorium.Tests.CampusServiceTests" name="ConcurrentCreationKeepsOneActiveMark(True)" />
+    </UnitTest>
+    <UnitTest name="RejectsInvalidOrNamedRooms(&quot;312&quot;)" storage="/tmp/auditorium-lr6.okqyra/auditorium.tests/bin/debug/net10.0/auditorium.tests.dll" id="27f73ffc-10d4-baa8-64f1-d668e21da692">
+      <Execution id="b2e206a4-d352-46e4-876a-147835600f97" />
+      <TestMethod codeBase="/tmp/auditorium-lr6.oKQyRA/Auditorium.Tests/bin/Debug/net10.0/Auditorium.Tests.dll" adapterTypeName="executor://nunit3testexecutor/" className="Auditorium.Tests.RoomTests" name="RejectsInvalidOrNamedRooms(&quot;312&quot;)" />
+    </UnitTest>
+    <UnitTest name="IncompleteCoveragePreservesKnownDeadlineWhenReplacementIsLaterOrMissing(False)" storage="/tmp/auditorium-lr6.okqyra/auditorium.tests/bin/debug/net10.0/auditorium.tests.dll" id="0a277af6-5109-7e76-ba36-cbef0c98f0b7">
+      <Execution id="59d6d559-b5f9-4062-96c1-fd2eb7622d58" />
+      <TestMethod codeBase="/tmp/auditorium-lr6.oKQyRA/Auditorium.Tests/bin/Debug/net10.0/Auditorium.Tests.dll" adapterTypeName="executor://nunit3testexecutor/" className="Auditorium.Tests.Unit.OccupancyMarkTests" name="IncompleteCoveragePreservesKnownDeadlineWhenReplacementIsLaterOrMissing(False)" />
+    </UnitTest>
+    <UnitTest name="RejectsPartialLoadWhenSecondRoomFails(&quot;[]&quot;,InvalidResponse)" storage="/tmp/auditorium-lr6.okqyra/auditorium.tests/bin/debug/net10.0/auditorium.tests.dll" id="b2e88d28-9417-11f0-bf2c-aa490179a504">
+      <Execution id="39023f97-210d-4fc7-967f-a93e88fb77b9" />
+      <TestMethod codeBase="/tmp/auditorium-lr6.oKQyRA/Auditorium.Tests/bin/Debug/net10.0/Auditorium.Tests.dll" adapterTypeName="executor://nunit3testexecutor/" className="Auditorium.Tests.ScheduleParserTests" name="RejectsPartialLoadWhenSecondRoomFails(&quot;[]&quot;,InvalidResponse)" />
+    </UnitTest>
+    <UnitTest name="Invalid_registration_does_not_write(&quot;&quot;,&quot;password1&quot;,InvalidLogin)" storage="/tmp/auditorium-lr6.okqyra/auditorium.tests/bin/debug/net10.0/auditorium.tests.dll" id="8e35631e-a457-5964-f13c-94055b1f3b26">
+      <Execution id="7f505c08-a0b6-454c-8279-c0609d124ee8" />
+      <TestMethod codeBase="/tmp/auditorium-lr6.oKQyRA/Auditorium.Tests/bin/Debug/net10.0/Auditorium.Tests.dll" adapterTypeName="executor://nunit3testexecutor/" className="Auditorium.Tests.Authentication.AuthServiceTests" name="Invalid_registration_does_not_write(&quot;&quot;,&quot;password1&quot;,InvalidLogin)" />
+    </UnitTest>
+    <UnitTest name="Historical_schedule_rows_and_relations_survive_upgrade" storage="/tmp/auditorium-lr6.okqyra/auditorium.tests/bin/debug/net10.0/auditorium.tests.dll" id="207b3a9a-4121-eef4-cb78-eaa364690002">
+      <Execution id="304bcd98-37ea-44ac-a78f-e3e99bb7d36f" />
+      <TestMethod codeBase="/tmp/auditorium-lr6.oKQyRA/Auditorium.Tests/bin/Debug/net10.0/Auditorium.Tests.dll" adapterTypeName="executor://nunit3testexecutor/" className="Auditorium.Tests.Authentication.AccountMigrationTests" name="Historical_schedule_rows_and_relations_survive_upgrade" />
+    </UnitTest>
+    <UnitTest name="CloseRejectsInstantBeforeCreation" storage="/tmp/auditorium-lr6.okqyra/auditorium.tests/bin/debug/net10.0/auditorium.tests.dll" id="a376c953-0e32-a5a9-eb0c-bc28ac3d6c18">
+      <Execution id="77164218-f514-4e8f-aea1-0771660ee08a" />
+      <TestMethod codeBase="/tmp/auditorium-lr6.oKQyRA/Auditorium.Tests/bin/Debug/net10.0/Auditorium.Tests.dll" adapterTypeName="executor://nunit3testexecutor/" className="Auditorium.Tests.Unit.OccupancyMarkTests" name="CloseRejectsInstantBeforeCreation" />
+    </UnitTest>
+    <UnitTest name="LessonIntervalIsHalfOpenAndUncoveredRoomsCannotBeOccupied" storage="/tmp/auditorium-lr6.okqyra/auditorium.tests/bin/debug/net10.0/auditorium.tests.dll" id="44938682-6d50-1831-4d65-b485d3476fe7">
+      <Execution id="df64e83d-5a17-43de-8170-a5d4082698f9" />
+      <TestMethod codeBase="/tmp/auditorium-lr6.oKQyRA/Auditorium.Tests/bin/Debug/net10.0/Auditorium.Tests.dll" adapterTypeName="executor://nunit3testexecutor/" className="Auditorium.Tests.CampusServiceTests" name="LessonIntervalIsHalfOpenAndUncoveredRoomsCannotBeOccupied" />
+    </UnitTest>
+    <UnitTest name="Missing_or_malformed_hash_is_rejected(null)" storage="/tmp/auditorium-lr6.okqyra/auditorium.tests/bin/debug/net10.0/auditorium.tests.dll" id="13cf3a2a-3f68-71b2-5518-9ec6ca4b232b">
+      <Execution id="6483de8b-b8e9-45eb-b6a3-e7d06d611325" />
+      <TestMethod codeBase="/tmp/auditorium-lr6.oKQyRA/Auditorium.Tests/bin/Debug/net10.0/Auditorium.Tests.dll" adapterTypeName="executor://nunit3testexecutor/" className="Auditorium.Tests.Authentication.AuthServiceTests" name="Missing_or_malformed_hash_is_rejected(null)" />
+    </UnitTest>
+    <UnitTest name="NextStartAfterReturnsOnlyFutureStart(0,False)" storage="/tmp/auditorium-lr6.okqyra/auditorium.tests/bin/debug/net10.0/auditorium.tests.dll" id="2c8e4fe6-f4a2-7fcc-2b3f-eaade56843d5">
+      <Execution id="2aec50e7-cbf8-47e1-9a73-d9caad3f2dcd" />
+      <TestMethod codeBase="/tmp/auditorium-lr6.oKQyRA/Auditorium.Tests/bin/Debug/net10.0/Auditorium.Tests.dll" adapterTypeName="executor://nunit3testexecutor/" className="Auditorium.Tests.Unit.LessonTests" name="NextStartAfterReturnsOnlyFutureStart(0,False)" />
+    </UnitTest>
+    <UnitTest name="IsActiveAtRespectsStartInclusiveAndEndExclusive(0,True)" storage="/tmp/auditorium-lr6.okqyra/auditorium.tests/bin/debug/net10.0/auditorium.tests.dll" id="967fef06-a030-2b9f-49d3-6222ad1937be">
+      <Execution id="186934ad-827b-4615-94f5-71e8ababf99a" />
+      <TestMethod codeBase="/tmp/auditorium-lr6.oKQyRA/Auditorium.Tests/bin/Debug/net10.0/Auditorium.Tests.dll" adapterTypeName="executor://nunit3testexecutor/" className="Auditorium.Tests.Unit.LessonTests" name="IsActiveAtRespectsStartInclusiveAndEndExclusive(0,True)" />
+    </UnitTest>
+    <UnitTest name="ApplyScheduleClosesAtKnownDeadlineEvenWhenHandledLate(0)" storage="/tmp/auditorium-lr6.okqyra/auditorium.tests/bin/debug/net10.0/auditorium.tests.dll" id="ea826f48-ad20-6b93-00d9-4d817e259e5e">
+      <Execution id="cd83e1a3-b912-46a6-89bd-afdd010cd052" />
+      <TestMethod codeBase="/tmp/auditorium-lr6.oKQyRA/Auditorium.Tests/bin/Debug/net10.0/Auditorium.Tests.dll" adapterTypeName="executor://nunit3testexecutor/" className="Auditorium.Tests.Unit.OccupancyMarkTests" name="ApplyScheduleClosesAtKnownDeadlineEvenWhenHandledLate(0)" />
+    </UnitTest>
+    <UnitTest name="RejectsInvalidOrNamedRooms(&quot;УВЦ 1&quot;)" storage="/tmp/auditorium-lr6.okqyra/auditorium.tests/bin/debug/net10.0/auditorium.tests.dll" id="03dd7409-af40-ced1-62f7-80ce1d617f98">
+      <Execution id="ca174f57-b025-4dd4-b1f8-341f60d3ba90" />
+      <TestMethod codeBase="/tmp/auditorium-lr6.oKQyRA/Auditorium.Tests/bin/Debug/net10.0/Auditorium.Tests.dll" adapterTypeName="executor://nunit3testexecutor/" className="Auditorium.Tests.RoomTests" name="RejectsInvalidOrNamedRooms(&quot;УВЦ 1&quot;)" />
+    </UnitTest>
+    <UnitTest name="RejectsPartialLoadWhenSecondRoomFails(&quot;{malformed&quot;,InvalidResponse)" storage="/tmp/auditorium-lr6.okqyra/auditorium.tests/bin/debug/net10.0/auditorium.tests.dll" id="699951ee-63cb-e7d6-5360-39b5c2652dbd">
+      <Execution id="a9d18bda-6f06-4749-a3b7-9ed723c25f7c" />
+      <TestMethod codeBase="/tmp/auditorium-lr6.oKQyRA/Auditorium.Tests/bin/Debug/net10.0/Auditorium.Tests.dll" adapterTypeName="executor://nunit3testexecutor/" className="Auditorium.Tests.ScheduleParserTests" name="RejectsPartialLoadWhenSecondRoomFails(&quot;{malformed&quot;,InvalidResponse)" />
+    </UnitTest>
+    <UnitTest name="MoscowDateCanDifferFromUtcDate" storage="/tmp/auditorium-lr6.okqyra/auditorium.tests/bin/debug/net10.0/auditorium.tests.dll" id="8698c326-8cdb-f1ad-18a1-141609279be0">
+      <Execution id="a8f256ac-ad89-4061-9186-1bf156855332" />
+      <TestMethod codeBase="/tmp/auditorium-lr6.oKQyRA/Auditorium.Tests/bin/Debug/net10.0/Auditorium.Tests.dll" adapterTypeName="executor://nunit3testexecutor/" className="Auditorium.Tests.RoomTests" name="MoscowDateCanDifferFromUtcDate" />
+    </UnitTest>
+    <UnitTest name="NumberValidationRespectsMaximumLength(20,True)" storage="/tmp/auditorium-lr6.okqyra/auditorium.tests/bin/debug/net10.0/auditorium.tests.dll" id="9d72d06d-ed12-f361-5e04-e5931940fed6">
+      <Execution id="10739f1b-32a1-4d11-939e-bd98d968a0a7" />
+      <TestMethod codeBase="/tmp/auditorium-lr6.oKQyRA/Auditorium.Tests/bin/Debug/net10.0/Auditorium.Tests.dll" adapterTypeName="executor://nunit3testexecutor/" className="Auditorium.Tests.Unit.RoomUnitTests" name="NumberValidationRespectsMaximumLength(20,True)" />
+    </UnitTest>
+    <UnitTest name="AcceptsNumericRoomsAndNormalizesWhitespace(&quot;3120&quot;,&quot;3&quot;)" storage="/tmp/auditorium-lr6.okqyra/auditorium.tests/bin/debug/net10.0/auditorium.tests.dll" id="a773f8e7-1eeb-7ce1-a335-28199396bba2">
+      <Execution id="7e4a4fcf-40e3-40b4-88ce-6e84f8849e4c" />
+      <TestMethod codeBase="/tmp/auditorium-lr6.oKQyRA/Auditorium.Tests/bin/Debug/net10.0/Auditorium.Tests.dll" adapterTypeName="executor://nunit3testexecutor/" className="Auditorium.Tests.RoomTests" name="AcceptsNumericRoomsAndNormalizesWhitespace(&quot;3120&quot;,&quot;3&quot;)" />
+    </UnitTest>
+    <UnitTest name="RejectsCatalogWithoutRoomsInSupportedBuildings" storage="/tmp/auditorium-lr6.okqyra/auditorium.tests/bin/debug/net10.0/auditorium.tests.dll" id="75cde0b3-5b08-4bcf-9f20-1fd47e6ad7bc">
+      <Execution id="80141775-e869-41b5-8ed7-d3c1dd268ec2" />
+      <TestMethod codeBase="/tmp/auditorium-lr6.oKQyRA/Auditorium.Tests/bin/Debug/net10.0/Auditorium.Tests.dll" adapterTypeName="executor://nunit3testexecutor/" className="Auditorium.Tests.ScheduleParserTests" name="RejectsCatalogWithoutRoomsInSupportedBuildings" />
+    </UnitTest>
+    <UnitTest name="AcceptsNumericRoomsAndNormalizesWhitespace(&quot;3120 а (к)&quot;,&quot;3&quot;)" storage="/tmp/auditorium-lr6.okqyra/auditorium.tests/bin/debug/net10.0/auditorium.tests.dll" id="57145fe6-5b17-74a7-4a39-f5607864c28f">
+      <Execution id="68d29f4c-fb2b-455a-9ad7-8e6c732054d0" />
+      <TestMethod codeBase="/tmp/auditorium-lr6.oKQyRA/Auditorium.Tests/bin/Debug/net10.0/Auditorium.Tests.dll" adapterTypeName="executor://nunit3testexecutor/" className="Auditorium.Tests.RoomTests" name="AcceptsNumericRoomsAndNormalizesWhitespace(&quot;3120 а (к)&quot;,&quot;3&quot;)" />
+    </UnitTest>
+    <UnitTest name="RecordsFirstFailureAndRetainsPriorSnapshotOnLaterFailure" storage="/tmp/auditorium-lr6.okqyra/auditorium.tests/bin/debug/net10.0/auditorium.tests.dll" id="2014f6ce-7ebd-8c7a-2916-1040ae76e630">
+      <Execution id="97da2bf1-0dcd-4865-bc4d-5b2bf712f5d4" />
+      <TestMethod codeBase="/tmp/auditorium-lr6.oKQyRA/Auditorium.Tests/bin/Debug/net10.0/Auditorium.Tests.dll" adapterTypeName="executor://nunit3testexecutor/" className="Auditorium.Tests.ScheduleUpdaterTests" name="RecordsFirstFailureAndRetainsPriorSnapshotOnLaterFailure" />
+    </UnitTest>
+    <UnitTest name="LateAutoReleaseUsesLessonTimeAndCancellationNeedsNoCoverage" storage="/tmp/auditorium-lr6.okqyra/auditorium.tests/bin/debug/net10.0/auditorium.tests.dll" id="dcdd226c-673c-91b4-5d8f-8bc3b6deca05">
+      <Execution id="6e56ff8f-46b6-48c4-8b6e-d705d9d07fbb" />
+      <TestMethod codeBase="/tmp/auditorium-lr6.oKQyRA/Auditorium.Tests/bin/Debug/net10.0/Auditorium.Tests.dll" adapterTypeName="executor://nunit3testexecutor/" className="Auditorium.Tests.CampusServiceTests" name="LateAutoReleaseUsesLessonTimeAndCancellationNeedsNoCoverage" />
+    </UnitTest>
+    <UnitTest name="ApplyScheduleWithoutLessonsKeepsMarkActive" storage="/tmp/auditorium-lr6.okqyra/auditorium.tests/bin/debug/net10.0/auditorium.tests.dll" id="087d3d3f-a0d2-47a8-c2b0-a64c1c4b4f77">
+      <Execution id="342b3c93-6a1f-48a5-a594-e052e8a4619d" />
+      <TestMethod codeBase="/tmp/auditorium-lr6.oKQyRA/Auditorium.Tests/bin/Debug/net10.0/Auditorium.Tests.dll" adapterTypeName="executor://nunit3testexecutor/" className="Auditorium.Tests.Unit.OccupancyMarkTests" name="ApplyScheduleWithoutLessonsKeepsMarkActive" />
+    </UnitTest>
+    <UnitTest name="Missing_or_malformed_hash_is_rejected(&quot;&quot;)" storage="/tmp/auditorium-lr6.okqyra/auditorium.tests/bin/debug/net10.0/auditorium.tests.dll" id="72c11123-0d1f-59c5-16c0-c33bbb5a2589">
+      <Execution id="86d3dbb0-6fe2-46b9-9788-608e41f45056" />
+      <TestMethod codeBase="/tmp/auditorium-lr6.oKQyRA/Auditorium.Tests/bin/Debug/net10.0/Auditorium.Tests.dll" adapterTypeName="executor://nunit3testexecutor/" className="Auditorium.Tests.Authentication.AuthServiceTests" name="Missing_or_malformed_hash_is_rejected(&quot;&quot;)" />
+    </UnitTest>
+    <UnitTest name="Duplicate_login_is_controlled_and_context_remains_usable" storage="/tmp/auditorium-lr6.okqyra/auditorium.tests/bin/debug/net10.0/auditorium.tests.dll" id="e7e5ad61-7e4d-fb3a-4f93-7abdb689305a">
+      <Execution id="393b9df8-6769-4378-b279-bcabab50d148" />
+      <TestMethod codeBase="/tmp/auditorium-lr6.oKQyRA/Auditorium.Tests/bin/Debug/net10.0/Auditorium.Tests.dll" adapterTypeName="executor://nunit3testexecutor/" className="Auditorium.Tests.Authentication.AuthServiceTests" name="Duplicate_login_is_controlled_and_context_remains_usable" />
+    </UnitTest>
+    <UnitTest name="CancellationTargetsShownMarkAndPreservesHistory" storage="/tmp/auditorium-lr6.okqyra/auditorium.tests/bin/debug/net10.0/auditorium.tests.dll" id="774111ec-306e-540a-8331-a5dadae8b095">
+      <Execution id="6201601b-caa7-4888-9aef-1597e73ab9b2" />
+      <TestMethod codeBase="/tmp/auditorium-lr6.oKQyRA/Auditorium.Tests/bin/Debug/net10.0/Auditorium.Tests.dll" adapterTypeName="executor://nunit3testexecutor/" className="Auditorium.Tests.CampusServiceTests" name="CancellationTargetsShownMarkAndPreservesHistory" />
+    </UnitTest>
+    <UnitTest name="Input_boundaries_and_password_whitespace_are_explicit" storage="/tmp/auditorium-lr6.okqyra/auditorium.tests/bin/debug/net10.0/auditorium.tests.dll" id="8c4f6343-59f3-ccff-afa3-cde7e93e3c1d">
+      <Execution id="7fc26573-24e1-409e-b33d-574c8a052b1e" />
+      <TestMethod codeBase="/tmp/auditorium-lr6.oKQyRA/Auditorium.Tests/bin/Debug/net10.0/Auditorium.Tests.dll" adapterTypeName="executor://nunit3testexecutor/" className="Auditorium.Tests.Authentication.AuthServiceTests" name="Input_boundaries_and_password_whitespace_are_explicit" />
+    </UnitTest>
+    <UnitTest name="MigratesEmptyDatabaseWithoutPendingModelChanges" storage="/tmp/auditorium-lr6.okqyra/auditorium.tests/bin/debug/net10.0/auditorium.tests.dll" id="da7cff5b-04db-ffbe-8ca4-911681c75655">
+      <Execution id="1f8d20f0-7bd9-4995-93e1-1ce16e8f95b5" />
+      <TestMethod codeBase="/tmp/auditorium-lr6.oKQyRA/Auditorium.Tests/bin/Debug/net10.0/Auditorium.Tests.dll" adapterTypeName="executor://nunit3testexecutor/" className="Auditorium.Tests.ScheduleMigrationTests" name="MigratesEmptyDatabaseWithoutPendingModelChanges" />
+    </UnitTest>
+    <UnitTest name="RejectsInvalidOrNamedRooms(&quot;0123&quot;)" storage="/tmp/auditorium-lr6.okqyra/auditorium.tests/bin/debug/net10.0/auditorium.tests.dll" id="8805ca04-3147-c2c0-8a42-973c69f0f599">
+      <Execution id="756c7aaa-c82d-46b6-b9c6-52b961a77e6f" />
+      <TestMethod codeBase="/tmp/auditorium-lr6.oKQyRA/Auditorium.Tests/bin/Debug/net10.0/Auditorium.Tests.dll" adapterTypeName="executor://nunit3testexecutor/" className="Auditorium.Tests.RoomTests" name="RejectsInvalidOrNamedRooms(&quot;0123&quot;)" />
+    </UnitTest>
+    <UnitTest name="RepeatedClosePreservesFirstClosingTime" storage="/tmp/auditorium-lr6.okqyra/auditorium.tests/bin/debug/net10.0/auditorium.tests.dll" id="0f76c1e0-4fa8-91f8-b0c6-d30e883ff585">
+      <Execution id="895d5aa4-b265-4431-bee8-a2d5a1f26c3e" />
+      <TestMethod codeBase="/tmp/auditorium-lr6.oKQyRA/Auditorium.Tests/bin/Debug/net10.0/Auditorium.Tests.dll" adapterTypeName="executor://nunit3testexecutor/" className="Auditorium.Tests.Unit.OccupancyMarkTests" name="RepeatedClosePreservesFirstClosingTime" />
+    </UnitTest>
+    <UnitTest name="AcceptsNumericRoomsAndNormalizesWhitespace(&quot;3102а&quot;,&quot;3&quot;)" storage="/tmp/auditorium-lr6.okqyra/auditorium.tests/bin/debug/net10.0/auditorium.tests.dll" id="3e554dc6-785f-de22-93fe-31d53b54f83c">
+      <Execution id="8bfe8f56-7463-4ebd-a42a-b0fc08295b55" />
+      <TestMethod codeBase="/tmp/auditorium-lr6.oKQyRA/Auditorium.Tests/bin/Debug/net10.0/Auditorium.Tests.dll" adapterTypeName="executor://nunit3testexecutor/" className="Auditorium.Tests.RoomTests" name="AcceptsNumericRoomsAndNormalizesWhitespace(&quot;3102а&quot;,&quot;3&quot;)" />
+    </UnitTest>
+    <UnitTest name="PropagatesCallerCancellation" storage="/tmp/auditorium-lr6.okqyra/auditorium.tests/bin/debug/net10.0/auditorium.tests.dll" id="5049e320-8ee0-ad1d-50da-f2bc6617903c">
+      <Execution id="32d4bb08-efc2-4161-91ac-6e26d086a6cf" />
+      <TestMethod codeBase="/tmp/auditorium-lr6.oKQyRA/Auditorium.Tests/bin/Debug/net10.0/Auditorium.Tests.dll" adapterTypeName="executor://nunit3testexecutor/" className="Auditorium.Tests.ScheduleParserTests" name="PropagatesCallerCancellation" />
+    </UnitTest>
+    <UnitTest name="NumberValidationRespectsMaximumLength(21,False)" storage="/tmp/auditorium-lr6.okqyra/auditorium.tests/bin/debug/net10.0/auditorium.tests.dll" id="0ec2469b-6e62-2898-cf58-3a9a2f10c2d0">
+      <Execution id="3ac8e114-5153-4a5d-ad46-f4cf45d37236" />
+      <TestMethod codeBase="/tmp/auditorium-lr6.oKQyRA/Auditorium.Tests/bin/Debug/net10.0/Auditorium.Tests.dll" adapterTypeName="executor://nunit3testexecutor/" className="Auditorium.Tests.Unit.RoomUnitTests" name="NumberValidationRespectsMaximumLength(21,False)" />
+    </UnitTest>
+  </TestDefinitions>
+  <TestEntries>
+    <TestEntry testId="a6b996ae-ce6c-7152-ec2a-67ac3428df60" executionId="01984457-9885-430a-91c2-0ab1618141bf" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="23dba7c7-42f2-f50c-8490-c911cbe6d842" executionId="d13a49bf-98c2-43f8-836d-0548dd90da3a" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="ec3d6da6-c38f-4d80-ebba-8bc94f773e26" executionId="38fff9ea-f2da-46f3-96c1-cb9992bab585" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="d2679e4a-201b-4495-96ef-af0695aa7087" executionId="749aff56-fed3-4e57-87b8-86790e1e8860" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="0a277af6-5109-7e76-ba36-cbef0c98f0b7" executionId="59d6d559-b5f9-4062-96c1-fd2eb7622d58" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="75cde0b3-5b08-4bcf-9f20-1fd47e6ad7bc" executionId="80141775-e869-41b5-8ed7-d3c1dd268ec2" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="9fe61750-3c30-9c99-0ca9-783a3db8536a" executionId="12a743b0-4b44-4454-a7eb-b46e50300b64" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="d54fc225-af98-e5b3-66ab-45f405704ef7" executionId="594cb6f4-a0a6-4a0b-8e87-f58b24cf697d" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="a60083b4-78f3-6a51-6ccd-c55e6fab18b6" executionId="03380a74-cfdf-485c-bf27-5d53c782bd30" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="9e30015c-1e58-eb09-afe4-79a9d520fc6a" executionId="5d6d070c-2fd3-4b97-9e87-5b854d1c7c72" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="27f73ffc-10d4-baa8-64f1-d668e21da692" executionId="b2e206a4-d352-46e4-876a-147835600f97" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="866c345f-9542-abb7-36e0-47dbdb615bf8" executionId="ad17b3cd-65a3-4765-9741-86b4897beacb" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="207b3a9a-4121-eef4-cb78-eaa364690002" executionId="304bcd98-37ea-44ac-a78f-e3e99bb7d36f" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="967fef06-a030-2b9f-49d3-6222ad1937be" executionId="186934ad-827b-4615-94f5-71e8ababf99a" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="95a590d3-4371-e5e1-a35c-dd7dec11b5a6" executionId="768daa21-db91-47ef-a78e-d56c6bcf90e8" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="6c969e32-916a-229e-0844-d60fdcd83939" executionId="6117c64e-cf40-40cf-a50b-cb60eb898f24" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="1c08d971-2653-d8a5-3902-4360fb66e705" executionId="78479109-c9bf-4486-bdc5-5ecabe1d60f0" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="08a1f15a-392c-88dc-fa48-57b7546292e3" executionId="fd2e684b-4662-4651-86ae-34ec10ef2e04" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="8612919a-1cd5-d776-c9ce-027c914259e8" executionId="6251db6a-bfc0-45ae-b8ac-647202c56972" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="8cc34875-edfe-861f-011a-bc59a8abded6" executionId="0cf5a891-a292-4afa-ad50-0b1757345b0f" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="389a51a2-f2cc-f000-26d1-d35ee114cc0d" executionId="7d3c1b84-4f74-4071-8f67-5ca0f4873667" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="57145fe6-5b17-74a7-4a39-f5607864c28f" executionId="68d29f4c-fb2b-455a-9ad7-8e6c732054d0" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="9e53a552-e918-c302-5e10-17505f8e9414" executionId="ca238e0d-cd5e-4cd1-a4b3-2b44988464c8" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="72c11123-0d1f-59c5-16c0-c33bbb5a2589" executionId="86d3dbb0-6fe2-46b9-9788-608e41f45056" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="733b34ec-53fd-056c-b6ec-df5994a330f2" executionId="2b5cc95d-0731-4ff2-b126-f3d158992dbb" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="a376c953-0e32-a5a9-eb0c-bc28ac3d6c18" executionId="77164218-f514-4e8f-aea1-0771660ee08a" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="7ba54ace-1af6-a664-8db3-3d910a1aa3ea" executionId="be7aac73-6af0-4722-b4f5-9764c9a3bd09" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="e7e5ad61-7e4d-fb3a-4f93-7abdb689305a" executionId="393b9df8-6769-4378-b279-bcabab50d148" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="2014f6ce-7ebd-8c7a-2916-1040ae76e630" executionId="97da2bf1-0dcd-4865-bc4d-5b2bf712f5d4" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="8e1cabbd-c982-dc60-167a-3110c069df43" executionId="d6ded021-d8ce-42f4-9cac-f11b303f2ce8" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="f26243da-6a4d-4833-ebf3-0ea32301f781" executionId="93df9c31-a3b4-4a44-a7ab-6d5921019585" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="599b436f-1df9-8cc5-8b9b-29a38066b6b4" executionId="b8550b3d-060e-41ff-978c-4d9b285b06ef" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="6b11f8bf-2c74-daf2-b992-217f1c063fb6" executionId="34fa733b-6811-4624-88fe-933a57e050fd" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="46941bae-29f0-be01-6dec-801d62827c64" executionId="70bd7915-5d69-4fc2-9bf1-7a6c0f19ee99" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="612df687-13fc-cf5f-8b35-b87d968f5db3" executionId="7b86f3b2-6279-4409-940e-83984a1c19c8" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="9339e53f-c935-4076-7ae8-6261238d2526" executionId="ecd422d5-0746-4328-89fe-de42ba6e1271" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="fc92e6f0-ef98-530b-3a76-ca5c7a1b43f5" executionId="90a24902-29a8-46f6-bd48-843664f65b11" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="60c09ca9-2ad6-3c28-c956-cdbd3a36243b" executionId="7f1b2308-19a2-427c-87a8-e07bde60c5a7" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="0ec2469b-6e62-2898-cf58-3a9a2f10c2d0" executionId="3ac8e114-5153-4a5d-ad46-f4cf45d37236" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="bc718dcb-160f-fcb8-d0b9-b929a6f8d21c" executionId="d00dab01-6e5b-4cd8-bd24-65eb8f659b00" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="5049e320-8ee0-ad1d-50da-f2bc6617903c" executionId="32d4bb08-efc2-4161-91ac-6e26d086a6cf" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="dcdd226c-673c-91b4-5d8f-8bc3b6deca05" executionId="6e56ff8f-46b6-48c4-8b6e-d705d9d07fbb" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="d16f054d-2b14-30be-6413-f02eff830180" executionId="e1c7d969-dc21-4330-ae65-944011c3a45a" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="9c1f57a7-3759-3c09-70a8-d6336394b3d5" executionId="1f31d83b-0b27-4add-8ab5-bc0936438abb" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="89dea721-d8f3-a6aa-82c2-a36fe2790804" executionId="f2766869-a602-4bb1-a03b-141af1934fab" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="be7b349a-77fa-6ec9-090d-cfa1905c0341" executionId="b75c4716-616e-4679-89ca-684228047943" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="63151c38-d43e-587d-a2ca-aa9a9dbf0528" executionId="099a6f9c-1bfd-4633-b9ca-6d68f03d4990" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="a26e6000-4ace-e91d-890f-152e024e91ad" executionId="434f4cec-2e94-47a1-864a-0e4b5fa6a9fc" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="8784e8b0-ff53-d966-ad54-688c1fce6662" executionId="6da3a3f0-29ca-4535-8f7c-241b704d2c78" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="17ba5ddc-5608-a179-56c9-a200cab73bad" executionId="e83d2a4a-5e4a-4dd2-ab8a-a24feaa6ab1a" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="44938682-6d50-1831-4d65-b485d3476fe7" executionId="df64e83d-5a17-43de-8170-a5d4082698f9" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="5fa6b056-c2c7-0a77-411b-6c7b298a03f8" executionId="ace85328-ed9e-4814-a708-ebe20a1bfa37" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="087d3d3f-a0d2-47a8-c2b0-a64c1c4b4f77" executionId="342b3c93-6a1f-48a5-a594-e052e8a4619d" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="da7cff5b-04db-ffbe-8ca4-911681c75655" executionId="1f8d20f0-7bd9-4995-93e1-1ce16e8f95b5" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="ea826f48-ad20-6b93-00d9-4d817e259e5e" executionId="cd83e1a3-b912-46a6-89bd-afdd010cd052" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="2fbdda1e-8904-1600-3077-79a1d20853cc" executionId="04b6394c-880e-4a84-9f40-316c24bfec66" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="3e554dc6-785f-de22-93fe-31d53b54f83c" executionId="8bfe8f56-7463-4ebd-a42a-b0fc08295b55" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="43d3e32c-5832-0a40-63f6-93d49121517d" executionId="de6241cf-2ea2-47cb-815b-af114f845d9a" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="fb1341ff-91c0-234c-1758-b7e5b9de664b" executionId="d5279c8e-7a54-4b78-a102-ecc83e94faf6" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="efb96758-95b2-b816-b528-1a6c4600f52c" executionId="093bf82f-2b23-425a-b917-9dd6cbdb5d1c" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="32a94583-2376-6f15-0101-a4f180c5c0ed" executionId="f4baf0f8-22be-4eb4-b183-72c2b879efc2" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="84602547-69f9-eb4f-2259-af08b3696855" executionId="4f25bd7d-74e2-4a82-ab7b-b1e889f99653" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="db0185e5-93bb-4465-e2ec-4f1492e803da" executionId="e73d2927-3968-4b87-acad-aacca95465a6" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="8e35631e-a457-5964-f13c-94055b1f3b26" executionId="7f505c08-a0b6-454c-8279-c0609d124ee8" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="c25ea2a2-9de9-a6bd-547e-8fe41d157b10" executionId="f4f672a5-4ad4-4739-b68d-31e25377e13e" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="03dd7409-af40-ced1-62f7-80ce1d617f98" executionId="ca174f57-b025-4dd4-b1f8-341f60d3ba90" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="13cf3a2a-3f68-71b2-5518-9ec6ca4b232b" executionId="6483de8b-b8e9-45eb-b6a3-e7d06d611325" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="aa26c1e3-4b23-ba7f-1389-7c69131f3706" executionId="93d3f6c2-da73-4d3d-810a-cd8961b73a05" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="e8f5cb1f-626f-f45b-4794-f129077c931c" executionId="ea749c97-1b68-4837-9222-1d3dc2161d19" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="777ad1d7-c123-9bd3-2aa5-c5ea0dda5c36" executionId="f2856ba9-4a37-4a83-aef2-99af064c428f" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="352d500b-f98d-6c4f-8c91-667e6b972a7c" executionId="138a35a6-e2f4-4fae-82f9-d0ebc1a01f9f" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="907057a6-5a0a-9b40-c0c4-cd1b2b877dc4" executionId="791f38fc-2c36-4da6-aa2f-d48c9ad27cd9" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="e5f7250a-94e6-a851-04ce-2f8dc9cb34a5" executionId="a59a2838-a6f8-4a9b-a9b0-fc5e71d29a5b" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="9d72d06d-ed12-f361-5e04-e5931940fed6" executionId="10739f1b-32a1-4d11-939e-bd98d968a0a7" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="8805ca04-3147-c2c0-8a42-973c69f0f599" executionId="756c7aaa-c82d-46b6-b9c6-52b961a77e6f" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="117a376b-63f6-4f4c-4b4e-78cb56bc423b" executionId="9d463c99-e0f4-4503-936b-436bf0d2fcd2" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="79415bf2-a737-3543-e3cc-625a5433bf32" executionId="eaad49d1-74db-45d4-8f8a-215633e9cd54" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="e7b80bb1-9f4a-e776-9101-3b5feb580f89" executionId="8a12ec97-7dcf-4e99-90fb-cf0389a88c72" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="2c8e4fe6-f4a2-7fcc-2b3f-eaade56843d5" executionId="2aec50e7-cbf8-47e1-9a73-d9caad3f2dcd" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="b496b8e0-3145-2eee-067f-a781d50080c8" executionId="6ef88093-4775-44ef-8c93-945c490839f6" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="d453b826-8319-d7e7-921e-cc9b7eae0418" executionId="877b820e-a41f-4453-875a-d366b08cba2a" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="a773f8e7-1eeb-7ce1-a335-28199396bba2" executionId="7e4a4fcf-40e3-40b4-88ce-6e84f8849e4c" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="6912afa8-3a3d-47de-965c-542902114df5" executionId="0e262e69-dcbb-4d6e-b798-7c9fa5a6a618" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="774111ec-306e-540a-8331-a5dadae8b095" executionId="6201601b-caa7-4888-9aef-1597e73ab9b2" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="b2e88d28-9417-11f0-bf2c-aa490179a504" executionId="39023f97-210d-4fc7-967f-a93e88fb77b9" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="32ede89e-4b7c-cf9f-12d5-c91bf11e7cdc" executionId="9da1ff73-b847-49e0-8142-951366c75282" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="9ecac371-1412-4de2-c739-699074620c7b" executionId="79775068-e508-4c4e-9dac-6cb7ac0bb974" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="bbeddac7-4639-1429-a404-204795e75f03" executionId="8c695851-efd1-4a6d-84c5-b1f1c2df773c" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="1886d54a-45d2-a5c6-474f-cc207654d1e9" executionId="0892ded1-ac79-4d59-8f9d-d0c066fbc2dc" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="530862c6-ae9f-ff29-dc69-a4fff29edb58" executionId="eaeffddd-adb9-4cc6-9753-559923e23332" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="37e46392-fd37-142b-a0fd-07bfb82ffd15" executionId="6db37d33-70d5-4d81-9868-fe25e58b6d4a" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="8c4f6343-59f3-ccff-afa3-cde7e93e3c1d" executionId="7fc26573-24e1-409e-b33d-574c8a052b1e" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="ffd1b5a2-a20f-4bc1-5a7d-75ed2510abee" executionId="5f243c1c-7004-4f66-b321-2c4dc7006caf" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="1817cc46-b2e7-235a-2f84-0573e5827d91" executionId="d5c9551b-cf6b-4a36-9874-b5f7a7190bbd" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="699951ee-63cb-e7d6-5360-39b5c2652dbd" executionId="a9d18bda-6f06-4749-a3b7-9ed723c25f7c" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="33052980-2142-1a1a-620e-c06facf6caee" executionId="042aaf20-a7c1-4f9e-bd18-ef85b6fc4c80" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="65bd360c-96d2-d814-e698-7a8375082c01" executionId="df87d211-e11e-4b54-83f3-c0ec1a12a370" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="8d5af056-5ed5-7921-148f-e830207bde36" executionId="830b52eb-49e2-486e-b84b-8f490d3f275e" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="6d21a864-de56-e272-a6d4-6f275a131083" executionId="c771dd0d-6a3d-498f-914b-7fb829688933" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="0f76c1e0-4fa8-91f8-b0c6-d30e883ff585" executionId="895d5aa4-b265-4431-bee8-a2d5a1f26c3e" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="cb083e8d-dc9a-bed5-3e75-37d19186bd2d" executionId="9535d669-c3ee-4770-bf5b-606621868c38" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="924494b3-a281-0dab-76c2-994c6c3b1ba7" executionId="63393126-c420-475a-85e3-55d77dab451d" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="8698c326-8cdb-f1ad-18a1-141609279be0" executionId="a8f256ac-ad89-4061-9186-1bf156855332" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+  </TestEntries>
+  <TestLists>
+    <TestList name="Results Not in a List" id="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestList name="All Loaded Results" id="19431567-8539-422a-85d7-44ee4e166bda" />
+  </TestLists>
+  <ResultSummary outcome="Completed">
+    <Counters total="103" executed="103" passed="103" failed="0" error="0" timeout="0" aborted="0" inconclusive="0" passedButRunAborted="0" notRunnable="0" notExecuted="0" disconnected="0" warning="0" completed="0" inProgress="0" pending="0" />
+    <Output>
+      <StdOut>NUnit Adapter 4.6.0.0: Test execution started
+Running all tests in /tmp/auditorium-lr6.oKQyRA/Auditorium.Tests/bin/Debug/net10.0/Auditorium.Tests.dll
+   NUnit3TestExecutor discovered 103 of 103 NUnit test cases using Current Discovery mode, Non-Explicit run
+NUnit Adapter 4.6.0.0: Test execution complete
+</StdOut>
+    </Output>
+    <CollectorDataEntries>
+      <Collector agentName="vladimir" uri="datacollector://microsoft/CoverletCodeCoverage/1.0" collectorDisplayName="XPlat code coverage">
+        <UriAttachments>
+          <UriAttachment>
+            <A href="vladimir/coverage.cobertura.xml"></A>
+          </UriAttachment>
+        </UriAttachments>
+      </Collector>
+    </CollectorDataEntries>
+  </ResultSummary>
+</TestRun>

@@ -76,6 +76,21 @@ public class ScheduleParserTests
         Assert.That(((ScheduleLoadResult.Failed)result).Error, Is.EqualTo(ScheduleLoadError.InvalidResponse));
     }
 
+    [Test]
+    public async Task ImportsFirstBuildingAndSkipsOtherBuildingsAndNamedRooms()
+    {
+        using var client = new HttpClient(new MietHandler(catalog: """
+            [{"Code":126,"Name":"1101"},{"Code":200,"Name":"2101"},
+             {"Code":201,"Name":"Виртуальная аудитория 1"},{"Code":202,"Name":"УВЦ 1"}]
+            """));
+
+        var result = await new ScheduleParser(client).LoadAndValidate(Request);
+
+        Assert.That(result, Is.TypeOf<ScheduleLoadResult.Loaded>());
+        var loaded = (ScheduleLoadResult.Loaded)result;
+        Assert.That(loaded.Rooms.Select(room => room.Room.Number), Is.EqualTo(new[] { "1101" }));
+    }
+
     private sealed class MietHandler(string? secondRoom = null, string? catalog = null) : HttpMessageHandler
     {
         protected override async Task<HttpResponseMessage> SendAsync(HttpRequestMessage request, CancellationToken cancellationToken)
