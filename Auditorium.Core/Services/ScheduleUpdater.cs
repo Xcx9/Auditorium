@@ -14,7 +14,12 @@ public sealed class ScheduleUpdater(IScheduleParser parser, IScheduleSnapshotSto
     {
         var candidate = await parser.LoadAndValidate(request, cancellationToken);
         if (candidate is ScheduleLoadResult.Failed failure)
+        {
+            if (failure.Error == ScheduleLoadError.InvalidPeriod && !request.DetectSemester)
+                return new ScheduleRefreshResult(null, failure.Message);
+
             return await FailAsync(failure.Message, cancellationToken);
+        }
 
         try
         {

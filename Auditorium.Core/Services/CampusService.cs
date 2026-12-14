@@ -71,6 +71,11 @@ public class CampusService
     {
         var now = _clock.UtcNow;
         await ReleaseDueMarksAt(now);
+        return await GetRoomsAt(now);
+    }
+
+    public async Task<List<RoomStatusInfo>> GetRoomsAt(DateTimeOffset now)
+    {
         var date = _clock.GetDate(now);
         var rooms = await _store.GetAllRoomsAsync();
         var occupiedRoomIds = (await _store.GetOccupiedRoomIdsAsync(now)).ToHashSet();
@@ -111,7 +116,11 @@ public class CampusService
     {
         var now = _clock.UtcNow;
         await ReleaseDueMarksAt(now);
+        return await GetRoomAt(roomId, now);
+    }
 
+    public async Task<RoomDetailsResult?> GetRoomAt(int roomId, DateTimeOffset now)
+    {
         var room = await _store.GetRoomByIdAsync(roomId);
         if (room is null || !Room.IsSupportedNumber(room.Number))
             return null;

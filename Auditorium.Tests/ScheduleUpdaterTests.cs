@@ -69,6 +69,23 @@ public class ScheduleUpdaterTests
     }
 
     [Test]
+    public async Task InvalidManualPeriodLeavesLastSuccessfulUpdateUnchanged()
+    {
+        await using var database = await TestDatabase.CreateAsync();
+        await database.CreateUpdater(Load(Room(120, "1201", Now.AddHours(1)))).Refresh(Request);
+        var updater = database.CreateUpdater(
+            new ScheduleLoadResult.Failed(ScheduleLoadError.InvalidPeriod, "Некорректный период."));
+
+        var result = await updater.Refresh(Request with { Through = Day.AddDays(28) });
+
+        Assert.That(result.Succeeded, Is.False);
+        var stored = await database.CreateStore().GetSnapshotAsync();
+        Assert.That(stored.UpdateFailed, Is.False);
+        Assert.That(stored.LastSuccessfulUpdate, Is.EqualTo(Now));
+        Assert.That(stored.Lessons.Single().StartsAt, Is.EqualTo(Now.AddHours(1)));
+    }
+
+    [Test]
     public async Task RollsBackReplacementIfSqliteRejectsAnInsert()
     {
         await using var database = await TestDatabase.CreateAsync();
