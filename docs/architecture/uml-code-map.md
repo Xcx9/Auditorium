@@ -1,18 +1,18 @@
 # Соответствие UML и реализации
 
-Сверка выполнена 24 ноября 2026 года для backend f737b915f9d2e7b2fb93173c28803bedcdbe781e. Целевой комплект находится в [diagrams](../UML_lab2/ЛР2_SmartCampus/diagrams/). Согласованные особенности публичных методов описаны в [контрактах backend](backend-contracts.md).
+Диаграммы вариантов использования сверены с [ТЗ от 14 декабря 2026 года](../SmartCampus_ТЗ_2026-12-14.docx) и рабочим веб-приложением. Актуальные схемы 00–02 находятся в [diagrams](../UML_lab2/ЛР2_SmartCampus/diagrams/) и [images](../UML_lab2/ЛР2_SmartCampus/images/). Отчёт ЛР 2 описывает первоначальный эскиз и учебное демо. Особенности публичных методов описаны в [контрактах backend](backend-contracts.md).
 
 ## Карта всех диаграмм
 
 | Диаграмма | Реализация и состояние | Задачи |
 | --- | --- | --- |
-| [00 — use-case системы](../UML_lab2/ЛР2_SmartCampus/diagrams/00_usecase_complete.puml) | Core предоставляет операции поиска, карточки, отметок, входа и обновления. HTTP-сценарии и фоновые адаптеры относятся к Web | #33–#40, #49 |
-| [01 — действия пользователя](../UML_lab2/ЛР2_SmartCampus/diagrams/01_usecase_user.puml) | CampusService и AuthService реализованы. Экраны и переходы пользователя подключаются в Web | #35, #38, #39, #44 |
-| [02 — фоновые действия](../UML_lab2/ЛР2_SmartCampus/diagrams/02_usecase_background.puml) | ScheduleUpdater.Refresh и CampusService.ReleaseDueMarks доступны. Планировщики выполняются в Web | #37, #43 |
+| [00 — use-case системы](../UML_lab2/ЛР2_SmartCampus/diagrams/00_usecase_complete.puml) | HomeController и AccountController предоставляют каталог, карточку, отметки и учётную запись. Program запускает ручной импорт | #33–#40, #49 |
+| [01 — действия пользователя](../UML_lab2/ЛР2_SmartCampus/diagrams/01_usecase_user.puml) | Гость открывает каталог и карточку. Для создания и снятия отметок требуется вход. Каталог показывает три статуса и поддерживает совместные фильтры | #35, #38, #39, #44 |
+| [02 — фоновые действия](../UML_lab2/ЛР2_SmartCampus/diagrams/02_usecase_background.puml) | ScheduleBackgroundService при запуске и затем каждый час обновляет расписание, а сроки снятия отметок проверяет при запуске и каждые 30 секунд | #37, #43 |
 | [03 — доменные классы](../UML_lab2/ЛР2_SmartCampus/diagrams/03_class_domain.puml) | [Entities](../../Auditorium.Core/Entities/) содержат User, Room, Lesson, OccupancyMark, ScheduleSnapshot. [AppDbContext](../../Auditorium.Infrastructure/Data/AppDbContext.cs) задаёт связи и ограничения | #33, #34 |
 | [04 — сервисы](../UML_lab2/ЛР2_SmartCampus/diagrams/04_class_services.puml) | [CampusService](../../Auditorium.Core/Services/CampusService.cs), [AuthService](../../Auditorium.Core/Services/AuthService.cs), [ScheduleUpdater](../../Auditorium.Core/Services/ScheduleUpdater.cs), [IScheduleParser](../../Auditorium.Core/Interfaces/IScheduleParser.cs), [IClock](../../Auditorium.Core/Interfaces/IClock.cs). Интерфейсы хранения — Core, адаптеры — Infrastructure | #32, #35–#38, #48 |
 | [05 — пользовательский процесс](../UML_lab2/ЛР2_SmartCampus/diagrams/05_activity_user.puml) | Операции Core и их отказы покрыты тестами. Сквозной браузерный процесс зависит от Web | #35, #38, #39, #44, #45 |
-| [06 — создание отметки](../UML_lab2/ЛР2_SmartCampus/diagrams/06_activity_create.puml) | CreateMark проверяет покрытие и занятость, назначает AutoReleaseAt. CampusStore.AddMark сохраняет отметку и обрабатывает уникальность. Согласованное отличие от общей транзакции описано ниже | #35, #40 |
+| [06 — создание отметки](../UML_lab2/ЛР2_SmartCampus/diagrams/06_activity_create.puml) | CreateMark проверяет покрытие и занятость, назначает AutoReleaseAt и сохраняет отметку внутри одной транзакции CampusStore | #35, #40 |
 | [07 — обновление](../UML_lab2/ЛР2_SmartCampus/diagrams/07_activity_sync.puml) | Парсер принимает только проверенного кандидата. ScheduleSnapshotStore сохраняет его транзакционно и фиксирует сбой без очистки копии | #36, #37 |
 | [08 — регистрация и вход](../UML_lab2/ЛР2_SmartCampus/diagrams/08_sequence_auth.puml) | AuthService, UserRepository и IdentityPasswordHasher реализованы. HTTP-сессия/claims относятся к Web | #38, #44 |
 | [09 — поиск и карточка](../UML_lab2/ЛР2_SmartCampus/diagrams/09_sequence_search.puml) | FindFree(building, numberPart), GetRoom(roomId), FreeRoomSearchResult и RoomDetailsResult возвращают статус/покрытие и метаданные. GetRooms дополнительно возвращает полный каталог | #35, #39 |
@@ -26,7 +26,7 @@
 
 Room.Building вычисляется по первой цифре номера. Room.Status(date, isOccupied) является методом с переданным временем/признаком занятости. Результат передаётся через RoomStatusInfo.State. Free/Busy используются при покрытой дате, null обозначает отсутствие данных. Сохранённого изменяемого статуса Room нет. Строковые значения диаграммы представлены enum и nullable в C#.
 
-CreateMark реализован без транзакции, охватывающей все чтения и вставку из диаграмм 06/10. Пользователь согласовал предварительную загрузку расписания до начала использования, серверное время начала вызова и правило первого успешного сохранения. Два уникальных индекса и обработка конфликта защищают активные UserId/RoomId. Атомарное согласование чтений со сменой копии во время запроса не заявляется.
+CreateMark проверяет покрытие расписания, занятие и активные отметки внутри транзакции записи SQLite. Импорт расписания и параллельные операции записи сериализуются с созданием отметки. Уникальные индексы UserId и RoomId дополнительно защищают ограничение одной активной отметки.
 
 Снятие и наступившее автоснятие используют условные UPDATE. При гонке они сохраняют время первого закрытия. Обновление расписания, его покрытия и метаданных остаётся транзакционным.
 

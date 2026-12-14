@@ -140,14 +140,18 @@ public class CampusService
             mark.AutoReleaseAt);
     }
     
-    public async Task<CampusOperationResult> CreateMark(int userId, int roomId)
+    public Task<CampusOperationResult> CreateMark(int userId, int roomId)
+        => _store.ExecuteMarkCreationAsync(() => CreateMarkInTransaction(userId, roomId));
+
+    private async Task<CampusOperationResult> CreateMarkInTransaction(int userId, int roomId)
     {
         var now = _clock.UtcNow;
         await ReleaseDueMarksAt(now);
         if (await _store.CheckUserExistance(userId) == null)
             return new(CampusOperationCode.UserNotFound, "Пользователь не найден.");
         var room = await _store.GetRoomByIdAsync(roomId);
-        if (room == null || !Room.IsSupportedNumber(room.Number)) return new(CampusOperationCode.RoomNotFound, "Аудитория не найдена.");
+        if (room is null || !Room.IsSupportedNumber(room.Number))
+            return new(CampusOperationCode.RoomNotFound, "Аудитория не найдена.");
         if (!HasScheduleFor(room, now))
             return new(CampusOperationCode.ScheduleNotCovered, "Нет данных расписания на текущую московскую дату.");
         if (await _store.GetActiveMarkByIdAsync(userId) != null)

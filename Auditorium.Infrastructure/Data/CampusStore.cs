@@ -38,6 +38,7 @@ public class CampusStore : ICampusStore
     public async Task<Room?> GetRoomByIdAsync(int id)
     {
         return await _context.Rooms
+            .AsNoTracking()
             .FirstOrDefaultAsync(room => room.Id == id);
     }
 
@@ -98,6 +99,24 @@ public class CampusStore : ICampusStore
                            && mark.AutoReleaseAt <= now)
             .ExecuteUpdateAsync(update => update
                 .SetProperty(mark => mark.ClosedAt, mark => mark.AutoReleaseAt));
+    }
+
+    public async Task<CampusOperationResult> ExecuteMarkCreationAsync(Func<Task<CampusOperationResult>> create)
+    {
+        try
+        {
+            // SQLite reserves the write lock before reading coverage, lessons and active marks.
+            await using var transaction = await _context.Database.BeginTransactionAsync();
+            var result = await create();
+            await transaction.CommitAsync();
+            return result;
+        }
+        catch (Exception error) when (
+            (error as SqliteException ?? error.InnerException as SqliteException)
+                is { SqliteErrorCode: 5 or 6 })
+        {
+            return new(CampusOperationCode.ConcurrentConflict, "Не удалось создать отметку. Повторите попытку.");
+        }
     }
 
     public async Task<bool> AddMark(OccupancyMark mark)

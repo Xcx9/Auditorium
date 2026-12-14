@@ -16,6 +16,7 @@ public interface ICampusStore
     Task<OccupancyMark?> GetActiveMarkByIdAsync(int userId);
     Task<int> CloseDueMarksAsync(DateTimeOffset now);
     Task<OccupancyMark?> CheckMarkExistance(int markId);
+    Task<CampusOperationResult> ExecuteMarkCreationAsync(Func<Task<CampusOperationResult>> create);
     Task<bool> AddMark(OccupancyMark mark);
     Task<bool> RemoveMarkAsync(int userId, int markId, DateTimeOffset closedAt);
 

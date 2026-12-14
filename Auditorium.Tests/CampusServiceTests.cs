@@ -73,6 +73,27 @@ public class CampusServiceTests
     }
 
     [Test]
+    public async Task CreationRechecksCoverageAfterScheduleChanges()
+    {
+        await using var database = await Database.CreateAsync();
+        await using var request = database.Open();
+        var originalRoom = await request.Rooms.SingleAsync(room => room.Id == database.FirstRoomId);
+        Assert.That(originalRoom.ScheduleDates, Does.Contain(Today));
+
+        await using (var import = database.Open())
+        {
+            var updatedRoom = await import.Rooms.SingleAsync(room => room.Id == database.FirstRoomId);
+            updatedRoom.ScheduleDates.Clear();
+            await import.SaveChangesAsync();
+        }
+
+        var result = await Service(request).CreateMark(database.UserId, database.FirstRoomId);
+
+        Assert.That(result.Code, Is.EqualTo(CampusOperationCode.ScheduleNotCovered));
+        Assert.That(await request.OccupancyMarks.AnyAsync(), Is.False);
+    }
+
+    [Test]
     public async Task SearchAndDetailsDistinguishPartialCoverageAndMissingRoom()
     {
         await using var database = await Database.CreateAsync();
