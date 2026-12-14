@@ -3,7 +3,10 @@ using Auditorium.Core.Entities;
 namespace Auditorium.Core.DTOs;
 
 /// <summary>Период из подтверждённого учебного календаря, обе даты включительно.</summary>
-public sealed record ScheduleLoadRequest(string Semester, DateOnly From, DateOnly Through);
+public sealed record ScheduleLoadRequest(string Semester, DateOnly From, DateOnly Through)
+{
+    public bool DetectSemester { get; init; }
+}
 
 public sealed record RoomSchedule(int SourceRoomCode, Room Room, IReadOnlyList<Lesson> Lessons);
 

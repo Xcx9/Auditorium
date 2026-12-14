@@ -6,6 +6,10 @@
     <ImplicitUsings>enable</ImplicitUsings>
   </PropertyGroup>
 
+  <ItemGroup Condition="'$(DesktopBuild)' == 'true'">
+    <AssemblyMetadata Include="DesktopBuild" Value="true" />
+  </ItemGroup>
+
   <ItemGroup>
     <PackageReference Include="Microsoft.EntityFrameworkCore.Design" Version="10.0.12">
       <PrivateAssets>all</PrivateAssets>
@@ -16,6 +20,11 @@
   <ItemGroup>
     <ProjectReference Include="..\Auditorium.Core\Auditorium.Core.csproj" />
     <ProjectReference Include="..\Auditorium.Infrastructure\Auditorium.Infrastructure.csproj" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <Content Remove="**/*.db;**/*.db-*;**/*.sqlite;**/*.sqlite-*;backups/**" />
+    <None Update="**/*.db;**/*.db-*;**/*.sqlite;**/*.sqlite-*;backups/**" CopyToPublishDirectory="Never" />
   </ItemGroup>
 
 </Project>

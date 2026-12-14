@@ -1,3 +1,7 @@
+using Microsoft.AspNetCore.DataProtection;
+using System.Diagnostics;
+using System.Reflection;
+using Auditorium.Web.Services;
 using Auditorium.Infrastructure.Security;
 using Microsoft.AspNetCore.Authentication.Cookies;
 using Auditorium.Infrastructure.Scheduling;
@@ -9,7 +13,28 @@ using Auditorium.Infrastructure.Data;
 using Microsoft.EntityFrameworkCore;
 
 var refreshSchedule = args.FirstOrDefault() == "refresh-schedule";
-var builder = WebApplication.CreateBuilder(refreshSchedule ? [] : args);
+var desktopBuild = typeof(Program).Assembly
+    .GetCustomAttributes<AssemblyMetadataAttribute>()
+    .Any(attribute => attribute.Key == "DesktopBuild" && attribute.Value == "true");
+var desktopMode = desktopBuild && !refreshSchedule;
+var builder = WebApplication.CreateBuilder(new WebApplicationOptions
+{
+    Args = refreshSchedule ? [] : args,
+    ContentRootPath = desktopBuild ? AppContext.BaseDirectory : null
+});
+
+if (desktopBuild)
+{
+    var dataDirectory = Path.Combine(
+        Environment.GetFolderPath(Environment.SpecialFolder.LocalApplicationData), "Auditorium");
+    Directory.CreateDirectory(dataDirectory);
+    var databasePath = Path.Combine(dataDirectory, "auditorium.db");
+    builder.Configuration["ConnectionStrings:DefaultConnection"] =
+        new Microsoft.Data.Sqlite.SqliteConnectionStringBuilder { DataSource = databasePath }.ToString();
+    builder.WebHost.UseUrls("http://127.0.0.1:5053");
+    builder.Services.AddDataProtection().PersistKeysToFileSystem(
+        new DirectoryInfo(Path.Combine(dataDirectory, "keys")));
+}
 
 builder.Services.AddControllersWithViews();
 builder.Services.AddScoped<IUserRepository, UserRepository>();
@@ -29,6 +54,11 @@ builder.Services.AddScoped<ICampusStore, CampusStore>();
 builder.Services.AddScoped<CampusService>();
 builder.Services.AddScoped<IScheduleSnapshotStore, ScheduleSnapshotStore>();
 builder.Services.AddScoped<ScheduleUpdater>();
+if (!refreshSchedule && builder.Configuration.GetValue("BackgroundTasks:Enabled", true))
+{
+    builder.Services.AddSingleton<ScheduleBackgroundService>();
+    builder.Services.AddHostedService(provider => provider.GetRequiredService<ScheduleBackgroundService>());
+}
 
 builder.Services.AddDbContextFactory<AppDbContext>(options =>
     options.UseSqlite(
@@ -71,7 +101,8 @@ if (!app.Environment.IsDevelopment())
     app.UseHsts();
 }
 
-app.UseHttpsRedirection();
+if (!desktopMode)
+    app.UseHttpsRedirection();
 app.UseRouting();
 app.UseAuthentication();
 app.UseAuthorization();
@@ -82,5 +113,29 @@ app.MapControllerRoute(
     name: "default",
     pattern: "{controller=Home}/{action=Index}/{id?}")
     .WithStaticAssets();
+
+if (desktopMode)
+{
+    app.Lifetime.ApplicationStarted.Register(() => _ = OpenDesktopBrowser());
+
+    async Task OpenDesktopBrowser()
+    {
+        try
+        {
+            var background = app.Services.GetService<ScheduleBackgroundService>();
+            if (background is not null)
+                await background.InitialRefreshCompleted.WaitAsync(app.Lifetime.ApplicationStopping);
+            Process.Start(new ProcessStartInfo("http://127.0.0.1:5053") { UseShellExecute = true });
+        }
+        catch (OperationCanceledException) when (app.Lifetime.ApplicationStopping.IsCancellationRequested)
+        {
+            return;
+        }
+        catch (Exception error)
+        {
+            app.Logger.LogWarning(error, "Откройте http://127.0.0.1:5053 в браузере.");
+        }
+    }
+}
 
 app.Run();

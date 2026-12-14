@@ -175,3 +175,5 @@ docker-compose.override.yml
 __pycache__/
 
 *.py[cod]
+
+!Auditorium.Web/Properties/PublishProfiles/WindowsDesktop.pubxml

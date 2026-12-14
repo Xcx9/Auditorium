@@ -17,7 +17,7 @@ public sealed class ScheduleParser(HttpClient client) : IScheduleParser
     public async Task<ScheduleLoadResult> LoadAndValidate(
         ScheduleLoadRequest request, CancellationToken cancellationToken = default)
     {
-        if (string.IsNullOrWhiteSpace(request.Semester) ||
+        if ((!request.DetectSemester && string.IsNullOrWhiteSpace(request.Semester)) ||
             request.Through.DayNumber - request.From.DayNumber is < 0 or >= 28)
         {
             return new ScheduleLoadResult.Failed(ScheduleLoadError.InvalidPeriod,
@@ -44,13 +44,15 @@ public sealed class ScheduleParser(HttpClient client) : IScheduleParser
             if (campusRooms.Length == 0)
                 throw new InvalidDataException("В каталоге МИЭТ нет аудиторий 1-го, 3-го и 4-го корпусов.");
 
+            string? semester = request.DetectSemester ? null : request.Semester.Trim();
             var rooms = new List<RoomSchedule>(campusRooms.Length);
             foreach (var info in campusRooms)
             {
                 using var form = new MultipartFormDataContent();
                 form.Add(new StringContent(info.Code.ToString(CultureInfo.InvariantCulture)), "audience");
                 var data = await Post<ScheduleResponse>("data", form, cancellationToken);
-                rooms.Add(CreateRoomSchedule(info, data, request.Semester.Trim(), semesterStart, dates));
+                semester ??= data.Semestr?.Trim();
+                rooms.Add(CreateRoomSchedule(info, data, semester ?? string.Empty, semesterStart, dates));
                 if (rooms.Count < campusRooms.Length)
                     await Task.Delay(TimeSpan.FromMilliseconds(150), cancellationToken);
             }
@@ -123,7 +125,7 @@ public sealed class ScheduleParser(HttpClient client) : IScheduleParser
     private static RoomSchedule CreateRoomSchedule(
         RoomInfo info, ScheduleResponse data, string semester, DateOnly semesterStart, DateOnly[] dates)
     {
-        if (data.Semestr?.Trim() != semester || data.Times is not { Count: > 0 } || data.Data is null)
+        if (string.IsNullOrWhiteSpace(semester) || data.Semestr?.Trim() != semester || data.Times is not { Count: > 0 } || data.Data is null)
             throw new InvalidDataException($"Ответ для аудитории {info.Code} неполный или относится к другому семестру.");
 
         var slots = new HashSet<int>();

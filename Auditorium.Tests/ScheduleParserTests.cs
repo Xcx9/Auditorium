@@ -91,6 +91,41 @@ public class ScheduleParserTests
         Assert.That(loaded.Rooms.Select(room => room.Room.Number), Is.EqualTo(new[] { "1101" }));
     }
 
+    [Test]
+    public async Task DetectsSemesterFromSourceWithoutCalendarConfiguration()
+    {
+        using var client = new HttpClient(new MietHandler());
+
+        var result = await new ScheduleParser(client).LoadAndValidate(
+            Request with { Semester = string.Empty, DetectSemester = true });
+
+        Assert.That(result, Is.TypeOf<ScheduleLoadResult.Loaded>());
+        Assert.That(((ScheduleLoadResult.Loaded)result).Rooms, Has.Count.EqualTo(2));
+    }
+
+    [Test]
+    public async Task AutomaticImportRejectsDifferentSemestersAcrossRooms()
+    {
+        using var client = new HttpClient(new MietHandler(secondRoom:
+            """{"Times":[{"Code":3}],"Data":[],"Semestr":"Другой семестр"}"""));
+
+        var result = await new ScheduleParser(client).LoadAndValidate(
+            Request with { Semester = string.Empty, DetectSemester = true });
+
+        Assert.That(result, Is.TypeOf<ScheduleLoadResult.Failed>());
+    }
+
+    [Test]
+    public async Task ManualImportStillRequiresAnExplicitSemester()
+    {
+        using var client = new HttpClient(new MietHandler());
+
+        var result = await new ScheduleParser(client).LoadAndValidate(Request with { Semester = " " });
+
+        Assert.That(result, Is.TypeOf<ScheduleLoadResult.Failed>());
+        Assert.That(((ScheduleLoadResult.Failed)result).Error, Is.EqualTo(ScheduleLoadError.InvalidPeriod));
+    }
+
     private sealed class MietHandler(string? secondRoom = null, string? catalog = null) : HttpMessageHandler
     {
         protected override async Task<HttpResponseMessage> SendAsync(HttpRequestMessage request, CancellationToken cancellationToken)
